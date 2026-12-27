@@ -5,7 +5,7 @@
   "country": "Morocco",
   "faith": "Islam",
   "period": "Medieval",
-  "text": "Fez replaced Marrakesh as the Marinid capital and flourished in the thirteenth and fourteenth centuries.",
+  "text": "Founded in the ninth century, Fez replaced Marrakesh as the Marinid capital and flourished in the thirteenth and fourteenth centuries.",
   "url": "https://whc.unesco.org/en/list/170/",
   "source": "UNESCO World Heritage Centre",
   "loc": "List 170",
@@ -55678,18 +55678,28 @@
   "ask": "Could a local reader clarify the difficult passages?"
  },
  {
-  "subject": "Mas'ud I makes Konya the Rum Seljuk capital",
+  "subject": "Konya under Mas'ud I",
   "topic": "Government",
   "country": "Turkey",
   "faith": "Islam",
   "period": "Medieval",
-  "text": "Konya's real development dates from the reign of Sultan Mas'ud I (512-550/1118-1155), who resolved to make it his capital and built a mosque and other monuments that his successors completed. The well-irrigated site commanded the southern route at a time when the Danishmendids denied the Seljuks the northern route to the Dardanelles, and the Seljuk period marked the zenith of the city's history.",
+  "text": "Konya developed as a Seljuk centre under Mas'ud I. The museum and Encyclopaedia Iranica date his reign to 1118–1155 CE. TDV gives 1116–1155 CE. Iranica cautions that the modern idea of a capital does not fully describe Konya’s role.",
   "url": "https://github.com/amado2k5/islam-museum/blob/dcb5bf8d54a8927c48e52b2eb0127e9aa3a30616/data/event/konya-masud-capital-512.yaml",
   "source": "Islam Museum · CC BY-SA 4.0",
   "loc": "event/konya-masud-capital-512",
-  "title": "Mas'ud I makes Konya the Rum Seljuk capital — what if official audiences alternated between two residences?",
+  "title": "Konya under Mas'ud I — what if official audiences alternated between two residences?",
   "effect": "Petitioners might follow the ruler while clerks stayed with the archive.",
-  "ask": "Which requests could be decided on the spot?"
+  "ask": "Which requests could be decided on the spot?",
+  "furtherReading": [
+   {
+    "name": "Encyclopaedia Iranica · Konya",
+    "url": "https://www.iranicaonline.org/articles/konya/konya-i-history-and-persian-culture-in-the-islamic-period/"
+   },
+   {
+    "name": "TDV İslâm Ansiklopedisi · Mesud I",
+    "url": "https://islamansiklopedisi.org.tr/mesud-i"
+   }
+  ]
  },
  {
   "subject": "The retrograde motion of the planets",

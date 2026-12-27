@@ -63,6 +63,8 @@ function comparisons(records){
 const fs=require('fs'),wheel=require('./wheel.cjs')
 const linked=require('../connections.json'),model=require('./branches.cjs')
 const data=require('../history.json').concat(require('../additional.json')).map(({url,...x})=>({...x,links:x.links||linked[url]||[],sourceUrl:url,id:hash('anchor/'+(url.includes('github.com')?url.split('/blob/')[0]+'/'+x.loc:url)),type:'Imagined historical scenario'}))
+const patterns=new Map()
+for(const x of data)patterns.set(x.effect,1+(patterns.get(x.effect)||0))
 const trail=(x)=>[x.country,x.faith,x.period].filter(Boolean).join(' · ')
 function pairHistory(){
  const groups=new Map(),out=[]
@@ -84,7 +86,7 @@ function pairHistory(){
   if(pool.length)out.push(pair(pool[0],list[0]))
  }
  function pair(a,b){
-  const side=x=>({subject:x.subject,text:x.text,source:x.source,url:x.sourceUrl,loc:x.loc,scenario:x.id,period:x.period,country:x.country,faith:x.faith})
+  const side=x=>({subject:x.subject,furtherReading:x.furtherReading,text:x.text,source:x.source,url:x.sourceUrl,loc:x.loc,scenario:x.id,period:x.period,country:x.country,faith:x.faith})
   const id=hash([a.id,b.id].sort().join('/'))
   const r={id,type:'Pair of cited examples',topic:a.topic,title:a.subject+' and '+b.subject,question:'history-'+id,left:side(a),right:side(b)}
   for(const k of ['country','faith','period'])r[k]=[...new Set([a[k],b[k]].filter(Boolean))].join(' · ')
@@ -107,17 +109,17 @@ function pairHistory(){
 }
 const wrap=(title,body,js='')=>'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' · Compare</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/collection.css"><script defer src="/trial.js"></script>'+js+'</head><body><header><div class="wrap"><a href="/" class="brand">'+wheel(true)+'Compare</a><div class="flex"><a href="/comparisons/">Comparisons</a><a href="/what-if/">What if?</a><a href="/coverage/">Coverage</a><a href="/api/">API</a></div></div></header><main class="collection">'+body+'</main><footer><a href="/api/">API and MCP</a> AI-built examples · No human review</footer></body></html>'
 const credit=a=>(a.credits||[]).map(c=>(c.credit||c.source)+' · '+c.terms).join(' | ')
-const evidence=a=>'<article><small>'+esc(trail(a))+'</small><h2>'+esc(a.subject)+'</h2><p>'+esc(a.text)+'</p><p><a href="'+esc(a.sourceUrl||a.url)+'">'+esc(a.source)+' · '+esc(a.loc)+'</a></p><small>'+esc(credit(a))+'</small>'+(a.scenario?'<p><a href="/scenarios/'+a.scenario+'/">Imagine a change →</a></p>':'')+'</article>'
+const evidence=a=>'<article><small>'+esc(trail(a))+'</small><h2>'+esc(a.subject)+'</h2><p>'+esc(a.text)+'</p><p><a href="'+esc(a.sourceUrl||a.url)+'">'+esc(a.source)+' · '+esc(a.loc)+'</a></p><small>'+esc(credit(a))+'</small>'+(a.furtherReading||[]).map(ref=>'<p><a href="'+esc(ref.url)+'">'+esc(ref.name)+'</a></p>').join('')+(a.scenario?'<p><a href="/scenarios/'+a.scenario+'/">Imagine a change →</a></p>':'')+'</article>'
 function markdown(r,url){
  const clean=t=>String(t).replaceAll('<','&lt;').replace(/([*\[\]_`])/g,'\\$1')
- const fact=a=>'### '+clean(a.subject)+'\n\n'+clean(trail(a))+'\n\n'+clean(a.text)+'\n\n['+clean(a.source+' · '+a.loc)+']('+encodeURI(a.sourceUrl||a.url).replaceAll(')','%29')+') '+clean(credit(a))
+ const fact=a=>'### '+clean(a.subject)+'\n\n'+clean(trail(a))+'\n\n'+clean(a.text)+'\n\n['+clean(a.source+' · '+a.loc)+']('+encodeURI(a.sourceUrl||a.url).replaceAll(')','%29')+') '+clean(credit(a))+(a.furtherReading||[]).map(ref=>'\n\n['+clean(ref.name)+']('+ref.url+')').join('')
  return ['# '+(r.effect?'Imagined · ':'')+clean(r.title),url,r.effect?'## Recorded evidence\n\n'+fact(r)+'\n\n## Imagined possibility\n\n'+clean(r.effect)+'\n\n## Open question\n\n'+clean(r.ask):[fact(r.left),fact(r.right)].join('\n\n'),'AI-built · No human review. Original writing CC BY-SA 4.0. Source terms apply.'].join('\n\n')
 }
 const axes={Government:'Who held authority, and how was it exercised?',Learning:'Who could study, and how was knowledge passed on?',Cities:'What connected each person to a place?',Books:'What can we trace about authorship and circulation?',Travel:'Which stops or routes shaped each journey?',Evidence:'What survives, and what is missing?',Architecture:'How did the design serve the people using the space?',Trade:'What made each place useful for exchange?',Law:'What do the records tell us about legal authority?',Poetry:'How did each poet reach an audience?'}
 module.exports=({host,add,route,param,records,index})=>{
  for(const x of data.slice(0,14)){
   const f=require('./features.cjs').get(x.subject)
-  x.links=[[f.place,'Place',x.sourceUrl]]
+  x.links=[[f.place,x.subject==='Fez'?'Former capital':'Place',x.sourceUrl]]
  }
  require('./network.cjs')(data)
  const sizes=Object.fromEntries(require('../coverage/audit.json').map(x=>[x.museum,x.counts.records]))
@@ -138,6 +140,7 @@ module.exports=({host,add,route,param,records,index})=>{
  const listings=[]
  for(let [idx,r] of entries.entries()){
  if(imagined){
+  r.pattern={family:r.topic,uses:patterns.get(r.effect),total:patterns.size}
   r.model=model(r)
   if(!r.continueWith.length&&related.has(r.id)){
    const p=related.get(r.id),s=p.left.scenario===r.id?p.right:p.left
@@ -154,7 +157,7 @@ module.exports=({host,add,route,param,records,index})=>{
  let body='<p class="eyebrow"><a href="'+path+'">'+name+'</a> &nbsp; / &nbsp; '+esc(r.topic)+'</p><h1>'+(imagined?'<small>Imagined</small> ':'')+esc(r.title)+'</h1><div class="flex"><button type="button" class="outline" data-share>Share this '+(imagined?'what-if':'comparison')+'</button><a class="save" download="'+kind+'-'+r.id+'.md" href="'+md+'">↓ Download Markdown</a><a href="'+api+r.id+'.json">JSON</a></div>'
  if(imagined){
  let pair=related.get(r.id)
- body+='<section class="split" id="baseline"><div><h2>01 · Recorded</h2>'+evidence(r)+'</div><div><h2>02 · Imagined</h2><article class="imagine" id="prediction"><details open><summary>One possible outcome</summary><p>'+esc(r.effect)+'</p><h3>What remains open?</h3><p>'+esc(r.ask)+'</p></details><small>The source documents the subject. The change and its consequences are speculative.</small></article></div></section>'
+ body+='<p class="pattern">Thought experiment · '+esc(r.topic)+' · '+(r.pattern.uses===1?'Individual opening outcome':r.pattern.uses+' records share this opening outcome')+'. The premise is invented. Only the recorded section describes the source.</p><section class="split" id="baseline"><div><h2>01 · Recorded</h2>'+evidence(r)+'</div><div><h2>02 · Imagined</h2><article class="imagine" id="prediction"><details open><summary>One possible outcome</summary><p>'+esc(r.effect)+'</p><h3>What remains open?</h3><p>'+esc(r.ask)+'</p></details><small>The source documents the subject. The change and its consequences are speculative.</small></article></div></section>'
  body+='<section id="experiment" data-record="'+api+r.id+'.json"><h2>Trace the consequences</h2><p>Loading the branching timeline…</p><noscript>Enable JavaScript for the interactive view, or open the JSON record for all eight precomputed paths.</noscript></section>'
  if(pair)body+='<p>Compare the evidence → <a href="/comparisons/'+pair.id+'/">'+esc(pair.title)+'</a></p>'
  }else{
@@ -189,8 +192,8 @@ module.exports=({host,add,route,param,records,index})=>{
  route(api+'index.json','List '+name)
  route(api+'{id}.json','Get one '+kind+' with its sources',[param('id')])
  const select=(key,label)=>'<select aria-label="'+label+'" id="'+key+'"><option value="">'+label+'</option>'+[...new Set(listings.flatMap(x=>x[key].split(' · ')).filter(Boolean))].sort().map(t=>'<option>'+esc(t)+'</option>').join('')+'</select>'
- const intro=imagined?'Change one condition. Follow a possible consequence, then check it against the historical record.':'See two sources side by side. Follow a question across countries, faiths, people and objects.'
- let content='<section class="intro">'+wheel()+'<p class="eyebrow">Explore · 10,000 '+(imagined?'historical scenarios':'sourced pairs')+'</p><h1>'+name+'</h1><p>'+intro+'</p><a href="'+(imagined?'/what-if/journey/':'/')+'">'+(imagined?'Edit Ibn Battuta’s journey':'Build your own comparison')+' →</a></section><details class="scope"><summary>How to read these examples</summary>Places and faiths are search tags for the evidence. They can refer to a setting or object and do not assign personal beliefs. Coverage varies by collection. A tag is not a population count. Ancient covers years before 500 CE, Medieval 500–1499, Early modern 1500–1799 and Modern 1800 onward. Dates may reflect the earliest attested period of a site. AI-generated questions use recurring patterns. Read the source before drawing conclusions.</details><div class="filters"><input type="search" id="term" aria-label="Search cases" placeholder="Search people, places or questions">'+select('topic','All topics')+select('country','All places')+select('faith','All faiths')+select('period','All periods')+'<select id="edition" aria-label="Case edition"><option value="">All editions</option>'+[1,2,3,4,5,6,7,8,9,10].map(i=>'<option value="'+i+'">Volume '+i+'</option>').join('')+'</select></div><div class="flex"><p id="found" aria-live="polite">24 examples</p><button class="text" id="clear">Clear filters</button><button class="outline" data-share>Share this page</button><button class="outline" id="random">Surprise me ↗</button><button id="subset" class="text">Export list · JSON</button><button id="notes" class="text">List · Markdown</button></div><section class="cards" id="results" data-kind="'+kind+'">'+listings.slice(0,24).map(x=>'<a href="'+path+x.id+'/"><small>'+esc(x.topic)+'</small>'+esc(x.title)+'</a>').join('')+'</section><button class="outline" id="more">Show more</button>'
+ const intro=imagined?'Explore 10,000 what-ifs built from '+patterns.size+' opening outcomes. Many records share a prompt pattern. Follow a path, then check the source.':'See two sources side by side. Follow a question across countries, faiths, people and objects.'
+ let content='<section class="intro">'+wheel()+'<p class="eyebrow">Explore · 10,000 '+(imagined?'historical records':'sourced pairs')+'</p><h1>'+name+'</h1><p>'+intro+'</p><a href="'+(imagined?'/what-if/journey/':'/')+'">'+(imagined?'Edit Ibn Battuta’s journey':'Build your own comparison')+' →</a></section><details class="scope"><summary>How to read these examples</summary>Places and faiths are search tags for the evidence. They can refer to a setting or object and do not assign personal beliefs. Coverage varies by collection. A tag is not a population count. Ancient covers years before 500 CE, Medieval 500–1499, Early modern 1500–1799 and Modern 1800 onward. Dates may reflect the earliest attested period of a site. AI-generated questions use recurring patterns. Read the source before drawing conclusions.</details><div class="filters"><input type="search" id="term" aria-label="Search cases" placeholder="Search people, places or questions">'+select('topic','All topics')+select('country','All places')+select('faith','All faiths')+select('period','All periods')+'<select id="edition" aria-label="Case edition"><option value="">All editions</option>'+[1,2,3,4,5,6,7,8,9,10].map(i=>'<option value="'+i+'">Volume '+i+'</option>').join('')+'</select></div><div class="flex"><p id="found" aria-live="polite">24 examples</p><button class="text" id="clear">Clear filters</button><button class="outline" data-share>Share this page</button><button class="outline" id="random">Surprise me ↗</button><button id="subset" class="text">Export list · JSON</button><button id="notes" class="text">List · Markdown</button></div><section class="cards" id="results" data-kind="'+kind+'">'+listings.slice(0,24).map(x=>'<a href="'+path+x.id+'/"><small>'+esc(x.topic)+'</small>'+esc(x.title)+'</a>').join('')+'</section><button class="outline" id="more">Show more</button>'
  examples[kind]=listings.slice(0,12).map(({id,title})=>({id,title}))
  const page=wrap(name,content,'<script defer src="/library.js"></script>')
  add(path,page,'text/html')
