@@ -25,6 +25,7 @@ route('/api/v1/search','Find question and subject matches',[param('q','query')])
 route('/api/v1/compare','Compare two subjects for a question',['id','left','right'].map(k=>param(k,'query')))
 route('/coverage/audit.json','Collection coverage observations')
 if(fs.existsSync('tools/library.cjs'))require('./library.cjs')({host,add,route,param,records,index})
+paths['/api/v1/compare'].get.responses[200].content['application/json'].schema={type:'object',required:['meta','answers'],properties:{meta:{type:'object',required:['ai_built','human_reviewed','snapshot_date','editorial_license']},answers:{type:'object',additionalProperties:{type:'object',required:['credit','terms','text']}}}}
 add('/api/v1/index.json',index);add('/api/v1/',index)
 add('/openapi/v1.json',{openapi:'3.1.0',info:{title:'Compare API',version:'1.0.0',description:index.scope},servers:[{url:host}],paths})
 add('/.well-known/api-catalog',{linkset:[{anchor:host+'/api/v1/','service-desc':[{href:index.openapi,type:'application/vnd.oai.openapi+json'}],'service-doc':[{href:host+'/api/',type:'text/html'}],related:[{href:index.mcp,type:'application/json'}]}]},'application/linkset+json')
@@ -41,19 +42,21 @@ add('/llms.txt',`# Compare · islam.museum
 - [Coverage](${host}/coverage/)
 - [Imagined itinerary study](${host}/what-if/journey/)
 
-- [4,000 cited comparisons](${host}/comparisons/)
-- [4,000 imagined historical scenarios, separate from recorded history](${host}/scenarios/)`,'text/plain')
+- [10,000 cited comparisons](${host}/comparisons/)
+- [10,000 imagined historical scenarios, separate from recorded history](${host}/scenarios/)`,'text/plain')
 const types={js:'text/javascript',css:'text/css',json:'application/json',woff2:'font/woff2',txt:'text/plain',md:'text/markdown'}
 const allowed=['index.html','app.js','style.css','faith.js','readings.js','museum.js','compare.json','packages/comparison/index.js','coverage/audit.json','coverage/README.md','coverage/contract.schema.json','what-if/14-what-if.md','what-if/study.js','what-if/page.js','api/questions.json','api/readings.json',...fs.readdirSync('assets').map(f=>'assets/'+f)]
 for(let dir of 'about api bench countries coverage data engineering faiths questions shared tours what-if'.split(' '))for(let f of fs.readdirSync(dir,{recursive:true}))if(f==='index.html'||f.endsWith('/index.html'))allowed.push(dir+'/'+f)
 for(let f of allowed.sort()){
  if(f.endsWith('.html')){
- let url='/'+f.slice(0,-10),html=read(f).replace('<title>',`<link rel="canonical" href="${host+url}"><link rel="service-desc" href="/openapi/v1.json" type="application/vnd.oai.openapi+json"><link rel="service-doc" href="/api/"><link rel="alternate" href="/llms.txt" type="text/plain"><title>`)
+ let url='/'+f.slice(0,-10),html=read(f).replace('</head>','<script defer src="/trial.js"></script></head>').replace('<title>',`<link rel="canonical" href="${host+url}"><link rel="service-desc" href="/openapi/v1.json" type="application/vnd.oai.openapi+json"><link rel="service-doc" href="/api/"><link rel="alternate" href="/llms.txt" type="text/plain"><title>`)
  if(/noindex|\/Users\/|\/Volumes\//i.test(html))throw Error(f)
+ if(!html.includes('/trial.js'))html+='<script defer src="/trial.js"></script>'
+ if(!html.includes('/app.js'))html=html.replace('</header>','</header><div style="text-align:center;margin:10px"><button type="button" data-share>Share this page</button></div>')
  add(url,html,'text/html')
  }else add('/'+f,fs.readFileSync(f),types[f.split('.').pop()]||'text/plain')
 }
-const pages=[...files].filter(([path,[_,type]])=>type==='text/html').map(([path])=>host+path)
+const pages=[...files].filter(([path,[_,type]])=>type==='text/html'&&!files.get(path)[0].subarray(0,110).toString().includes('http-equiv="refresh"')).map(([path])=>host+path)
 add('/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+pages.map(u=>'<url><loc>'+u+'</loc></url>').join('')+'</urlset>','application/xml')
 const routes={},parts=[];let pos=0
 for(let [path,[body,type]] of files){routes[path]=[pos,body.length,type];parts.push(body);pos+=body.length}

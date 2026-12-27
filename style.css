@@ -889,3 +889,13 @@ td button {
 .exampleLinks{flex-wrap:wrap;margin:12px auto 20px;gap:10px 18px}
 .exampleLinks a,#suggestions a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
 #suggestions li{margin:12px 0}
+@font-face{font-family:Arabic;src:url(/assets/noto-arabic.woff2);font-display:swap}
+@font-face{font-family:Devanagari;src:url(/assets/noto-devanagari.woff2);font-display:swap}
+bdi,dialog button{font-family:Sans,Arabic,Devanagari,system-ui,sans-serif}
+#grid{width:100%;max-width:100%;min-width:0;overflow:auto}
+#grid thead th{vertical-align:top}
+#grid .pivot thead th:first-child{width:clamp(118px,23vw,215px)}
+#grid .pivot th{overflow-wrap:anywhere;padding:14px}
+dialog hr{width:100%}
+header .wrap{height:auto;min-height:72px;flex-wrap:wrap;gap:12px;padding:12px 0}
+header .wrap .flex{flex-wrap:wrap}

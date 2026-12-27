@@ -24,7 +24,7 @@ async function run(name,args,env){
  if(name==='get_question')return a
  const subjects=[args.left,args.right]
  if(args.left===args.right||!subjects.every(n=>catalog.some(r=>r.group===a.group&&Object.hasOwn(r.answers,n))))throw Error('Choose two distinct subjects in this collection')
- return {...a,answers:Object.fromEntries(subjects.map(n=>[n,a.answers[n]||{text:'Not recorded yet'}]))}
+ return {...a,meta:{ai_built:true,human_reviewed:false,review_status:'unreviewed',snapshot_date:'2026-12-27',editorial_license:'CC BY-SA 4.0'},answers:Object.fromEntries(subjects.map(n=>{const item=a.answers[n]||{text:'Not recorded yet'};return [n,{...item,credit:item.credits||item.source||'No source recorded',terms:item.credits?.map(x=>x.terms).join(' | ')||'See the cited source for terms'}]}))}
 }
 async function mcp(req,env){
  if(req.method!=='POST')return new Response(null,{status:405,headers:{Allow:'POST, OPTIONS'}})
