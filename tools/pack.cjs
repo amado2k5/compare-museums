@@ -41,8 +41,8 @@ add('/llms.txt',`# Compare · islam.museum
 - [Coverage](${host}/coverage/)
 - [Imagined itinerary study](${host}/what-if/)
 
-- [1,000 cited comparisons](${host}/comparisons/)
-- [1,000 imagined journey edits, separate from recorded history](${host}/scenarios/)`,'text/plain')
+- [2,000 cited comparisons](${host}/comparisons/)
+- [2,000 imagined journey edits, separate from recorded history](${host}/scenarios/)`,'text/plain')
 const types={js:'text/javascript',css:'text/css',json:'application/json',woff2:'font/woff2',txt:'text/plain',md:'text/markdown'}
 const allowed=['index.html','app.js','style.css','faith.js','readings.js','museum.js','compare.json','packages/comparison/index.js','coverage/audit.json','coverage/README.md','coverage/contract.schema.json','what-if/14-what-if.md','what-if/study.js','what-if/page.js','api/questions.json','api/readings.json',...fs.readdirSync('assets').map(f=>'assets/'+f)]
 for(let dir of 'about api bench countries coverage data engineering faiths questions shared tours what-if'.split(' '))for(let f of fs.readdirSync(dir,{recursive:true}))if(f==='index.html'||f.endsWith('/index.html'))allowed.push(dir+'/'+f)
