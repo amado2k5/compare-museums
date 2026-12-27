@@ -1,0 +1,270 @@
+const fs = require("fs");
+global.window = global;
+for (const n of ["faith", "museum", "readings"]) require("./" + n + ".js");
+const data = { faiths: [...faith, ...collections], countries: country },
+  groups = {
+    faiths: ["Buddhism", "Christianity", "Hinduism", "Islam", "Judaism"],
+    countries:
+      "Algeria Egypt Indonesia Iraq Morocco Pakistan Sudan Syria Turkey Yemen".split(
+        " ",
+      ),
+  },
+  shell = fs.readFileSync("shell.html", "utf8"),
+  pins = require("./compare.json");
+const E = (x) =>
+  String(x)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+const link = (h, t) => '<a href="' + E(h) + '">' + E(t) + "</a>",
+  list = (a) => "<ul>" + a.map((t) => "<li>" + t + "</li>").join("") + "</ul>";
+function write(path, t) {
+  fs.mkdirSync(path || ".", { recursive: true });
+  fs.writeFileSync((path ? path + "/" : "") + "index.html", t);
+}
+function doc(title, text) {
+  return (
+    '<div class="doc"><span class="eyebrow">Compare · islam.museum</span><h1>' +
+    E(title) +
+    "</h1>" +
+    text +
+    "</div>"
+  );
+}
+function page(path, title, text, active = false) {
+  let t = shell
+    .replace("<title>Compare", "<title>" + E(title) + " · Compare")
+    .replace(
+      "<header></header>",
+      '<header><div class="wrap"><a class="brand" href="/">Compare <small>islam.museum</small></a><div class="flex"><a href="/faiths/">Faiths</a><a href="/countries/">Countries</a><a href="/what-if/">What if?</a></div></div></header>',
+    )
+    .replace("<main></main>", '<main id="grid">' + doc(title, text) + "</main>")
+    .replace(
+      "<footer></footer>",
+      '<footer><a href="/">Workspace</a><a href="/questions/">Questions</a><a href="/coverage/">Coverage</a><a href="/engineering/">Engineering</a><a href="/about/">About</a></footer>',
+    );
+  if (!active)
+    t = t
+      .replace(/<script.*?<\/script>/g, "")
+      .replace('<main id="grid">', '<main id="grid">');
+  else t = t.replace('<main id="grid">', "<main>");
+  write(path, t);
+}
+function recipe(g, s, q = -1, view = 0, topic = "All topics", filter = 0) {
+  return (
+    "/#" +
+    encodeURIComponent(
+      JSON.stringify({ v: 1, g, s, topic, filter, view, pivot: false, q }),
+    )
+  );
+}
+function detail(a, s) {
+  return (
+    "<article><h3>" +
+    E(a.question) +
+    "</h3>" +
+    s
+      .map((n) => {
+        let r = a.answers[n];
+        return (
+          "<p><b>" +
+          n +
+          "</b> · " +
+          (r
+            ? [r, ...(r.more || [])]
+                .map(
+                  (z) =>
+                    E(z.text) + " " + link(z.url, z.source + " · " + z.loc),
+                )
+                .join("<br>")
+            : "Not recorded yet") +
+          "</p>"
+        );
+      })
+      .join("") +
+    "</article>"
+  );
+}
+let questions = [],
+  api = {};
+for (let [g, ns] of Object.entries(groups)) {
+  let start =
+    g === "faiths"
+      ? ["Christianity", "Islam", "Judaism"]
+      : ["Egypt", "Iraq", "Yemen"];
+  function table(s) {
+    return (
+      "<p>Examples from selected sources. Gaps describe this collection. AI agents prepared these examples without human review.</p>" +
+      data[g].map((a) => detail(a, s)).join("")
+    );
+  }
+  for (let [i, n] of ns.entries())
+    for (let m of ns.slice(i + 1))
+      page(
+        g + "/" + n.toLowerCase() + "/" + m.toLowerCase(),
+        n + " and " + m,
+        table([n, m]),
+        true,
+      );
+  page(g, "Compare " + g, table(start), true);
+  if (g === "faiths")
+    for (let path of ["", "bench"])
+      page(path, "Compare faiths", table(start), true);
+  questions.push("<h2>" + g[0].toUpperCase() + g.slice(1) + "</h2>");
+  data[g].forEach((a, i) => {
+    let slug =
+      g +
+      "-" +
+      a.question
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/-$/, "");
+    questions.push(
+      "<p>" + link("/questions/" + slug + "/", a.question) + "</p>",
+    );
+    page(
+      "questions/" + slug,
+      a.topic,
+      link(recipe(g, ns, i), "Open in workspace") + detail(a, ns),
+    );
+  });
+  api[g] = data[g];
+}
+page("questions", "Questions", questions.join(""));
+let tours = [
+  [
+    "When is a fast observed?",
+    recipe("faiths", groups.faiths, 0, 2),
+    "Open two examples and compare how their sources describe timing.",
+  ],
+  [
+    "A journey in five traditions",
+    recipe("faiths", groups.faiths, 1),
+    "Select a destination. Open its source and look for who is expected to travel.",
+  ],
+  [
+    "Giving and receiving",
+    recipe("faiths", groups.faiths, 2, 2),
+    "Which accounts describe different gifts to similar recipients?",
+  ],
+  [
+    "Voices in worship",
+    recipe("faiths", groups.faiths, 5),
+    "Pivot the table to read down one question.",
+  ],
+  [
+    "Objects in three museums",
+    recipe("countries", ["Algeria", "Iraq", "Yemen"], -1, 0, "Objects"),
+    "Open the examples and follow one object to its catalogue.",
+  ],
+  [
+    "The reach of a collection",
+    recipe("countries", ["Egypt", "Morocco", "Sudan"], -1, 0, "Faith & place"),
+    "Check where a building stands before drawing conclusions about a country.",
+  ],
+  [
+    "Where are the gaps?",
+    recipe("countries", groups.countries, -1, 1, "Writing", 2),
+    "Read the matrix. Which questions need more documentation?",
+  ],
+  [
+    "Manuscripts and memory",
+    recipe("faiths", ["Buddhism", "Hinduism", "Judaism"], -1, 0, "Collections"),
+    "Inspect the object descriptions, then compare the manuscript row.",
+  ],
+  [
+    "An imagined delay",
+    "/what-if/",
+    "Move a departure and check which dates still fit the route.",
+  ],
+];
+page(
+  "tours",
+  "Guided comparisons",
+  tours
+    .map(
+      ([t, u, p], i) =>
+        "<article><h2>" +
+        link(u, i + 1 + ". " + t) +
+        "</h2><p>" +
+        p +
+        "</p></article>",
+    )
+    .join(""),
+);
+page(
+  "about",
+  "About Compare",
+  `<p>Compare brings faith traditions and country collections into one table. Start with ${link("/tours/", "a guided comparison")} or choose ${link("/questions/", "a question")}. Select any answer to see its source and locator.</p>
+<h2>How to read the table</h2><p>Each answer gives an example. A Catholic fast does not describe every Christian fast. A museum may document a place beyond the country in its name. Similar practices do not establish a common origin. “Not recorded yet” describes a gap in this selection.</p>
+<p>Readings group selected examples by a named feature. These editorial comparisons await independent review. The ${link("/coverage/", "coverage audit")} measures the underlying collections, which are larger than this curated table.</p>
+<h2>Imagined journeys</h2><p>The ${link("/what-if/", "itinerary study")} checks whether dates and routes still fit after a change. An inconsistency cannot tell us which alternative history might have followed. Only the travel constraints in the study can be edited.</p>
+<h2>People and privacy</h2><p>AI agents built this edition. No human reviewer has approved the comparisons. There is no tracking or sign-in. Saved notes stay in this browser. Links contain the selection. Anyone with a link can read that selection on this website. Following an external citation opens its publisher’s site.</p><p>For corrections, give the collection editor the question, subject and source locator. For citation, include Compare, the question and subject, the snapshot date of 27 December 2026 and the linked source. Original editorial text is CC BY-SA 4.0. Individual sources retain their terms.</p>`,
+);
+page(
+  "engineering",
+  "From a record to an answer",
+  `<p>Open ${link(recipe("countries", ["Yemen", "Iraq"], 10), "the objects comparison")}. The Yemen column starts with an astrolabe. Its source opens a specific row of a specific revision. The identifier stays attached when the table is pivoted.</p>
+<h2>Collection → question → cell</h2><p>The ${link("https://github.com/amado2k5/compare-museums/blob/main/harvest/select.py", "selector")} filters catalogue records by type, retaining up to three sourced examples per cell in file order. The Islam adapter uses four manually checked YAML records. Other faith answers are editorial summaries with locators. The ${link("/coverage/", "audit")} counts records separately.</p><p>The browser reads a versioned selection from the URL fragment. It validates subjects, filters, row numbers and views against the local dataset. The table and evidence matrix use the same selected rows. Readings cover twelve questions with manually assigned features. The ${link("/what-if/14-what-if.md", "journey study")} uses a separate dataset.</p>
+<h2>Local build</h2><p>Run <code>node build.cjs</code>, then <code>python3 serve.py</code>. The generated pages include all 55 pairs. HTML provides a readable fallback. Browser scripts add interactive controls. The XLSX writer loads only when requested. Fonts, icons and scripts are local.</p><p>${link("https://github.com/amado2k5/compare-museums/blob/main/README.md", "Work remaining")} · ${link("/data/", "Data and revisions")} · ${link("https://github.com/amado2k5/compare-museums/blob/main/tests/browser.cjs", "Browser checks")}</p>`,
+);
+fs.mkdirSync("api", { recursive: true });
+fs.writeFileSync("api/questions.json", JSON.stringify(api, null, 2));
+fs.writeFileSync("api/readings.json", JSON.stringify(readings, null, 2));
+for (let path of ["api", "data"])
+  page(
+    path,
+    "Data and revisions",
+    "<p>Snapshot of 27 December 2026. Original entries link to their sources. See the source terms before reusing material.</p>" +
+      list([
+        link("/api/questions.json", "Questions, examples and sources · JSON"),
+        link("/api/readings.json", "Editorial features · JSON"),
+        link("/coverage/audit.json", "Coverage audit · JSON"),
+        link("/compare.json", "Museum revisions · JSON"),
+      ]) +
+      "<h2>Source repositories</h2>" +
+      list(
+        Object.keys(pins)
+          .sort()
+          .map((n) =>
+            link(
+              "https://github.com/amado2k5/" + n + "-museum/tree/" + pins[n],
+              n + " · " + pins[n].slice(0, 12),
+            ),
+          ),
+      ),
+  );
+page(
+  "shared",
+  "Shared practices",
+  "<p>Each page compares five examples on one feature. Similarity does not establish a shared origin. These groupings still need independent review.</p>" +
+    list(
+      Object.entries(readings).map(([k, [common, feature, values]]) => {
+        const i = faith.findIndex((q) => q.topic === k),
+          slug = "shared/" + k.toLowerCase().replaceAll(" ", "-");
+        page(
+          slug,
+          k,
+          "<p>" +
+            E(common) +
+            "</p><h2>" +
+            E(feature) +
+            "</h2>" +
+            list(groups.faiths.map((n, j) => n + " · " + E(values[j]))) +
+            link(
+              recipe("faiths", groups.faiths, i, 2),
+              "Edit this comparison",
+            ) +
+            detail(faith[i], groups.faiths),
+        );
+        return link("/" + slug + "/", k + " · " + common);
+      }),
+    ),
+);
+page('api','API and MCP',`<p>Read sourced comparisons without an account. Preserve the source URL, locator, credit and terms for each example. A gap means the collection has no answer yet.</p>
+<h2>HTTP API</h2><p>Start with <a href="/api/v1/index.json">the question catalogue</a> or the <a href="/openapi/v1.json">OpenAPI description</a>. Use the identifier and subject names exactly as listed.</p>
+<p><a href="/api/v1/search?q=fasting">Search for fasting</a> · <a href="/api/v1/compare?id=faiths-when-do-people-fast&amp;left=Islam&amp;right=Judaism">Compare two examples</a> · <a href="/data/">Download data</a></p>
+<h2>Read-only MCP</h2><p>Use Streamable HTTP with <code>https://compare.islam.museum/v1/graph/mcp</code>. The stateless endpoint supports initialize, tools/list and tools/call. Send JSON-RPC via POST. No account is required.</p>
+<p>Use <code>search_questions</code> to find an identifier, <code>get_question</code> to open it and <code>compare_subjects</code> for a pair. Each answer links to evidence. No tool can change a record.</p>
+<h2>Crawler discovery</h2><p><a href="/.well-known/api-catalog">API catalogue</a> · <a href="/llms.txt">AI reader guide</a> · <a href="/robots.txt">Crawler rules</a> · <a href="/sitemap.xml">Sitemap</a></p>`)

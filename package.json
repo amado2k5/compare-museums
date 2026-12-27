@@ -1,0 +1,15 @@
+{
+  "name": "compare-museums",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs && node tools/pack.cjs",
+    "test": "node tests/selection.cjs && node what-if/test.cjs && python3 tests/site.py",
+    "browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "exceljs": "4.4.0",
+    "playwright": "1.62.1",
+    "wrangler": "4.177.0"
+  }
+}
