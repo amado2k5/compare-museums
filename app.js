@@ -261,7 +261,7 @@ function inspect(j, i) {
         : "<p>Not recorded yet. This selection lacks a sourced answer. It cannot tell us whether the practice or object exists.</p>") +
       "<details><summary>Why do I see this?</summary><p>" +
       (r?.pin
-        ? "Up to three examples from this museum, selected by record type and file order. A collection can include places and objects beyond its borders."
+        ? "Up to four examples from this museum, selected by record type and file order. A collection can include places and objects beyond its borders."
         : "This question is applied to every selected subject. Examples describe specific communities or practices. They do not speak for everyone.") +
       "</p></details>" +
       row("focus:" + j, "Compare this question") +

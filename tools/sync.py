@@ -15,6 +15,7 @@ def sync(apply):
     saved=json.load(open('upstreams.json'))
     folder=root/'.cache/sync'
     folder.mkdir(exist_ok=True,parents=True)
+    (folder/'candidate.patch').unlink(missing_ok=True)
     report={}
     for name,pin in sorted(saved.items()):
         assert re.fullmatch('[a-z-]+',name) and re.fullmatch('[0-9a-f]{40}',pin)
@@ -29,6 +30,8 @@ def sync(apply):
             if any(p.startswith('data/') for p in paths):row['status']='data'
             if len(files)>=300 or diff['status']!='ahead' or any(p.startswith(('schema/','registry/','site/lib/licence','tools/ingest/lib/types','workers/')) for p in paths) or (name=='islam-museum' and row['status']=='data'):
                 row['status']='requires adapter review'
+        if row['status']=='requires adapter review' and name!='islam-museum' and len(files)<300 and diff['status']=='ahead' and '--reviewed='+name+'@'+latest in sys.argv:
+            row['status']='data' if any(p.startswith('data/') for p in paths) else 'metadata'
         report[name]=row
         print(name,row['status'],latest[:12],len(row['changed']),flush=True)
     write(folder/'report.json',report)
