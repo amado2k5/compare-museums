@@ -17,6 +17,7 @@ for topic,q,c,k in [
  ('Faith & place','Which mosques appear in the records?','monument','mosque'),('Faith & place','Which churches are recorded?','monument','church'),('Faith & place','Which monasteries are recorded?','monument','monastery'),('Faith & place','Which shrines are recorded?','monument','shrine zawiya'),('Faith & place','Which religious communities have entries?','group','religious-community'),('Faith & place','Which temples are catalogued?','monument','temple'),('Faith & place','Which madrasas are listed?','monument','madrasa'),('Faith & place','Which ritual objects are listed?','object','ritual-object'),('Faith & place','Which mausoleums appear in the records?','monument','mausoleum'),('Faith & place','Which synagogues appear in the records?','monument','synagogue')]:add(topic,q,c,k)
 cut=len(qs)
 for q,c,k in [('Which places are documented?','place',''),('Which works appear in the collection?','work',''),('Which objects are catalogued?','object',''),('Which festivities have entries?','feast',''),('Which traditions have their own records?','tradition','school movement church sect'),('Which manuscripts are catalogued?','object','manuscript')]:add('Collections',q,c,k)
+existing=json.loads((out/'api/questions.json').read_text())
 for n in sorted(pins):
  sources_by_id={}
  for file in (root/'data'/n/'data'/'source').glob('*.jsonl'):
@@ -25,6 +26,11 @@ for n in sorted(pins):
     entry=json.loads(line); sources_by_id[entry['id']]=dict(source=entry['id'],credit=entry.get('label'),terms=entry.get('lic','Check source'))
  faith=n in 'christianity buddhism judaism hinduism islam'.split()
  subset=qs[cut:] if faith else qs[:cut]
+ previous=existing['faiths' if faith else 'countries'][-len(subset):]
+ priority={}
+ for a,q in zip(previous,subset,strict=True):
+  x=a['answers'].get(n.title())
+  priority[q['question']]=[v['loc'] for v in [x,*x.get('more',[])]] if x else []
  for f in sorted((root/'data'/n/'data').glob('*/*.jsonl')):
   group=[q for q in subset if f.parent.name in q['cla'].split()]
   if not group:continue
@@ -34,11 +40,15 @@ for n in sorted(pins):
    if str(r.get('label')).startswith('To be checked') or not r.get('src') or not r.get('label') or r.get('flags') or r.get('protect') or r.get('sensitive'):continue
    for q in group:
     if q['kinds'] and r['kind'] not in q['kinds']:continue
-    if len(q['answers'].get(n.title(),{}).get('more',[]))>=2:continue
+    keep=priority[q['question']]
+    current=q['answers'].get(n.title())
+    found=[current,*current.get('more',[])] if current else []
+    if r['id'] not in keep and sum(v['loc'] not in keep for v in found)>=max(0,4-len(keep)):continue
     item=record(n,str(f.relative_to(f.parents[1])),i,r)
     if any('odbl' in str(x).lower() or 'openstreetmap' in str(x).lower() for x in item['credits']):continue
-    if n.title() not in q['answers']:q['answers'][n.title()]=dict(item,more=[])
-    else:q['answers'][n.title()]['more'].append(item)
+    found=[{k:v for k,v in entry.items() if k!='more'} for entry in found]+[item]
+    found.sort(key=lambda x:keep.index(x['loc']) if x['loc'] in keep else len(keep))
+    q['answers'][n.title()]=dict(found[0],more=found[1:])
 for i,(slug,label) in enumerate([('place/mecca','Mecca · مكة المكرمة'),('work/quran',"The Qur’an · القرآن"),('object/astrolabe-umar-ibn-yusuf','Astrolabe of Umar ibn Yusuf'),('practice/eid-al-fitr','Eid al-Fitr')]):
  qs[cut+i]['answers']['Islam']=record('islam',slug+'.yaml',1,dict(label=label,id=slug,kind=slug.split('/')[0]))
 for q in qs:

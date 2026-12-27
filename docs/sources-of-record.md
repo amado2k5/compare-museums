@@ -1,6 +1,6 @@
 # Reviewed revisions
 
-- [algeria-museum · 0524821f381417994f517e64284d0011e3a44103](https://github.com/amado2k5/algeria-museum/tree/0524821f381417994f517e64284d0011e3a44103)
+- [algeria-museum · 86bcf2405a6b4642c5277361f82bee522ca82c8e](https://github.com/amado2k5/algeria-museum/tree/86bcf2405a6b4642c5277361f82bee522ca82c8e)
 - [buddhism-museum · d86f921b5674ce6f6959a1ac5f6bc10a48cc7141](https://github.com/amado2k5/buddhism-museum/tree/d86f921b5674ce6f6959a1ac5f6bc10a48cc7141)
 - [christianity-museum · c63554a0a8163547b89e935e81fe73b13d6496df](https://github.com/amado2k5/christianity-museum/tree/c63554a0a8163547b89e935e81fe73b13d6496df)
 - [egypt-museum · 3f99a100bbb56c2ba74306f3eed768b9e8a01dc3](https://github.com/amado2k5/egypt-museum/tree/3f99a100bbb56c2ba74306f3eed768b9e8a01dc3)
@@ -9,11 +9,11 @@
 - [iraq-museum · ce82e9f8a46f71c1d1a794df82e9490eefaa3511](https://github.com/amado2k5/iraq-museum/tree/ce82e9f8a46f71c1d1a794df82e9490eefaa3511)
 - [islam-museum · 976078f81c17710a81ee31a2325fcf66800bd802](https://github.com/amado2k5/islam-museum/tree/976078f81c17710a81ee31a2325fcf66800bd802)
 - [judaism-museum · 00b7feec14cd63ebe16c04f94dd0528a5ffffa11](https://github.com/amado2k5/judaism-museum/tree/00b7feec14cd63ebe16c04f94dd0528a5ffffa11)
-- [morocco-museum · c62f6b04bed9295dbe49c1c279455a92a1b74a1f](https://github.com/amado2k5/morocco-museum/tree/c62f6b04bed9295dbe49c1c279455a92a1b74a1f)
+- [morocco-museum · f34f034a2373abf8eaf70f8a5ca0c5e8629fb923](https://github.com/amado2k5/morocco-museum/tree/f34f034a2373abf8eaf70f8a5ca0c5e8629fb923)
 - [museum-engine · 4d0d00eb05b62232db1df5d45f0ecf264e6f07d9](https://github.com/amado2k5/museum-engine/tree/4d0d00eb05b62232db1df5d45f0ecf264e6f07d9)
 - [pakistan-museum · 77170828c35a3760666e8b5278aa33ed0344555f](https://github.com/amado2k5/pakistan-museum/tree/77170828c35a3760666e8b5278aa33ed0344555f)
-- [religions-engine · 42964d68d6820e4263cb4be6aa05507466659ffc](https://github.com/amado2k5/religions-engine/tree/42964d68d6820e4263cb4be6aa05507466659ffc)
-- [sudan-museum · bcdf0b9bd30199fd56a7c4398b575310ed731a15](https://github.com/amado2k5/sudan-museum/tree/bcdf0b9bd30199fd56a7c4398b575310ed731a15)
+- [religions-engine · 05a47637792f76ae798f04e9a6e4187ed4f2830f](https://github.com/amado2k5/religions-engine/tree/05a47637792f76ae798f04e9a6e4187ed4f2830f)
+- [sudan-museum · e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69](https://github.com/amado2k5/sudan-museum/tree/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69)
 - [syria-museum · d18e47db21a3ac0ad7479a95c7ee08cc9ac635a0](https://github.com/amado2k5/syria-museum/tree/d18e47db21a3ac0ad7479a95c7ee08cc9ac635a0)
 - [turkey-museum · f88f6bfd9ce17d1ca3ae977676a7f21217794517](https://github.com/amado2k5/turkey-museum/tree/f88f6bfd9ce17d1ca3ae977676a7f21217794517)
-- [yemen-museum · f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1](https://github.com/amado2k5/yemen-museum/tree/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1)
+- [yemen-museum · d609a5984f206eb4a838023464e40c1ad9f96b61](https://github.com/amado2k5/yemen-museum/tree/d609a5984f206eb4a838023464e40c1ad9f96b61)

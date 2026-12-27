@@ -7,3 +7,5 @@ This site compares selected museum records and sourced faith examples. An absent
 Use Node 22 or newer and Python 3. Run `npm run build`, `npm test` and `python3 serve.py` for the static site at http://127.0.0.1:4173/. To test the Worker, run `npm ci`, then `node tools/release.mjs local` and `npx wrangler dev --local`. Browser tests need Chrome installed. Never publish the development server.
 
 The deployment workflow is manual. Validate the build and review a plan before publishing from main. See [release notes](docs/engineering/18-release.md) and [the engineering index](docs/engineering/README.md). Check source licences before reuse. No underlying source archives or private notes are distributed.
+
+[1,000 sourced pairs](https://compare.islam.museum/comparisons/) · [1,000 imagined itinerary changes](https://compare.islam.museum/scenarios/) · [Sync instructions](docs/engineering/19-sync.md)

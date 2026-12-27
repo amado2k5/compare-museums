@@ -1,7 +1,7 @@
 [
   {
     "museum": "algeria",
-    "commit": "0524821f381417994f517e64284d0011e3a44103",
+    "commit": "86bcf2405a6b4642c5277361f82bee522ca82c8e",
     "level": 1,
     "counts": {
       "records": 36,
@@ -436,15 +436,15 @@
   },
   {
     "museum": "morocco",
-    "commit": "c62f6b04bed9295dbe49c1c279455a92a1b74a1f",
+    "commit": "f34f034a2373abf8eaf70f8a5ca0c5e8629fb923",
     "level": 1,
     "counts": {
-      "records": 10648,
-      "wikidata": 10068,
+      "records": 11026,
+      "wikidata": 10150,
       "im": 97,
-      "sourced": 10648,
-      "named": 10086,
-      "dates": 5778,
+      "sourced": 11026,
+      "named": 10168,
+      "dates": 6134,
       "explicit": 37,
       "geo": 3824,
       "geoPrecision": 3822,
@@ -530,7 +530,7 @@
   },
   {
     "museum": "sudan",
-    "commit": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+    "commit": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
     "level": 1,
     "counts": {
       "records": 38,
@@ -651,7 +651,7 @@
   },
   {
     "museum": "yemen",
-    "commit": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+    "commit": "d609a5984f206eb4a838023464e40c1ad9f96b61",
     "level": 1,
     "counts": {
       "records": 37,

@@ -3,8 +3,9 @@
   "private": true,
   "scripts": {
     "build": "node build.cjs && node tools/pack.cjs",
-    "test": "node tests/selection.cjs && node what-if/test.cjs && python3 tests/site.py",
-    "browser": "node tests/browser.cjs"
+    "test": "node tests/selection.cjs && node what-if/test.cjs && python3 tests/site.py && node tests/library.cjs",
+    "browser": "node tests/browser.cjs",
+    "sync": "python3 tools/sync.py"
   },
   "devDependencies": {
     "axe-core": "4.14.1",

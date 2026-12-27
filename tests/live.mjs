@@ -15,3 +15,12 @@ assert((await post('tools/list',{})).result.tools.length>=3)
 assert.deepEqual((await post('tools/call',{name:'compare_subjects',arguments:args})).result.structuredContent,expected)
 assert((await post('tools/call',{name:'invalid',arguments:{}})).error)
 console.log('Discovery, pages, API and MCP verified at',base)
+for(let [kind,q] of [['comparison','Islam'],['scenario','Morocco']]){
+ const list=JSON.parse(await get('/api/v1/'+kind+'/index.json'))
+ assert.equal(list.items.length,1000)
+ const hit=(await post('tools/call',{name:'search_cases',arguments:{kind,q}})).result.structuredContent.matches[0]
+ const item=(await post('tools/call',{name:'get_case',arguments:{kind,id:hit.id}})).result.structuredContent
+ assert.deepEqual(item,JSON.parse(await get(new URL(hit.href).pathname)))
+ assert.match(await get(new URL(hit.url).pathname),kind==='scenario'?/Imagined/:/Two examples/)
+}
+console.log('Both case libraries verified via HTTP and MCP')

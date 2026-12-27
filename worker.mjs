@@ -3,11 +3,21 @@ import questions from './api/questions.json'
 const base='https://compare.islam.museum'
 const catalog=Object.entries(questions).flatMap(([group,rows])=>rows.map(r=>{const id=group+'-'+r.question.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'');return {id,group,url:base+'/questions/'+id+'/',...r}}))
 const json=(x,status=200)=>Response.json(x,{status})
-const tools=[['search_questions','Find questions by topic, subject or wording',['q']],['get_question','Get all examples and sources for a question',['id']],['compare_subjects','Return two cited answers using exact subject names',['id','left','right']]]
+const tools=[['search_cases','Find up to 20 cited comparisons or imagined journeys. Kind is comparison or scenario.',['kind','q']],['get_case','Read one cited case. Imagined journeys are never factual claims.',['kind','id']],['search_questions','Find questions by topic, subject or wording',['q']],['get_question','Get all examples and sources for a question',['id']],['compare_subjects','Return two cited answers using exact subject names',['id','left','right']]]
 const schema=()=>tools.map(([name,description,required])=>({name,description,inputSchema:{type:'object',properties:Object.fromEntries(required.map(k=>[k,{type:'string',minLength:1,maxLength:180}])),required,additionalProperties:false},annotations:{readOnlyHint:true,destructiveHint:false,openWorldHint:false}}))
 async function run(name,args,env){
  const def=tools.find(t=>t[0]===name)
  if(!def||!args||typeof args!=='object'||Object.keys(args).length!==def[2].length||!def[2].every(k=>typeof args[k]==='string'&&args[k].trim()&&args[k].length<=180))throw Error('Invalid tool or arguments')
+ if(name==='get_case'||name==='search_cases'){
+ if(!['comparison','scenario'].includes(args.kind))throw Error()
+ const key='/api/v1/'+args.kind+'/'
+ if(name==='get_case'){
+ if(!/^[a-f0-9]{16}$/.test(args.id))throw Error()
+ return (await asset(key+args.id+'.json',env)).json()
+ }
+ const list=await (await asset(key+'index.json',env)).json()
+ return {kind:args.kind,matches:list.items.filter(x=>(x.title+' '+x.topic+' '+x.detail).toLowerCase().includes(args.q.trim().toLowerCase())).slice(0,20)}
+ }
  if(name==='search_questions')return {matches:catalog.filter(r=>[r.topic,r.question,...Object.keys(r.answers)].join(' ').toLowerCase().includes(args.q.trim().toLowerCase())).map(({answers,...r})=>({...r,subjects:Object.keys(answers)}))}
  const a=catalog.find(r=>r.id===args.id)
  if(!a)throw Error('Unknown question')
