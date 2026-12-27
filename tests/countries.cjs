@@ -8,8 +8,8 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   p.setDefaultTimeout(9000)
   await p.goto(base+'countries/all/')
   await p.waitForSelector('#grid table')
-  assert.equal(await p.locator('tbody tr').count(),105)
-  assert.equal(await p.locator('tbody td button:not(.gap)').count(),1050)
+  assert.equal(await p.locator('tbody tr').count(),25)
+  assert.equal(await p.locator('tbody td button:not(.gap)').count(),250)
   for(const width of [375,1280,2560]){
    await p.setViewportSize({width,height:920})
    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
@@ -35,6 +35,6 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   await p.goto(base+'comparisons/#edition=16')
   await p.waitForFunction(()=>document.querySelector('#found')?.textContent.includes('500 matches'))
   assert.deepEqual(errors,[])
-  console.log('105 questions, ten countries, charts, sharing, Markdown and volume 16 verified')
+  console.log('1,000 questions, ten countries, charts, sharing, Markdown and volume 16 verified')
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

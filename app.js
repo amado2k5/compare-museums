@@ -24,8 +24,8 @@ const groups = {
       ),
   },
   data = {
-    faiths: [...(window.faith || []), ...collections, ...window.faithDepth],
-    countries: [...country,...(window.countryDepth || [])],
+    faiths: [...(window.faith || []), ...collections, ...window.faithDepth,...(window.studies?.faiths || [])],
+    countries: [...country,...(window.countryDepth || []),...(window.studies?.countries || [])],
   },
   original = [
     "बौद्ध धर्म",
@@ -77,6 +77,7 @@ const modes = ["All answers", "All recorded", "With gaps", "Gaps only"],
     view: 0,
     pivot: false,
     q: -1,
+    page: 0, term: "",
   });
 let state,
   rows,
@@ -91,6 +92,10 @@ function read() {
     if (location.hash.length < 3500)
       x = JSON.parse(decodeURIComponent(location.hash.slice(1)));
   } catch {}
+  if (x && typeof x === "object") {
+    x.page=Number.isSafeInteger(x.page)&&x.page>=0&&x.page<100?x.page:0;
+    x.term=typeof x.term==="string"?x.term.slice(0,100):"";
+  }
   let parts = location.pathname.split("/").filter(Boolean),
     g = Object.hasOwn(groups, parts[0]) ? parts[0] : "faiths";
   if (
@@ -138,7 +143,8 @@ function change(p, track = true) {
     historyBack.push(state);
     forward = [];
   }
-  state = { ...state, ...p };
+  const resetPage = ["term","q","topic","s","filter"].some(key => key in p);
+  state = { ...state, page:resetPage ? 0 : state.page, ...p };
   if (p.s && !data[state.g].some(a => (!a.section || state.s.every(n => a.answers[n])) && (state.topic === "All topics" || state.topic === a.topic || state.topic === a.section) && (state.q < 0 || data[state.g][state.q] === a)))
     state = {...state, q:-1, topic:"All topics"};
   history.replaceState(null, "", url(state));
@@ -172,8 +178,18 @@ function render() {
   const sections = [...new Set(eligible.map(a => a.section).filter(Boolean))];
   let topics = ["All topics", ...sections, ...new Set(eligible.map((x) => x.topic))];
   shown = comparison.select(rows, state);
+  const words=(state.term||"").toLowerCase().trim().split(/\s+/).filter(Boolean);
+  if(words.length) shown=shown.filter(a=>{
+    const hay=[a.question,a.section,a.topic,a.study,...s.map(n=>a.answers[n]?.source)].join(" ").toLowerCase();
+    return words.every(w=>hay.includes(w));
+  });
   let available = shown.length;
   if (view === 2) shown = shown.filter(reading);
+  const pageSize=25, pages=Math.max(1,Math.ceil(shown.length/pageSize));
+  const page=Math.min(state.page||0,pages-1),offset=page*pageSize;
+  const visible=view>=2?shown:shown.slice(offset,offset+pageSize);
+  const paging=view>=2?"":`<div class="paging"><span aria-live="polite">${visible.length ? (offset+1)+"–"+(offset+visible.length)+" of " : ""}${shown.length.toLocaleString("en")} questions</span>
+  ${pages<=1?"":`<button type="button" id="prevRows" ${page===0?"disabled":""}>Previous</button><select id="pageRows" aria-label="Page">${Array.from({length:pages},(_,i)=>`<option value="${i}" ${i===page?"selected":""}>Page ${i+1}</option>`).join("")}</select><button type="button" id="nextRows" ${page+1===pages?"disabled":""}>Next</button>`}</div>`;
   let missing = shown.reduce(
       (v, a) => v + s.filter((n) => !a.answers[n]).length,
       0,
@@ -184,8 +200,14 @@ function render() {
     `<div class="wrap"><a href="/" class="brand">${wheel(true)}Compare <small>islam.museum</small></a><nav>${nav}</nav><div class="flex">${icon("theme", document.documentElement.classList.contains("dark") ? "sun" : "moon", "Switch theme")}${B("export", I("download") + "Export", "action")}${B("explore", I("menu"), "mobile square", "Menu")}</div></div>`;
   let sub = (n, i) => dot(i) + E(n) + (n===names[n]?"":" <bdi>" + E(names[n]) + "</bdi>"),
     question = (a) => `<small>${E(a.topic)}</small>${E(a.question)}`;
+  function passage(r) {
+    if (!r.focus) return E(r.text);
+    const match=new RegExp("\\b"+r.focus+"\\b","i").exec(r.text);
+    const text=match?E(r.text.slice(0,match.index))+"<mark>"+E(match[0])+"</mark>"+E(r.text.slice(match.index+match[0].length)):E(r.text);
+    return text+'<small class="verse">'+E(r.loc)+'</small>';
+  }
   function chart(a, r) {
-    if (view || !a.indicator || !r || s.length < 2) return "";
+    if (view || !(a.indicator || Number.isFinite(r?.value)) || !r || s.length < 2) return "";
     const values = s.map(n => a.answers[n].value);
     const max = Math.max(...values);
     if (max <= 0 || Math.min(...values) < 0) return "";
@@ -202,32 +224,34 @@ function render() {
         ? ""
         : B(
             "cell:" + a.i + ":" + i,
-            `${!view && !pivot ? '<span class="mobile">' + dot(i) + n + " </span>" : ""}${!r ? "Not recorded yet" : view ? "✓ Recorded" : E(r.text) + chart(a,r) + (r.more?.length ? ' <span class="text">+' + r.more.length + " more</span>" : "")}${!view ? I("arrow-up-right") : ""}`,
+            `${!view && !pivot ? '<span class="mobile">' + dot(i) + n + " </span>" : ""}${!r ? "Not recorded yet" : view ? "✓ Recorded" : passage(r) + chart(a,r) + (r.more?.length ? ' <span class="text">+' + r.more.length + " more</span>" : "")}${!view ? I("arrow-up-right") : ""}`,
             r ? "" : "gap",
             "",
           )) +
       "</td>"
     );
   };
-  let head = pivot ? shown.map(question) : s.map(sub),
+  let head = pivot ? visible.map(question) : s.map(sub),
     body = pivot
-      ? s.map((n, i) => [sub(n, i), shown.map((a) => cell(a, n, i))])
-      : shown.map((a) => [question(a), s.map((n, i) => cell(a, n, i))]);
+      ? s.map((n, i) => [sub(n, i), visible.map((a) => cell(a, n, i))])
+      : visible.map((a) => [question(a), s.map((n, i) => cell(a, n, i))]);
   $("main").innerHTML =
     `<section class="intro">${wheel()}<div class="eyebrow">Comparison workspace</div><h1>Compare ${B("group", g + I("chevron-down"))}</h1><div class="subjects">${s.map((n, i) => '<span class="chip">' + B("edit:" + i, dot(i) + n, "", "Arrange " + n) + (s.length > 1 ? iconRemove(i, n) : "") + "</span>").join("")}${s.length < groups[g].length ? B("add", I("plus") + "Add " + (g === "faiths" ? "faith" : "country"), "add") : ""}</div></section>
  <div class="flex exampleLinks"><button type="button" class="outline" data-share>Share this comparison</button>${B("examples","Browse examples","outline")}<a href="/comparisons/">15,248 comparisons</a><a href="/what-if/">10,000 what-ifs</a>${shown.length ? B("md", I("download")+"Markdown", "outline") : ""}</div>
- ${g === "countries" ? `<div class="flex exampleLinks"><a href="/countries/all/">All ten countries · 105 shared questions</a>
- <a href="${url({...state,topic:"World Heritage",filter:1,view:0,q:-1,pivot:false})}">World Heritage</a>
- <a href="${url({...state,topic:"Museum histories",filter:1,view:0,q:-1,pivot:false})}">Museum histories</a>
- <a href="${url({...state,topic:"Population and age",filter:1,view:0,q:-1,pivot:false})}">Population and age</a>
+ ${g === "countries" ? `<div class="flex exampleLinks"><a href="/countries/all/">All ten countries · 1,000 shared questions</a>
+ <a href="${url({...state,page:0,term:"",topic:"World Heritage",filter:1,view:0,q:-1,pivot:false})}">World Heritage</a>
+ <a href="${url({...state,page:0,term:"",topic:"Museum histories",filter:1,view:0,q:-1,pivot:false})}">Museum histories</a>
+ <a href="${url({...state,page:0,term:"",topic:"Population and age",filter:1,view:0,q:-1,pivot:false})}">Population and age</a>
  <a href="/about/">Sources and methods</a></div>` : `<div class="flex exampleLinks exploreFaith"><strong>Explore</strong>
- <a href="/faiths/all/">All five faiths · 100 questions</a>
- <a href="/faiths/christianity/judaism/">Judaism &amp; Christianity · 132 questions</a>
- <a href="/faiths/buddhism/hinduism/">Buddhism &amp; Hinduism · 116 questions</a></div>`}
+ <a href="/faiths/all/">All five faiths · 1,000 questions</a>
+ <a href="/faiths/christianity/judaism/">Judaism &amp; Christianity · 1,032 questions</a>
+ <a href="/faiths/buddhism/hinduism/">Buddhism &amp; Hinduism · 1,016 questions</a></div>`}
+ <div class="questionFinder"><form id="questionSearch"><input type="search" maxlength="100" id="query" aria-label="Search questions" placeholder="Search questions, topics or sources" value="${E(state.term||"")}"><button class="action">Search</button>${state.term?'<button type="button" id="clearSearch">Clear</button>':""}</form>${paging}</div>
  <div class="bar"><div class="flex">${select("Topic", topics, topic, sections, eligible)}${select("Filter", modes, modes[filter])}<span class="count">${total - missing}/${total} recorded</span></div><div class="tools">${B("table", I("table-2") + "Table", view ? "" : "on")}${B("matrix", I("grid-3x3") + "Matrix", view === 1 ? "on" : "")}${g === "faiths" ? B("reading", I("book-open") + "Readings", view === 2 ? "on" : "") : B("map", I("map-pin") + "Map", view === 3 ? "on" : "")}<span class="divider"></span>${B("pivot", I("repeat-2") + "Pivot", pivot ? "on" : "")}<span class="divider"></span>${icon("undo", "undo-2", "Undo")}${icon("redo", "redo-2", "Redo")}${icon("save", "bookmark", "Save or open comparison")}<button id="focusTable" class="outline" type="button">Expand table</button></div></div>
  ${q >= 0 ? B("all", "Show all questions", "outline") : ""}
  ${view === 2 ? '<p class="notice">Editorial comparisons for ' + shown.length + " of " + available + " questions. Select a subject to check its source. These examples do not describe every community.</p>" : view === 1 ? '<p class="notice">The matrix shows which questions have evidence. Select a mark to read the record.</p>' : ""}
- ${!view && shown.some(a=>a.indicator) ? '<p class="metricNote">Each measure uses one year across all ten countries. Figures may be estimates. Bars compare the selected countries within each question.</p>' : ""}
+ ${!view && visible.some(a=>a.indicator || a.study && Number.isFinite(a.answers[s[0]]?.value)) ? '<p class="metricNote">Each measure uses one year across all ten countries. Figures may be estimates. Bars compare the selected countries within each question.</p>' : ""}
+ ${visible.some(a=>a.study?.startsWith("reading-"))?'<p class="metricNote">Close reading · Compare the highlighted words in context. These are selected English passages, and the same word can have different meanings. <a href="/about/">Editions and method</a></p>':""}
  <div id="grid" tabindex="0" role="region" aria-label="Comparison table" class="scroller">${!shown.length ? '<div style="padding:30px">No results for this selection. ' + B("all", "Clear filters", "text") + "</div>" : view === 3 ? mapped() : view === 2 ? shown.map(reading).join("") : `<table class="${view ? "matrix" : ""} ${pivot ? "pivot" : ""}" style="min-width:${(head.length + 1) * (view ? 175 : 224)}px"><thead><tr><th><span class="kicker">${pivot ? "Subject" : "Question"} · ${body.length}</span></th>${head.map((h) => '<th scope="col">' + h + "</th>").join("")}</tr></thead><tbody>${body.map(([h, c]) => '<tr><th scope="row">' + h + "</th>" + c.join("") + "</tr>").join("")}</tbody></table>`}</div>
  <p id="sourcesizes"> <a href="/coverage/">Check coverage</a></p>
  ${g==="faiths" ? "<p>Each example describes a particular community or passage. Traditions can share texts, including the Hebrew Bible in Jewish and Christian readings.</p>" : ""}
@@ -241,8 +265,20 @@ function render() {
   fetch("/coverage/audit.json").then(r=>r.json()).then(items=>{
    sizing.prepend(s.map(n=>n+" · "+eligible.filter(a=>a.answers[n]).length+" answers · "+items.find(x=>x.museum===n.toLowerCase()).counts.records.toLocaleString("en")+" museum records").join(" / ")+". ")
   }).catch(()=>{})
+  $("#questionSearch").onsubmit=e=>{
+    e.preventDefault();
+    change({term:$("#query").value.trim(),q:-1,topic:"All topics",view:0});
+    $("#query").focus();
+  };
+  if($("#clearSearch"))$("#clearSearch").onclick=()=>change({term:"",q:-1});
+  if($("#pageRows")){
+    const navigate=(i,id)=>{change({page:i});$(id)?.focus({preventScroll:true});};
+    $("#prevRows").onclick=()=>navigate(page-1,"#prevRows");
+    $("#nextRows").onclick=()=>navigate(page+1,"#nextRows");
+    $("#pageRows").onchange=e=>navigate(+e.target.value,"#pageRows");
+  }
   $("#Topic").onchange = (e) =>
-    change({ topic: topics[e.target.value], q: -1 });
+    change({ topic: topics[e.target.value], term:"",q: -1 });
   $("#Filter").onchange = (e) => change({ filter: +e.target.value });
   $("[data-act=undo]").disabled = !historyBack.length;
   $("[data-act=redo]").disabled = !forward.length;
@@ -393,7 +429,7 @@ function pairs(rs, ns, gaps = false) {
             URL: t.url || "",
             Revision: t.pin || "",
             References: (t.references || []).join(" | "),
-            Credit: t.pin
+            Credit: t.pin || t.credits
               ? credit(t)
               : "Compare · CC BY-SA 4.0 · sources retain their rights",
             Snapshot: "2026-12-27",
@@ -771,7 +807,7 @@ document.addEventListener("click", async (e) => {
       inspect(i, +y);
       break;
     case "all":
-      change({ view: 0, topic: "All topics", q: -1, filter: 0 });
+      change({ view: 0, topic: "All topics", q: -1, term:"",filter: 0 });
       break;
     case "focus":
       change({ q: i, view: 0, filter: 0 });

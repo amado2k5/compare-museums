@@ -3,7 +3,17 @@ global.window = global;
 for (const n of ["faith", "museum", "faith-depth", "readings"]) require("./" + n + ".js");
 const countryDepth = [...require("./harvest/countries/heritage.json"), ...require("./harvest/countries/indicators.json")];
 fs.writeFileSync("country-depth.js", "window.countryDepth="+JSON.stringify(countryDepth)+";\n");
-const data = { faiths: [...faith, ...collections, ...faithDepth], countries: [...country,...countryDepth] },
+const studies=Object.fromEntries(["faiths","countries"].map(group=>[group,
+ fs.readFileSync("harvest/studies/"+group+".jsonl","utf8").trim().split("\n").map(line=>JSON.parse(line))]));
+// Share repeated text across subjects in the browser while retaining full API records.
+const dictionary=[], refs=new Map();
+const compact=JSON.stringify(studies,(_,v)=>{
+ if(typeof v!=="string" || v.length<12) return v;
+ if(!refs.has(v)){refs.set(v,dictionary.length); dictionary.push(v)}
+ return {ref:refs.get(v)};
+});
+fs.writeFileSync("study-data.js","window.studies=(()=>{const words="+JSON.stringify(dictionary)+";return JSON.parse("+JSON.stringify(compact)+",(_,v)=>v?.ref===undefined?v:words[v.ref])})();\n");
+const data = { faiths: [...faith, ...collections, ...faithDepth,...studies.faiths], countries: [...country,...countryDepth,...studies.countries] },
   groups = {
     faiths: ["Buddhism", "Christianity", "Hinduism", "Islam", "Judaism"],
     countries:
@@ -65,7 +75,7 @@ function detail(a, s) {
   return (
     "<article><h3>" +
     E(a.question) +
-    "</h3>" +
+    "</h3>" + (a.study?.startsWith("reading-") ? "<p>Close reading · Each passage is a prompt for interpretation. The highlighted English term can have different meanings across translations. These examples do not define a whole faith.</p>" : "") +
     s
       .map((n) => {
         let r = a.answers[n];
@@ -77,7 +87,7 @@ function detail(a, s) {
             ? [r, ...(r.more || [])]
                 .map(
                   (z) =>
-                    E(z.text) + " " + link(z.url, z.source + " · " + z.loc),
+                    (z.focus ? E(z.text).replace(E(z.focus),"<mark>"+E(z.focus)+"</mark>") : E(z.text)) + " " + link(z.url, z.source + " · " + z.loc),
                 )
                 .join("<br>")
             : "Not recorded yet") +
@@ -98,7 +108,7 @@ for (let [g, ns] of Object.entries(groups)) {
   function table(s) {
     return (
       "<p>Examples from selected sources. Gaps describe this collection. AI agents prepared these examples without human review.</p>" +
-      data[g].filter(a => !a.section || s.every(n => a.answers[n])).map((a) => detail(a, s)).join("")
+      data[g].filter(a => !a.study && (!a.section || s.every(n => a.answers[n]))).map((a) => detail(a, s)).join("")
     );
   }
   for (let [i, n] of ns.entries())
@@ -203,7 +213,9 @@ page(
   `<p>Compare brings faith traditions and country collections into one table. Start with ${link("/tours/", "a guided comparison")} or choose ${link("/questions/", "a question")}. Select any answer to see its source and locator.</p>
 <h2>How to read the table</h2><p>Each answer gives an example. A Catholic fast does not describe every Christian fast. A museum may document a place beyond the country in its name. Similar practices do not establish a common origin. “Not recorded yet” describes a gap in this selection.</p>
 <p>Readings group selected examples by a named feature. These editorial comparisons await independent review. The ${link("/coverage/", "coverage audit")} measures the underlying collections, which are larger than this curated table.</p>
-<h2>Comparing countries</h2><p>The <a href="/countries/all/">ten-country table</a> includes museum records, UNESCO World Heritage sites, historical profiles from the <a href="https://github.com/factbook/factbook.json/tree/144d6977b2b01ac1cbd220de754c0a005616760b">World Factbook archive</a> and <a href="https://datatopics.worldbank.org/world-development-indicators/">World Development Indicators</a>. Archived names, territorial descriptions and observances reflect the cited profile. Historical examples refer to places within present-day countries.</p><p>For each indicator we choose the latest year in the snapshot with a value for all ten countries. Years differ across indicators. Estimates, reporting methods and geographic definitions can vary. Select a cell for its series code and source. Bars start at zero and scale to the largest visible value in that row. We omit bars for rows with negative values. Missing records are left blank in the source data.</p><h2>What-if scenarios</h2><p>Recorded places include attributed <a href="https://pleiades.stoa.org/downloads">Pleiades data</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The Met Open Access supplies object metadata. Tags and imagined branches are editorial additions. The model uses fixed choices and illustrative arithmetic. It cannot establish an alternative history.</p><p>Explore ${link("/scenarios/","10,000 historical questions")} based on distinct records from museum collections and UNESCO. The opening examples were written individually. Most other prompts use recurring patterns based on roles, relationships, activities or materials. A date tag describes the broad period of the evidence. A place or faith tag can reflect context. Every imagined outcome is a possibility to question. Each file includes the original source, and visitors can add their own ideas to a Markdown copy.</p><p>The ${link("/what-if/journey/", "itinerary study")} checks whether dates and routes still fit after a change. An inconsistency cannot tell us which alternative history might have followed. The 2,000 archived journey variations remain accessible by link outside the active scenario catalogue.</p>
+<h2>Reading across traditions</h2><p>The <a href="/faiths/all/">five-faith table</a> pairs 100 shared subject questions with 900 close-reading prompts. The latter show excerpts selected by matching English terms and inflections, then ranking for context and variety. A selected passage may invite a different interpretation of the term or leave the question open. Shared vocabulary cannot establish shared doctrine. Read the surrounding passages before drawing conclusions.</p>
+<p>The selections draw on the 1917 Jewish Publication Society Tanakh, the World English Bible New Testament, Pickthall’s Quran, Ganguli’s Mahabharata and Bhikkhu Sujato’s translations on SuttaCentral. These are limited selections from English editions. The Hebrew Bible also forms part of Christian scripture. Names, punctuation and archaic expressions reflect the editions. Ellipses indicate excerpts. Select a cell for the locator and source.</p>
+<h2>Comparing countries</h2><p>The expanded questions include the <a href="https://www.fao.org/faostat/en/">FAOSTAT</a> food balances, agriculture and land series, <a href="https://doi.org/10.23696/vdemds26">V-Dem v16</a> model estimates and <a href="https://doi.org/10.7910/DVN/LEJUQZ">UN General Assembly roll calls</a> compiled in <a href="https://cran.r-project.org/package=unvotes">unvotes</a>. For each motion we show recorded votes on the same date, including abstentions. A vote cannot summarise a country’s position over time. Food supply describes availability. Actual consumption may differ. V-Dem scores are uncertain estimates, with response anchors and intervals in the source panel where available.</p><p>The <a href="/countries/all/">ten-country table</a> includes museum records, UNESCO World Heritage sites, historical profiles from the <a href="https://github.com/factbook/factbook.json/tree/144d6977b2b01ac1cbd220de754c0a005616760b">World Factbook archive</a> and <a href="https://datatopics.worldbank.org/world-development-indicators/">World Development Indicators</a>. Archived names, territorial descriptions and observances reflect the cited profile. Historical examples refer to places within present-day countries.</p><p>For each indicator we choose the latest year in the snapshot with a value for all ten countries. Years differ across indicators. Estimates, reporting methods and geographic definitions can vary. Select a cell for its series code and source. Bars start at zero and scale to the largest visible value in that row. We omit bars for rows with negative values. Missing records are left blank in the source data.</p><h2>What-if scenarios</h2><p>Recorded places include attributed <a href="https://pleiades.stoa.org/downloads">Pleiades data</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The Met Open Access supplies object metadata. Tags and imagined branches are editorial additions. The model uses fixed choices and illustrative arithmetic. It cannot establish an alternative history.</p><p>Explore ${link("/scenarios/","10,000 historical questions")} based on distinct records from museum collections and UNESCO. The opening examples were written individually. Most other prompts use recurring patterns based on roles, relationships, activities or materials. A date tag describes the broad period of the evidence. A place or faith tag can reflect context. Every imagined outcome is a possibility to question. Each file includes the original source, and visitors can add their own ideas to a Markdown copy.</p><p>The ${link("/what-if/journey/", "itinerary study")} checks whether dates and routes still fit after a change. An inconsistency cannot tell us which alternative history might have followed. The 2,000 archived journey variations remain accessible by link outside the active scenario catalogue.</p>
 <h2>People and privacy</h2><p>AI agents built this edition. No human reviewer has approved the comparisons. There is no tracking or sign-in. Saved notes stay in this browser. Links contain the selection. Anyone with a link can read that selection on this website. Following an external citation opens its publisher’s site.</p><p>For corrections, give the collection editor the question, subject and source locator. For citation, include Compare, the question and subject, the snapshot date of 27 December 2026 and the linked source. Original editorial text is CC BY-SA 4.0. Individual sources retain their terms.</p>`,
 );
 page(

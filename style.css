@@ -936,3 +936,24 @@ header .wrap .flex{flex-wrap:wrap}
 .scale {display:block;background:var(--soft);margin-top:12px;height:6px;border-radius:4px}
 .scale span {display:block;background:var(--teal);height:100%;border-radius:inherit}
 .metricNote {font-size:15px;line-height:1.4;color:var(--mut);margin:8px 0 14px}
+.questionFinder,.questionFinder form,.paging{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.questionFinder{justify-content:space-between;margin:12px 0}
+.questionFinder form{flex:1;max-width:620px;min-width:250px}
+.questionFinder input{flex:1;width:100%;min-width:130px;border:1px solid var(--rule);background:var(--paper);color:var(--fg);border-radius:8px;padding:10px 14px;font:inherit}
+.questionFinder button{padding:9px 14px;font-size:15px}
+.paging span{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:600}
+.paging button,.paging select{border:1px solid var(--rule);background:var(--paper)}
+.bar select{max-width:min(300px,32vw)}
+#grid mark,article mark{background:#f6e7ab;color:#3e320c;border-radius:3px}
+.verse{display:block;margin-top:8px;letter-spacing:0;color:var(--teal);font-size:14px}
+@media screen {
+ .tableFocus main > .questionFinder{display:flex;margin:4px 0}
+ .tableFocus .questionFinder form{display:none}
+}
+@media(max-width:700px){
+ .questionFinder form{flex-basis:100%}
+ .paging{gap:6px;width:100%}
+ .paging span{width:100%;font-size:15px}
+ .bar select{max-width:52%}
+ .questionFinder input{font-size:16px}
+}
