@@ -1,0 +1,700 @@
+[
+  {
+    "museum": "algeria",
+    "commit": "0524821f381417994f517e64284d0011e3a44103",
+    "level": 1,
+    "counts": {
+      "records": 36,
+      "wikidata": 13,
+      "im": 0,
+      "sourced": 36,
+      "named": 13,
+      "dates": 8,
+      "explicit": 0,
+      "geo": 6,
+      "geoPrecision": 0,
+      "event": 4,
+      "place": 6,
+      "person": 10,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/tahert",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 8
+      },
+      {
+        "id": "place/sedrata",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 2
+      },
+      {
+        "id": "place/tiaret-province",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 2
+      }
+    ]
+  },
+  {
+    "museum": "buddhism",
+    "commit": "d86f921b5674ce6f6959a1ac5f6bc10a48cc7141",
+    "level": 0,
+    "counts": {
+      "records": 9,
+      "wikidata": 0,
+      "im": 0,
+      "sourced": 9,
+      "named": 0,
+      "dates": 1,
+      "explicit": 0,
+      "geo": 3,
+      "geoPrecision": 0,
+      "event": 0,
+      "place": 3,
+      "person": 0,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/anuradhapura",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/bodh-gaya",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/taxila",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      }
+    ]
+  },
+  {
+    "museum": "christianity",
+    "commit": "c63554a0a8163547b89e935e81fe73b13d6496df",
+    "level": 0,
+    "counts": {
+      "records": 9,
+      "wikidata": 0,
+      "im": 0,
+      "sourced": 9,
+      "named": 0,
+      "dates": 1,
+      "explicit": 0,
+      "geo": 3,
+      "geoPrecision": 0,
+      "event": 0,
+      "place": 3,
+      "person": 0,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/antioch",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/edessa",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/lalibela",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      }
+    ]
+  },
+  {
+    "museum": "egypt",
+    "commit": "3f99a100bbb56c2ba74306f3eed768b9e8a01dc3",
+    "level": 1,
+    "counts": {
+      "records": 124060,
+      "wikidata": 38554,
+      "im": 1330,
+      "sourced": 124060,
+      "named": 39215,
+      "dates": 62783,
+      "explicit": 561,
+      "geo": 19260,
+      "geoPrecision": 19260,
+      "event": 614,
+      "place": 17012,
+      "person": 14318,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/shablul-tene",
+        "needs": [
+          "crosswalk ID"
+        ],
+        "links": 1413
+      },
+      {
+        "id": "place/el-mahasna-sohag-desert",
+        "needs": [
+          "crosswalk ID"
+        ],
+        "links": 178
+      },
+      {
+        "id": "place/outside-the-zimam-aswan",
+        "needs": [
+          "crosswalk ID"
+        ],
+        "links": 141
+      }
+    ]
+  },
+  {
+    "museum": "hinduism",
+    "commit": "8070173b99b0b83c74b9fbbacee37199f8e35af8",
+    "level": 0,
+    "counts": {
+      "records": 10,
+      "wikidata": 0,
+      "im": 0,
+      "sourced": 10,
+      "named": 0,
+      "dates": 1,
+      "explicit": 0,
+      "geo": 3,
+      "geoPrecision": 0,
+      "event": 0,
+      "place": 3,
+      "person": 0,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/kanchipuram",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/madurai",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/ujjain",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      }
+    ]
+  },
+  {
+    "museum": "indonesia",
+    "commit": "b44d4c0a725cd9766ba99bc2c3be180dfa65f561",
+    "level": 1,
+    "counts": {
+      "records": 34,
+      "wikidata": 14,
+      "im": 0,
+      "sourced": 34,
+      "named": 14,
+      "dates": 16,
+      "explicit": 0,
+      "geo": 10,
+      "geoPrecision": 5,
+      "event": 1,
+      "place": 7,
+      "person": 5,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/banda-aceh",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 5
+      },
+      {
+        "id": "place/banda-besar",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/banda-neira",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 0
+      }
+    ]
+  },
+  {
+    "museum": "iraq",
+    "commit": "ce82e9f8a46f71c1d1a794df82e9490eefaa3511",
+    "level": 1,
+    "counts": {
+      "records": 30,
+      "wikidata": 18,
+      "im": 0,
+      "sourced": 30,
+      "named": 18,
+      "dates": 16,
+      "explicit": 0,
+      "geo": 7,
+      "geoPrecision": 0,
+      "event": 2,
+      "place": 6,
+      "person": 8,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/samarra",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 12
+      },
+      {
+        "id": "place/halabja",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 1
+      },
+      {
+        "id": "place/kirkuk",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 1
+      }
+    ]
+  },
+  {
+    "museum": "islam",
+    "commit": "976078f81c17710a81ee31a2325fcf66800bd802",
+    "level": 1,
+    "counts": {
+      "records": 81830,
+      "wikidata": 18964,
+      "im": 81830,
+      "sourced": 81811,
+      "named": 81811,
+      "dates": 16300,
+      "explicit": 13083,
+      "geo": 3974,
+      "geoPrecision": 3929,
+      "event": 5671,
+      "place": 4116,
+      "person": 14205,
+      "route": 0,
+      "caused": 44,
+      "causedSourced": 33,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/medina",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 1074
+      },
+      {
+        "id": "place/mecca",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 963
+      },
+      {
+        "id": "place/isfahan",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 149
+      }
+    ]
+  },
+  {
+    "museum": "judaism",
+    "commit": "00b7feec14cd63ebe16c04f94dd0528a5ffffa11",
+    "level": 0,
+    "counts": {
+      "records": 10,
+      "wikidata": 0,
+      "im": 0,
+      "sourced": 10,
+      "named": 0,
+      "dates": 1,
+      "explicit": 0,
+      "geo": 3,
+      "geoPrecision": 0,
+      "event": 0,
+      "place": 3,
+      "person": 0,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/babylon",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/elephantine",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      },
+      {
+        "id": "place/jerusalem",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 0
+      }
+    ]
+  },
+  {
+    "museum": "morocco",
+    "commit": "c62f6b04bed9295dbe49c1c279455a92a1b74a1f",
+    "level": 1,
+    "counts": {
+      "records": 10648,
+      "wikidata": 10068,
+      "im": 97,
+      "sourced": 10648,
+      "named": 10086,
+      "dates": 5778,
+      "explicit": 37,
+      "geo": 3824,
+      "geoPrecision": 3822,
+      "event": 265,
+      "place": 3141,
+      "person": 5241,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/ad-mercuri",
+        "needs": [
+          "crosswalk ID"
+        ],
+        "links": 1
+      },
+      {
+        "id": "place/aghlan",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 1
+      },
+      {
+        "id": "place/azemmour-mellah",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 1
+      }
+    ]
+  },
+  {
+    "museum": "pakistan",
+    "commit": "77170828c35a3760666e8b5278aa33ed0344555f",
+    "level": 1,
+    "counts": {
+      "records": 30,
+      "wikidata": 11,
+      "im": 0,
+      "sourced": 30,
+      "named": 11,
+      "dates": 12,
+      "explicit": 0,
+      "geo": 10,
+      "geoPrecision": 10,
+      "event": 3,
+      "place": 5,
+      "person": 3,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/mohenjo-daro",
+        "needs": [
+          "crosswalk ID"
+        ],
+        "links": 1
+      },
+      {
+        "id": "place/nankana-sahib",
+        "needs": [
+          "crosswalk ID"
+        ],
+        "links": 1
+      },
+      {
+        "id": "place/peshawar",
+        "needs": [
+          "crosswalk ID"
+        ],
+        "links": 1
+      }
+    ]
+  },
+  {
+    "museum": "sudan",
+    "commit": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+    "level": 1,
+    "counts": {
+      "records": 38,
+      "wikidata": 18,
+      "im": 0,
+      "sourced": 38,
+      "named": 18,
+      "dates": 16,
+      "explicit": 0,
+      "geo": 6,
+      "geoPrecision": 1,
+      "event": 5,
+      "place": 7,
+      "person": 7,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/old-dongola",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 13
+      },
+      {
+        "id": "place/qasr-ibrim",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 3
+      },
+      {
+        "id": "place/khartoum",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 1
+      }
+    ]
+  },
+  {
+    "museum": "syria",
+    "commit": "d18e47db21a3ac0ad7479a95c7ee08cc9ac635a0",
+    "level": 1,
+    "counts": {
+      "records": 24,
+      "wikidata": 8,
+      "im": 0,
+      "sourced": 24,
+      "named": 8,
+      "dates": 13,
+      "explicit": 0,
+      "geo": 5,
+      "geoPrecision": 5,
+      "event": 2,
+      "place": 4,
+      "person": 3,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": []
+  },
+  {
+    "museum": "turkey",
+    "commit": "f88f6bfd9ce17d1ca3ae977676a7f21217794517",
+    "level": 1,
+    "counts": {
+      "records": 38,
+      "wikidata": 13,
+      "im": 0,
+      "sourced": 38,
+      "named": 13,
+      "dates": 21,
+      "explicit": 3,
+      "geo": 7,
+      "geoPrecision": 0,
+      "event": 4,
+      "place": 5,
+      "person": 5,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/konya",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 10
+      },
+      {
+        "id": "place/ephesus",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 1
+      },
+      {
+        "id": "place/sivas",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 1
+      }
+    ]
+  },
+  {
+    "museum": "yemen",
+    "commit": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+    "level": 1,
+    "counts": {
+      "records": 37,
+      "wikidata": 5,
+      "im": 0,
+      "sourced": 37,
+      "named": 5,
+      "dates": 8,
+      "explicit": 0,
+      "geo": 4,
+      "geoPrecision": 0,
+      "event": 1,
+      "place": 4,
+      "person": 14,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/zabid",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 3
+      },
+      {
+        "id": "place/sanaa",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 2
+      },
+      {
+        "id": "place/taizz",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 2
+      }
+    ]
+  }
+]
