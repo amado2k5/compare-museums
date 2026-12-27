@@ -13,6 +13,8 @@ for(const [group,rows] of Object.entries(require('../api/questions.json')))for(c
  add('/api/v1/question/'+id+'.json',records[id])
 }
 const summary=Object.values(records).map(({answers,...r})=>({...r,subjects:Object.keys(answers),href:host+'/api/v1/question/'+r.id+'.json'}))
+fs.mkdirSync('dist',{recursive:true})
+fs.writeFileSync('dist/catalog.json',JSON.stringify(summary))
 const index={name:'Compare',version:'1.0.0',scope:'Selected examples. Gaps are unknown. AI-built, no human review. What-if scenarios are separate.',openapi:host+'/openapi/v1.json',mcp:host+'/v1/graph/mcp',questions:summary,sourceRevisions:require('../compare.json'),rights:'Original text CC BY-SA 4.0. Keep each record’s references, credits and terms.'}
 
 add('/data/index.json',{files:['/api/questions.json','/api/readings.json','/coverage/audit.json','/compare.json'].map(url=>({url:host+url,terms:index.rights}))})
@@ -45,7 +47,7 @@ add('/llms.txt',`# Compare · islam.museum
 - [15,248 cited comparisons](${host}/comparisons/)
 - [10,000 imagined historical scenarios, separate from recorded history](${host}/scenarios/)`,'text/plain')
 const types={js:'text/javascript',css:'text/css',json:'application/json',woff2:'font/woff2',txt:'text/plain',md:'text/markdown'}
-const allowed=['index.html','app.js','style.css','faith.js','faith-depth.js','readings.js','museum.js','country-depth.js','compare.json','packages/comparison/index.js','coverage/audit.json','coverage/README.md','coverage/contract.schema.json','what-if/14-what-if.md','what-if/study.js','what-if/page.js','api/questions.json','api/readings.json',...fs.readdirSync('assets').map(f=>'assets/'+f)]
+const allowed=['index.html','app.js','study-data.js','style.css','faith.js','faith-depth.js','readings.js','museum.js','country-depth.js','compare.json','packages/comparison/index.js','coverage/audit.json','coverage/README.md','coverage/contract.schema.json','what-if/14-what-if.md','what-if/study.js','what-if/page.js','api/questions.json','api/readings.json',...fs.readdirSync('assets').map(f=>'assets/'+f)]
 for(let dir of 'about api bench countries coverage data engineering faiths questions shared tours what-if'.split(' '))for(let f of fs.readdirSync(dir,{recursive:true}))if(f==='index.html'||f.endsWith('/index.html'))allowed.push(dir+'/'+f)
 for(let f of allowed.sort()){
  if(f.endsWith('.html')){

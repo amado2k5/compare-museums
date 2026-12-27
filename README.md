@@ -9,3 +9,9 @@ Use Node 22 or newer and Python 3. Run `npm run build`, `npm test` and `python3 
 The deployment workflow is manual. Validate the build and review a plan before publishing from main. See [release notes](docs/engineering/18-release.md) and [the engineering index](docs/engineering/README.md). Check source licences before reuse. No underlying source archives or private notes are distributed.
 
 [15,248 sourced pairs](https://compare.islam.museum/comparisons/) · [10,000 imagined historical scenarios](https://compare.islam.museum/scenarios/) · [Sync instructions](docs/engineering/19-sync.md)
+
+### Extending shared comparisons
+
+Append one JSON object per line in `harvest/studies/countries.jsonl` or `harvest/studies/faiths.jsonl`. Keep the order stable because links may refer to a question by index. Use a permanent unique study ID, section, topic and question. Include a sourced answer for each subject, with a locator, URL and attribution. Align numeric units and years within a row. For a reading prompt, choose a distinct excerpt from each edition, include the literal focus word and check its sense in context. A passage invites interpretation and cannot establish a whole tradition’s position.
+
+These files are curated snapshots separate from the museum sync. Update existing records in place when sources change. Saved links reopen the selection against current data. Run `npm run build` and `npm test` and include the generated pages, API and study-data.js in the release. Run `node tests/studies.cjs` with TEST_URL set to the running site for pagination, sharing and export checks.

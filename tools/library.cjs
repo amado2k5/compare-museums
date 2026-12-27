@@ -27,6 +27,7 @@ function simulations(){
 function comparisons(records){
  const tiers=[],keys=new Set()
  for(let q of Object.values(records)){
+ if(q.study)continue // New rows are composed on demand in the question workspace and compare API.
  const names=Object.keys(q.answers).sort()
  for(let [i,a] of names.entries())for(let b of names.slice(i+1)){
  const items=n=>{let {more=[],...r}=q.answers[n];return [r,...more].map(t=>({subject:n,...t}))}
