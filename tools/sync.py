@@ -71,10 +71,11 @@ def sync(apply):
         for i,group in enumerate(['countries','faiths']):
             pre,body=src[i].split('=',1)
             fresh=json.loads(body.rstrip(';'))
-            orig=old[group][-len(fresh):]
+            orig=[q for q in old[group] if not q.get('section')][-len(fresh):]
             for a,b in zip(orig,fresh,strict=True):
                 if a['question']!=b['question']:raise ValueError('Question mapping changed')
                 for subject,x in a['answers'].items():
+                    if not x.get('pin'):continue  # Editorial fallbacks load separately.
                     if subject not in changed:b['answers'][subject]=x
                     elif subject not in b['answers']:raise ValueError('Lost answer for '+subject)
                 for sub,x in b['answers'].items():

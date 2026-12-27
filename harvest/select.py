@@ -16,7 +16,7 @@ for topic,q,c,k in [
  ('Writing','Which written works are listed?','work','chronicle text written-work book literary-work'),('Writing','Which languages are listed?','topic','language'),('Writing','Which scripts are listed?','topic','script'),('Writing','Which chronicles are recorded?','work','chronicle'),('Writing','Which documents are catalogued as objects?','object','document'),
  ('Faith & place','Which mosques appear in the records?','monument','mosque'),('Faith & place','Which churches are recorded?','monument','church'),('Faith & place','Which monasteries are recorded?','monument','monastery'),('Faith & place','Which shrines are recorded?','monument','shrine zawiya'),('Faith & place','Which religious communities have entries?','group','religious-community'),('Faith & place','Which temples are catalogued?','monument','temple'),('Faith & place','Which madrasas are listed?','monument','madrasa'),('Faith & place','Which ritual objects are listed?','object','ritual-object'),('Faith & place','Which mausoleums appear in the records?','monument','mausoleum'),('Faith & place','Which synagogues appear in the records?','monument','synagogue')]:add(topic,q,c,k)
 cut=len(qs)
-for q,c,k in [('Which places are documented?','place',''),('Which works appear in the collection?','work',''),('Which objects are catalogued?','object',''),('Which festivities have entries?','feast',''),('Which traditions have their own records?','tradition','school movement church sect'),('Which manuscripts are catalogued?','object','manuscript')]:add('Collections',q,c,k)
+for q,c,k in [('Which places are documented?','place',''),('Which works appear in the collection?','work',''),('Which objects are catalogued?','object',''),('Which festivities have entries?','feast',''),('Which traditions have their own records?','tradition','school movement church sect family'),('Which manuscripts are catalogued?','object','manuscript')]:add('Collections',q,c,k)
 existing=json.loads((out/'api/questions.json').read_text())
 for n in sorted(pins):
  sources_by_id={}
@@ -26,7 +26,7 @@ for n in sorted(pins):
     entry=json.loads(line); sources_by_id[entry['id']]=dict(source=entry['id'],credit=entry.get('label'),terms=entry.get('lic','Check source'))
  faith=n in 'christianity buddhism judaism hinduism islam'.split()
  subset=qs[cut:] if faith else qs[:cut]
- previous=existing['faiths' if faith else 'countries'][-len(subset):]
+ previous=[q for q in existing['faiths' if faith else 'countries'] if not q.get('section')][-len(subset):]
  priority={}
  for a,q in zip(previous,subset,strict=True):
   x=a['answers'].get(n.title())

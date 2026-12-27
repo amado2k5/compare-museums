@@ -899,3 +899,37 @@ bdi,dialog button{font-family:Sans,Arabic,Devanagari,system-ui,sans-serif}
 dialog hr{width:100%}
 header .wrap{height:auto;min-height:72px;flex-wrap:wrap;gap:12px;padding:12px 0}
 header .wrap .flex{flex-wrap:wrap}
+
+/* Keep the comparison columns aligned with the workspace at every desktop width. */
+@media screen and (min-width: 1001px) {
+  body:has(#grid.scroller) :is(header .wrap, main, footer) {
+    width: calc(100% - 2 * clamp(24px, 2vw, 56px));
+  }
+  main:has(#grid.scroller) .intro {padding: 22px 0 14px}
+  main:has(#grid.scroller) .exampleLinks {margin-block: 8px}
+  #sourcesizes {margin-block: 10px; font-size: 15px}
+  #grid.scroller {max-height: 86dvh}
+  #grid table:not(.pivot) thead th:first-child {width: clamp(220px, 22%, 520px)}
+  #grid tbody th, #grid td button {font-size: clamp(17px, 1.04vw, 23px)}
+  #grid tbody th small {font-size: clamp(13px, .79vw, 17px)}
+  #grid th, #grid td button {padding-block: clamp(15px, 1vw, 26px)}
+}
+@media screen {
+  body.tableFocus {overflow: hidden}
+  .tableFocus main {position: fixed; inset: 0; z-index: 5; background: var(--bg);
+    display: flex; flex-direction: column; padding-block: 8px}
+  .tableFocus main > :not(.bar, #grid) {display: none}
+  .tableFocus .bar {flex: none; margin-bottom: 8px}
+  .tableFocus #grid.scroller {flex: 1; min-height: 0; max-height: none}
+}
+@media (max-width: 1000px) {
+  #focusTable {display: none}
+}
+@media screen and (max-width: 700px) {
+  main:has(#grid) .intro {padding-block: 14px 8px}
+  main:has(#grid) .exampleLinks {gap: 6px 12px; margin-block: 8px; font-size: 15px}
+  main:has(#grid) .exampleLinks button {font-size: 14px; padding: 7px 10px}
+  main:has(#grid) .exampleLinks > a:is([href="/comparisons/"], [href="/what-if/"]) {display:none}
+  main:has(#grid) .exploreFaith {margin-bottom: 14px}
+  main:has(#grid) .bar {margin-bottom: 10px}
+}

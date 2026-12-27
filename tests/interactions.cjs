@@ -21,7 +21,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  const [download]=await Promise.all([p.waitForEvent('download'),p.click('#subset')])
  const matches=JSON.parse(fs.readFileSync(await download.path()))
  assert.equal(matches.results.length,count);assert(matches.results.every(x=>x.record.startsWith('https://compare.islam.museum/api/v1/')))
- await p.click('#clear');assert.match(await p.innerText('#found'),/10000/)
+ await p.click('#clear');assert.match(await p.innerText('#found'),path==='comparisons'?/10748/:/10000/)
  await p.locator('#results a').first().click()
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
  const [raw]=await Promise.all([p.waitForEvent('download'),p.click('.save')])

@@ -4,8 +4,9 @@
       .map((a, i) => ({ ...a, i }))
       .filter(
         (a) =>
+          (!a.section || s.every(n => a.answers[n])) &&
           (q < 0 || q === a.i) &&
-          (topic === "All topics" || topic === a.topic) &&
+          (topic === "All topics" || topic === a.topic || topic === a.section) &&
           (!filter ||
             (filter === 1
               ? s.every((n) => a.answers[n])

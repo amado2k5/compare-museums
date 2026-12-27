@@ -21,6 +21,7 @@ for (let i = 0; i < 1000; i++) {
   for (let j = 0; j < rows.length; j++) {
     let a = rows[j],
       count = Object.keys(a.answers).filter((n) => s.includes(n)).length;
+    if (a.section && count !== s.length) continue;
     if (state.q !== -1 && j !== state.q) continue;
     if (state.topic !== "All topics" && state.topic !== a.topic) continue;
     if (

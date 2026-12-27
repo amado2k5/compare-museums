@@ -1,7 +1,7 @@
 const fs = require("fs");
 global.window = global;
-for (const n of ["faith", "museum", "readings"]) require("./" + n + ".js");
-const data = { faiths: [...faith, ...collections], countries: country },
+for (const n of ["faith", "museum", "faith-depth", "readings"]) require("./" + n + ".js");
+const data = { faiths: [...faith, ...collections, ...faithDepth], countries: country },
   groups = {
     faiths: ["Buddhism", "Christianity", "Hinduism", "Islam", "Judaism"],
     countries:
@@ -96,7 +96,7 @@ for (let [g, ns] of Object.entries(groups)) {
   function table(s) {
     return (
       "<p>Examples from selected sources. Gaps describe this collection. AI agents prepared these examples without human review.</p>" +
-      data[g].map((a) => detail(a, s)).join("")
+      data[g].filter(a => !a.section || s.every(n => a.answers[n])).map((a) => detail(a, s)).join("")
     );
   }
   for (let [i, n] of ns.entries())
@@ -108,6 +108,7 @@ for (let [g, ns] of Object.entries(groups)) {
         true,
       );
   page(g, "Compare " + g, table(start), true);
+  if (g==="faiths") page("faiths/all", "Compare all five faiths", table(ns), true);
   if (g === "faiths")
     for (let path of ["", "bench"])
       page(path, "Compare faiths", table(start), true);
@@ -126,7 +127,7 @@ for (let [g, ns] of Object.entries(groups)) {
     page(
       "questions/" + slug,
       a.topic,
-      link(recipe(g, ns, i), "Open in workspace") + detail(a, ns),
+      link(recipe(g, a.section ? Object.keys(a.answers) : ns, i), "Open in workspace") + detail(a, a.section ? Object.keys(a.answers) : ns),
     );
   });
   api[g] = data[g];
@@ -263,7 +264,7 @@ page(
     ),
 );
 page('api','API and MCP',`<p>Read sourced comparisons without an account. Preserve the source URL, locator, credit and terms for each example. A gap means the collection has no answer yet.</p>
-<p>Static files are cached for 120 seconds. Compare sets no application quota. Cache catalogue responses and use individual case URLs for details. Infrastructure limits can apply.</p><h2>Case libraries</h2><p><a href="/api/v1/comparison/index.json">10,000 pairwise comparisons</a> · <a href="/api/v1/scenario/index.json">10,000 imagined historical scenarios</a>. Each entry has its own JSON and HTML address. MCP clients can use search_cases and get_case with kind comparison or scenario.</p><h2>HTTP API</h2><p>Start with <a href="/api/v1/index.json">the question catalogue</a> or the <a href="/openapi/v1.json">OpenAPI description</a>. Use the identifier and subject names exactly as listed.</p>
+<p>Static files are cached for 120 seconds. Compare sets no application quota. Cache catalogue responses and use individual case URLs for details. Infrastructure limits can apply.</p><h2>Case libraries</h2><p><a href="/api/v1/comparison/index.json">10,748 pairwise comparisons</a> · <a href="/api/v1/scenario/index.json">10,000 imagined historical scenarios</a>. Each entry has its own JSON and HTML address. MCP clients can use search_cases and get_case with kind comparison or scenario.</p><h2>HTTP API</h2><p>Start with <a href="/api/v1/index.json">the question catalogue</a> or the <a href="/openapi/v1.json">OpenAPI description</a>. Use the identifier and subject names exactly as listed.</p>
 <p><a href="/api/v1/search?q=fasting">Search for fasting</a> · <a href="/api/v1/compare?id=faiths-when-do-people-fast&amp;left=Islam&amp;right=Judaism">Compare two examples</a> · <a href="/data/">Download data</a></p>
 <h2>Read-only MCP</h2><p>Use Streamable HTTP with <code>https://compare.islam.museum/v1/graph/mcp</code>. The stateless endpoint supports initialize, tools/list and tools/call. Send JSON-RPC via POST. No account is required.</p>
 <p>Use <code>search_questions</code> to find an identifier, <code>get_question</code> to open it and <code>compare_subjects</code> for a pair. Each answer links to evidence. No tool can change a record.</p>
