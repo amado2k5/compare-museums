@@ -5,13 +5,14 @@
 @media(max-width:800px){figure{display:none}thead{position:absolute;clip-path:inset(100%)}table,tbody{display:block}tr{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #b5c3ba;padding:12px 0}td:nth-child(n){width:auto;border:0;padding:6px;font-size:14px}td:nth-child(4){grid-column:1/-1}td:nth-child(3){grid-column:1/-1}td:nth-child(3) label{display:inline-block}td b{font-size:18px}td select{font-size:16px}button{font-size:14px}section select{width:100%}}
 @media screen and (prefers-color-scheme:dark){body{color-scheme:dark;background:#102322;color:#f3f1de}a,.tag,td strong{color:#91dfcd}td.bad strong,#warning{color:#ffbda8}section select{background:#172e2d}button:hover,button:first-child{color:#102322;background:#91dfcd}}
 @media print{header,nav,section,figure,td select,td label{display:none}body{color:black;background:white;font-size:11px;padding:0}tr{break-inside:avoid}details>*{display:block}td a:after{content:attr(href);display:block;font-size:9px;overflow-wrap:anywhere}}
-</style>
+#edits button{margin:4px 6px 4px 0}button:disabled{opacity:.55;cursor:default}tr[hidden]{display:none!important}#only{inline-size:1.1em;block-size:1.1em} #edits{margin-top:12px}#edits:empty{display:none}</style>
 <header><a href="../">← Back to Compare</a><span class="tag">What if &nbsp; / &nbsp; Research prototype</span></header>
 <main><a href="/scenarios/">Browse 1,000 imagined changes →</a><h1>Ibn Battuta’s imagined journey</h1>
 <p>What if Ibn Battuta had left Morocco ten years later? Move a visit or close a route to see which parts of the recorded journey still fit together.</p>
 <noscript>This interactive study needs JavaScript. A departure in 1335 cannot precede an arrival in Alexandria in 1326. Read the <a href="https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey">recorded itinerary</a>.</noscript>
 <section><label for="preset" class="tag">Imagined change</label><select id="preset"></select><button id="reset">Reset all changes</button></section>
-<p id="warning" role="alert"></p>
+<nav aria-label="Edit imagined journey"><button id="undo">Undo</button><button id="redo">Redo</button><label><input type="checkbox" id="only"> Changes only</label></nav>
+<div id="edits"></div><p id="warning" role="alert"></p>
 <figure><div id="chart"></div><figcaption>Stops are equally spaced in journey order. A cross marks a conflict. A line between stops does not imply a direct route.</figcaption></figure>
 <h2 id="report" aria-live="polite"></h2>
 <p>Only the order of years and access to named routes are tested. Dates span the years given by the source, sometimes for a whole chapter. Two stops in one year may still be too far apart. We cannot say what else might have happened.</p>
