@@ -8,13 +8,13 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
  let errors=[];p.on('pageerror',e=>errors.push(e.message))
  for(let [path,word] of [['comparisons','Egypt'],['scenarios','Morocco']]){
  await p.goto(base+path+'/')
- await p.fill('#term',word);await p.reload();assert.equal(await p.inputValue('#term'),word)
+ await p.selectOption('#edition','2');assert.match(await p.innerText('#found'),/1000/);await p.fill('#term',word);await p.reload();assert.equal(await p.inputValue('#term'),word)
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
  const count=Number((await p.innerText('#found')).split(' ')[2]);assert(count>20)
  const [download]=await Promise.all([p.waitForEvent('download'),p.click('#subset')])
  const matches=JSON.parse(fs.readFileSync(await download.path()))
  assert.equal(matches.results.length,count);assert(matches.results.every(x=>x.record.startsWith('https://compare.islam.museum/api/v1/')))
- await p.click('#clear');assert.match(await p.innerText('#found'),/1000/)
+ await p.click('#clear');assert.match(await p.innerText('#found'),/2000/)
  }
  await p.goto(base+'what-if/');await p.check('#close1');const changed=p.url()
  await p.click('#undo');assert(!await p.isChecked('#close1'));await p.click('#redo');assert.equal(p.url(),changed)

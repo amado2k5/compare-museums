@@ -202,7 +202,7 @@ function render() {
  ${q >= 0 ? B("all", "Show all questions", "outline") : ""}
  ${view === 2 ? '<p class="notice">Editorial comparisons for ' + shown.length + " of " + available + " questions. Select a subject to check its source. These examples do not describe every community.</p>" : view === 1 ? '<p class="notice">The matrix shows which questions have evidence. Select a mark to read the record.</p>' : ""}
  <div id="grid" tabindex="0" role="region" aria-label="Comparison table" class="scroller">${!shown.length ? '<div style="padding:30px">No results for this selection. ' + B("all", "Clear filters", "text") + "</div>" : view === 3 ? mapped() : view === 2 ? shown.map(reading).join("") : `<table class="${view ? "matrix" : ""} ${pivot ? "pivot" : ""}" style="min-width:${(head.length + 1) * (view ? 175 : 224)}px"><thead><tr><th><span class="kicker">${pivot ? "Subject" : "Question"} · ${body.length}</span></th>${head.map((h) => '<th scope="col">' + h + "</th>").join("")}</tr></thead><tbody>${body.map(([h, c]) => '<tr><th scope="row">' + h + "</th>" + c.join("") + "</tr>").join("")}</tbody></table>`}</div>
- <div class="summary"><span>${total - missing} of ${total} answers recorded · ${missing} gaps in this selection.</span> <a href="/coverage/">Coverage</a><a href="/comparisons/">1,000 comparisons</a><a href="/scenarios/">1,000 imagined journeys</a><span>Snapshot · 27 Dec 2026</span></div><div class="print"></div>`;
+ <div class="summary"><span>${total - missing} of ${total} answers recorded · ${missing} gaps in this selection.</span> <a href="/coverage/">Coverage</a><a href="/comparisons/">2,000 comparisons</a><a href="/scenarios/">2,000 imagined journeys</a><span>Snapshot · 27 Dec 2026</span></div><div class="print"></div>`;
   $("footer").innerHTML =
     '<span>Built by AI agents · No human review yet</span><div class="flex"><a href="/about/">About</a><a href="/engineering/">Engineering</a><a href="/api/">API & MCP</a><a href="/data/">Data</a></div>';
   $("#Topic").onchange = (e) =>
@@ -304,7 +304,7 @@ function menu() {
       ["questions", "Questions"],
       ["shared", "Shared practices"],
       ["what-if", "What if?"],
-      ["comparisons","1,000 comparisons"],["scenarios","1,000 imagined journeys"],["api", "API and MCP"],
+      ["comparisons","2,000 comparisons"],["scenarios","2,000 imagined journeys"],["api", "API and MCP"],
       ["tours", "Guided comparisons"],
       ["coverage", "Coverage"],
       ["about", "About"],
