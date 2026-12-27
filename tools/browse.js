@@ -1,32 +1,44 @@
-const el=id=>document.getElementById(id), items=Array.from(el('results').children),term=el('term'),topic=el('topic')
-const params=new URLSearchParams(location.hash.slice(1,600))
-term.maxLength=120
-term.value=(params.get('q')||'').slice(0,120)
-if([...topic.options].some(o=>o.value===params.get('topic')))topic.value=params.get('topic')
-const edition=el('edition');edition.value=['1','2'].includes(params.get('edition'))?params.get('edition'):''
-let max=20
+const el=id=>document.getElementById(id),results=el('results'),kind=results.dataset.kind
+if(/^#[0-6]{8}\.[01]{8}$/.test(location.hash))location.replace('/what-if/journey/'+location.hash)
+const controls=['term','topic','country','faith','period','edition'],params=new URLSearchParams(location.hash.slice(1,650))
+for(const key of controls)el(key).value=params.get(key==='term'?'q':key)||''
+el('term').maxLength=120
+let items=[],matches=[],limit=24
+const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
 function update(){
- let count=0
- const words=term.value.toLowerCase().trim().split(/\s+/).slice(0,10)
- for(let a of items){
- let match=(!edition.value||a.dataset.edition===edition.value)&&(!topic.value||a.dataset.topic===topic.value)&&words.every(w=>a.textContent.toLowerCase().includes(w))
- a.hidden=!match||++count>max
- }
  const state=new URLSearchParams()
- if(term.value)state.set('q',term.value)
- if(edition.value)state.set('edition',edition.value)
- if(topic.value)state.set('topic',topic.value)
+ for(const key of controls)if(el(key).value)state.set(key==='term'?'q':key,el(key).value)
  history.replaceState(null,'',location.pathname+(state.size?'#'+state:''))
- el('found').textContent=Math.min(max,count)+' of '+count+' matches'
- el('more').hidden=count<=max
+ const words=fold(el('term').value.trim()).split(/\s+/).slice(0,12)
+ matches=items.filter(x=>controls.slice(1).every(k=>!el(k).value||String(x[k]).split(' · ').includes(el(k).value))&&words.every(w=>x.search.includes(w)))
+ results.replaceChildren(...matches.slice(0,limit).map(x=>{
+ const a=document.createElement('a'),label=document.createElement('small'),meta=document.createElement('span')
+ a.href='/'+kind+'s/'+x.id+'/'
+ label.textContent=x.topic
+ meta.textContent=[x.country,x.faith,x.period].filter(Boolean).join(' · ')
+ a.append(label,x.title,meta)
+ return a
+ }))
+ el('found').textContent=matches.length?Math.min(limit,matches.length)+' of '+matches.length+' matches':'No matches. Try fewer filters.'
+ el('more').hidden=limit>=matches.length
+ for(const k of ['random','subset','notes'])el(k).disabled=!matches.length
 }
-for(let control of [term,topic,edition])control.oninput=()=>{max=20;update()}
-el('more').onclick=()=>{max+=20;update()}
-update()
-el('clear').onclick=()=>{term.value='';topic.value='';edition.value='';max=20;update();term.focus()}
-el('subset').onclick=()=>{
- const results=items.filter(a=>(!edition.value||a.dataset.edition===edition.value)&&(!topic.value||a.dataset.topic===topic.value)&&term.value.toLowerCase().trim().split(/\s+/).slice(0,10).every(w=>a.textContent.toLowerCase().includes(w))).map(a=>({title:a.querySelector('a').textContent,topic:a.dataset.topic,detail:a.querySelector('p').textContent,url:a.querySelector('a').href,record:a.dataset.source}))
+for(const k of controls)el(k).oninput=()=>{limit=24;update()}
+el('clear').onclick=()=>{for(const k of controls)el(k).value='';limit=24;update();el('term').focus()}
+el('more').onclick=()=>{let n=limit;limit+=24;update();results.children[n]?.focus()}
+el('random').onclick=()=>location.assign('/'+kind+'s/'+matches[Math.floor(Math.random()*matches.length)].id+'/')
+function download(md){
+ const rows=matches.map(({title,topic,detail,url,href:record})=>({title,topic,detail,url,record}))
+ const notes='AI-built, no human review. Follow individual links for evidence and source terms. Imagined outcomes are speculative.'
+ const body=md?['# '+kind+' selection',notes,...rows.map(x=>'- ['+x.title.replace(/[<>\[\]]/g,' ')+']('+x.url+') · '+x.topic)].join('\n\n'):JSON.stringify({selection:location.href,count:rows.length,notes,results:rows},null,2)
  const a=document.createElement('a')
- a.href=URL.createObjectURL(new Blob([JSON.stringify({type:location.pathname,selection:location.href,count:results.length,notes:'AI-built, no human review. Each record link includes sources. Imagined journeys are conditional exercises.',results},null,2)],{type:'application/json'}))
- a.download=location.pathname.split('/')[1]+'-selection.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),15000)
+ a.href=URL.createObjectURL(new Blob([body],{type:md?'text/markdown':'application/json'}))
+ a.download=kind+'-selection.'+(md?'md':'json');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),15000)
 }
+el('subset').onclick=()=>download(false)
+el('notes').onclick=()=>download(true)
+fetch('/api/v1/'+kind+'/index.json').then(r=>r.json()).then(data=>{
+ items=data.items
+ for(const x of items)x.search=fold([x.title,x.detail,x.topic,x.country,x.faith,x.period].join(' '))
+ update()
+}).catch(()=>el('found').textContent='Showing examples only. Reload to retry the catalogue.')

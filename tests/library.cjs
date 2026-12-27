@@ -3,13 +3,20 @@ const pack=fs.readFileSync('dist/site.pack'),manifest=require('../dist/manifest.
 function read(path){let [start,len]=manifest.routes[path];return pack.subarray(start,start+len).toString()}
 for(const kind of ['comparison','scenario']){
  let rows=JSON.parse(read('/api/v1/'+kind+'/index.json')).items
- assert.equal(rows.length,2000)
- let keys=new Set(),groups=[new Set(),new Set()]
- for(let edition of [1,2])assert.equal(rows.filter(r=>r.edition===edition).length,1000)
+ assert.equal(rows.length,4000)
+ for(const start of [0,2]){
+ const batch=rows.filter(x=>x.edition>start&&x.edition<=start+2)
+ for(const name of 'Egypt Morocco Iraq Syria Sudan Algeria Pakistan Turkey Yemen Indonesia Islam Judaism Christianity Hinduism Buddhism'.split(' '))assert(batch.some(x=>[x.country,x.faith].join(' · ').split(' · ').includes(name)),kind+' '+start+' '+name)
+ }
+ if(kind==='scenario')assert.equal(new Set(rows.map(x=>x.title)).size,4000)
+ let keys=new Set(),groups=Array.from({length:4},()=>new Set())
+ for(let edition of [1,2,3,4])assert.equal(rows.filter(r=>r.edition===edition).length,1000)
  for(let row of rows){
  assert(!seen.has(row.id));seen.add(row.id)
  let r=JSON.parse(read(new URL(row.href).pathname))
  assert.equal(r.id,row.id)
+ const md=read(new URL(r.markdown).pathname)
+ assert(md.includes(row.url)&&md.includes('https://'))
  const html=read(new URL(row.url).pathname)
  if(kind==='comparison'){
  groups[r.edition-1].add([r.left.subject,r.right.subject].sort().join('|'));assert.notEqual(r.left.subject,r.right.subject)
@@ -17,12 +24,12 @@ for(const kind of ['comparison','scenario']){
  keys.add([r.left,r.right].map(a=>a.subject+'/'+(a.pin?a.loc:r.question)).sort().join('|'))
  }else{
  assert(html.includes('Imagined')&&r.type.startsWith('Imagined'))
- assert.deepEqual(solve(r.recipe).rows,r.rows)
- assert(r.rows.every(x=>x.section&&x.source.startsWith('https://orias.berkeley.edu/')&&x.type.startsWith('Imagined')))
- keys.add(r.recipe)
+ assert(r.text&&r.effect&&r.ask&&r.sourceUrl.startsWith('https://'))
+ assert(md.includes('## Recorded evidence')&&md.includes('## Imagined possibility')&&md.includes('## Open question'))
+ keys.add(r.sourceUrl)
  }}
- assert.equal(keys.size,2000)
- if(kind==='comparison')assert.deepEqual(groups.map(g=>g.size),[55,55])
+ assert.equal(keys.size,4000)
+ if(kind==='comparison')assert.deepEqual(groups.slice(0,2).map(g=>g.size),[55,55])
 }
 for(const [path,[start,len,type]] of Object.entries(manifest.routes)){
  assert(start+len<=pack.length)
@@ -32,4 +39,4 @@ for(const [path,[start,len,type]] of Object.entries(manifest.routes)){
  if(u.hostname==='compare.islam.museum'&&!['/api/v1/search','/api/v1/compare'].includes(u.pathname))assert(manifest.routes[u.pathname],u.pathname+' from '+path)
  }
 }
-console.log('Verified 4,000 distinct cases and every internal link in the public HTML')
+console.log('Verified 8,000 distinct cases and every internal link in the public HTML')

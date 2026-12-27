@@ -8,4 +8,4 @@ Use Node 22 or newer and Python 3. Run `npm run build`, `npm test` and `python3 
 
 The deployment workflow is manual. Validate the build and review a plan before publishing from main. See [release notes](docs/engineering/18-release.md) and [the engineering index](docs/engineering/README.md). Check source licences before reuse. No underlying source archives or private notes are distributed.
 
-[2,000 sourced pairs](https://compare.islam.museum/comparisons/) · [2,000 imagined itinerary changes](https://compare.islam.museum/scenarios/) · [Sync instructions](docs/engineering/19-sync.md)
+[4,000 sourced pairs](https://compare.islam.museum/comparisons/) · [4,000 imagined historical scenarios](https://compare.islam.museum/scenarios/) · [Sync instructions](docs/engineering/19-sync.md)

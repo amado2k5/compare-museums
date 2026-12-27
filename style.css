@@ -886,3 +886,6 @@ td button {
 [hidden]{display:none!important}
 .doc h3{overflow-wrap:anywhere}
 @media(max-width:600px){.doc .flex{flex-wrap:wrap}.doc select{width:100%}}
+.exampleLinks{flex-wrap:wrap;margin:12px auto 20px;gap:10px 18px}
+.exampleLinks a,#suggestions a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+#suggestions li{margin:12px 0}

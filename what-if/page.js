@@ -45,7 +45,7 @@ $('redo').onclick=()=>{if(ahead.length){back.push(current.recipe);render(ahead.p
 $('list').onchange=e=>{const v=e.target;render(replace(current.recipe,+v.id.slice(5)+(v.type==='checkbox'?9:0),v.type==='checkbox'?+v.checked:v.value))}
 function save(type,content){
  const a=document.createElement('a')
- a.href=URL.createObjectURL(new Blob([content],{type:type==='csv'?'text/csv;charset=utf-8':'application/json'}))
+ a.href=URL.createObjectURL(new Blob([content],{type:type==='md'?'text/markdown':type==='csv'?'text/csv;charset=utf-8':'application/json'}))
  a.download='imagined-journey.'+type;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
 $('csv').onclick=()=>save('csv','\ufeff'+[Object.keys(current.rows[0]).concat(['recipe','credit']),...current.rows.map(r=>Object.values(r).concat([current.recipe,current.credit]))].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n'))
@@ -54,3 +54,4 @@ $('print').onclick=()=>window.print()
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('notice').textContent='Link copied'}catch{$('notice').textContent='Copy the link from your address bar.'}}
 function load(){render(location.hash.slice(1)||presets[0])}
 window.onhashchange=load;load()
+$('md').onclick=()=>save('md',['# Imagined journey · Ibn Battuta',location.href,current.credit,...current.rows.map(r=>'## '+r.city+'\n\nRecorded · '+span(r.start,r.end)+' · '+r.event+'\n\nImagined · '+span(r.low,r.high)+' · '+r.result+' '+r.reasons.join(' ')+'\n\n['+r.section+']('+r.source+')')].join('\n\n'))
