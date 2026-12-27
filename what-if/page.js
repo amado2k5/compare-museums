@@ -53,5 +53,6 @@ $('json').onclick=()=>save('json',JSON.stringify(current,null,2))
 $('print').onclick=()=>window.print()
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('notice').textContent='Link copied'}catch{$('notice').textContent='Copy the link from your address bar.'}}
 function load(){render(location.hash.slice(1)||presets[0])}
+$('only').checked=new URLSearchParams(location.search).get('changes')==='1'
 window.onhashchange=load;load()
 $('md').onclick=()=>save('md',['# Imagined journey · Ibn Battuta',location.href,current.credit,...current.rows.map(r=>'## '+r.city+'\n\nRecorded · '+span(r.start,r.end)+' · '+r.event+'\n\nImagined · '+span(r.low,r.high)+' · '+r.result+' '+r.reasons.join(' ')+'\n\n['+r.section+']('+r.source+')')].join('\n\n'))

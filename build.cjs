@@ -37,7 +37,7 @@ function page(path, title, text, active = false) {
     .replace("<title>Compare", "<title>" + E(title) + " · Compare")
     .replace(
       "<header></header>",
-      '<header><div class="wrap"><a class="brand" href="/">Compare <small>islam.museum</small></a><div class="flex"><a href="/faiths/">Faiths</a><a href="/countries/">Countries</a><a href="/what-if/">What if?</a></div></div></header>',
+      '<header><div class="wrap"><a class="brand" href="/">Compare <small>islam.museum</small></a><div class="flex"><a href="/faiths/">Faiths</a><a href="/countries/">Countries</a><a href="/what-if/">What if?</a><a href="/comparisons/">Comparisons</a><a href="/coverage/">Coverage</a><a href="/api/">API</a></div></div></header>',
     )
     .replace("<main></main>", '<main id="grid">' + doc(title, text) + "</main>")
     .replace(
@@ -199,7 +199,7 @@ page(
   `<p>Compare brings faith traditions and country collections into one table. Start with ${link("/tours/", "a guided comparison")} or choose ${link("/questions/", "a question")}. Select any answer to see its source and locator.</p>
 <h2>How to read the table</h2><p>Each answer gives an example. A Catholic fast does not describe every Christian fast. A museum may document a place beyond the country in its name. Similar practices do not establish a common origin. “Not recorded yet” describes a gap in this selection.</p>
 <p>Readings group selected examples by a named feature. These editorial comparisons await independent review. The ${link("/coverage/", "coverage audit")} measures the underlying collections, which are larger than this curated table.</p>
-<h2>What-if scenarios</h2><p>Explore ${link("/scenarios/","4,000 historical questions")} based on distinct records from museum collections and UNESCO. The opening examples were written individually. Most other prompts use recurring patterns based on roles, relationships, activities or materials. A date tag describes the broad period of the evidence. A place or faith tag can reflect context. Every imagined outcome is a possibility to question. Each file includes the original source, and visitors can add their own ideas to a Markdown copy.</p><p>The ${link("/what-if/journey/", "itinerary study")} checks whether dates and routes still fit after a change. An inconsistency cannot tell us which alternative history might have followed. Only the travel constraints in the study can be edited.</p>
+<h2>What-if scenarios</h2><p>Recorded places include attributed <a href="https://pleiades.stoa.org/downloads">Pleiades data</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The Met Open Access supplies object metadata. Tags and imagined branches are editorial additions. The model uses fixed choices and illustrative arithmetic. It cannot establish an alternative history.</p><p>Explore ${link("/scenarios/","10,000 historical questions")} based on distinct records from museum collections and UNESCO. The opening examples were written individually. Most other prompts use recurring patterns based on roles, relationships, activities or materials. A date tag describes the broad period of the evidence. A place or faith tag can reflect context. Every imagined outcome is a possibility to question. Each file includes the original source, and visitors can add their own ideas to a Markdown copy.</p><p>The ${link("/what-if/journey/", "itinerary study")} checks whether dates and routes still fit after a change. An inconsistency cannot tell us which alternative history might have followed. The 2,000 archived journey variations remain accessible by link outside the active scenario catalogue.</p>
 <h2>People and privacy</h2><p>AI agents built this edition. No human reviewer has approved the comparisons. There is no tracking or sign-in. Saved notes stay in this browser. Links contain the selection. Anyone with a link can read that selection on this website. Following an external citation opens its publisher’s site.</p><p>For corrections, give the collection editor the question, subject and source locator. For citation, include Compare, the question and subject, the snapshot date of 27 December 2026 and the linked source. Original editorial text is CC BY-SA 4.0. Individual sources retain their terms.</p>`,
 );
 page(
@@ -216,7 +216,7 @@ for (let path of ["api", "data"])
   page(
     path,
     "Data and revisions",
-    "<p>Snapshot of 27 December 2026. Original entries link to their sources. See the source terms before reusing material.</p>" +
+    "<p>Snapshot of 27 December 2026. The 2,000 legacy journey trials are archived outside the catalogue. Original entries link to their sources. See the source terms before reusing material.</p>" +
       list([
         link("/api/questions.json", "Questions, examples and sources · JSON"),
         link("/api/readings.json", "Editorial features · JSON"),
@@ -263,7 +263,7 @@ page(
     ),
 );
 page('api','API and MCP',`<p>Read sourced comparisons without an account. Preserve the source URL, locator, credit and terms for each example. A gap means the collection has no answer yet.</p>
-<h2>Case libraries</h2><p><a href="/api/v1/comparison/index.json">4,000 pairwise comparisons</a> · <a href="/api/v1/scenario/index.json">4,000 imagined historical scenarios</a>. Each entry has its own JSON and HTML address. MCP clients can use search_cases and get_case with kind comparison or scenario.</p><h2>HTTP API</h2><p>Start with <a href="/api/v1/index.json">the question catalogue</a> or the <a href="/openapi/v1.json">OpenAPI description</a>. Use the identifier and subject names exactly as listed.</p>
+<p>Static files are cached for 120 seconds. Compare sets no application quota. Cache catalogue responses and use individual case URLs for details. Infrastructure limits can apply.</p><h2>Case libraries</h2><p><a href="/api/v1/comparison/index.json">10,000 pairwise comparisons</a> · <a href="/api/v1/scenario/index.json">10,000 imagined historical scenarios</a>. Each entry has its own JSON and HTML address. MCP clients can use search_cases and get_case with kind comparison or scenario.</p><h2>HTTP API</h2><p>Start with <a href="/api/v1/index.json">the question catalogue</a> or the <a href="/openapi/v1.json">OpenAPI description</a>. Use the identifier and subject names exactly as listed.</p>
 <p><a href="/api/v1/search?q=fasting">Search for fasting</a> · <a href="/api/v1/compare?id=faiths-when-do-people-fast&amp;left=Islam&amp;right=Judaism">Compare two examples</a> · <a href="/data/">Download data</a></p>
 <h2>Read-only MCP</h2><p>Use Streamable HTTP with <code>https://compare.islam.museum/v1/graph/mcp</code>. The stateless endpoint supports initialize, tools/list and tools/call. Send JSON-RPC via POST. No account is required.</p>
 <p>Use <code>search_questions</code> to find an identifier, <code>get_question</code> to open it and <code>compare_subjects</code> for a pair. Each answer links to evidence. No tool can change a record.</p>

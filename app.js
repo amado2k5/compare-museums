@@ -139,7 +139,7 @@ function change(p, track = true) {
   state = { ...state, ...p };
   history.replaceState(null, "", url(state));
   render();
-  note(shown.length + " questions · " + state.s.join(", "));
+  note(shown.length + (shown.length===1?" question · ":" questions · ") + state.s.join(", "));
 }
 function wheel(logo = false) {
   let repeat = (n, fn) =>
@@ -172,7 +172,7 @@ function render() {
   let nav = `<a href="/faiths/" class="${g === "faiths" ? "active" : ""}">Faiths</a><a href="/countries/" class="${g === "countries" ? "active" : ""}">Countries</a><a href="/what-if/">What if?</a><a href="/comparisons/">Examples</a>${B("explore", "Explore " + I("chevron-down"))}`;
   $("header").innerHTML =
     `<div class="wrap"><a href="/" class="brand">${wheel(true)}Compare <small>islam.museum</small></a><nav>${nav}</nav><div class="flex">${icon("theme", document.documentElement.classList.contains("dark") ? "sun" : "moon", "Switch theme")}${B("export", I("download") + "Export", "action")}${B("explore", I("menu"), "mobile square", "Menu")}</div></div>`;
-  let sub = (n, i) => dot(i) + E(n) + " <bdi>" + E(names[n]) + "</bdi>",
+  let sub = (n, i) => dot(i) + E(n) + (n===names[n]?"":" <bdi>" + E(names[n]) + "</bdi>"),
     question = (a) => `<small>${E(a.topic)}</small>${E(a.question)}`;
   let cell = (a, n, i) => {
     let r = a.answers[n],
@@ -198,14 +198,19 @@ function render() {
       : shown.map((a) => [question(a), s.map((n, i) => cell(a, n, i))]);
   $("main").innerHTML =
     `<section class="intro">${wheel()}<div class="eyebrow">Comparison workspace</div><h1>Compare ${B("group", g + I("chevron-down"))}</h1><div class="subjects">${s.map((n, i) => '<span class="chip">' + B("edit:" + i, dot(i) + n, "", "Arrange " + n) + (s.length > 1 ? iconRemove(i, n) : "") + "</span>").join("")}${s.length < groups[g].length ? B("add", I("plus") + "Add " + (g === "faiths" ? "faith" : "country"), "add") : ""}</div></section>
- <div class="flex exampleLinks">${B("examples","Browse examples","outline")}<a href="/comparisons/">4,000 comparisons</a><a href="/what-if/">4,000 what-ifs</a>${shown.length ? B("md", I("download")+"Markdown", "outline") : ""}</div>
+ <div class="flex exampleLinks"><button type="button" class="outline" data-share>Share this comparison</button>${B("examples","Browse examples","outline")}<a href="/comparisons/">10,000 comparisons</a><a href="/what-if/">10,000 what-ifs</a>${shown.length ? B("md", I("download")+"Markdown", "outline") : ""}</div>
+ <p id="sourcesizes">Collection sizes vary. <a href="/coverage/">Check coverage</a></p>
  <div class="bar"><div class="flex">${select("Topic", topics, topic)}${select("Filter", modes, modes[filter])}<span class="count">${total - missing}/${total} recorded</span></div><div class="tools">${B("table", I("table-2") + "Table", view ? "" : "on")}${B("matrix", I("grid-3x3") + "Matrix", view === 1 ? "on" : "")}${g === "faiths" ? B("reading", I("book-open") + "Readings", view === 2 ? "on" : "") : B("map", I("map-pin") + "Map", view === 3 ? "on" : "")}<span class="divider"></span>${B("pivot", I("repeat-2") + "Pivot", pivot ? "on" : "")}<span class="divider"></span>${icon("undo", "undo-2", "Undo")}${icon("redo", "redo-2", "Redo")}${icon("save", "bookmark", "Save or open comparison")}</div></div>
  ${q >= 0 ? B("all", "Show all questions", "outline") : ""}
  ${view === 2 ? '<p class="notice">Editorial comparisons for ' + shown.length + " of " + available + " questions. Select a subject to check its source. These examples do not describe every community.</p>" : view === 1 ? '<p class="notice">The matrix shows which questions have evidence. Select a mark to read the record.</p>' : ""}
  <div id="grid" tabindex="0" role="region" aria-label="Comparison table" class="scroller">${!shown.length ? '<div style="padding:30px">No results for this selection. ' + B("all", "Clear filters", "text") + "</div>" : view === 3 ? mapped() : view === 2 ? shown.map(reading).join("") : `<table class="${view ? "matrix" : ""} ${pivot ? "pivot" : ""}" style="min-width:${(head.length + 1) * (view ? 175 : 224)}px"><thead><tr><th><span class="kicker">${pivot ? "Subject" : "Question"} · ${body.length}</span></th>${head.map((h) => '<th scope="col">' + h + "</th>").join("")}</tr></thead><tbody>${body.map(([h, c]) => '<tr><th scope="row">' + h + "</th>" + c.join("") + "</tr>").join("")}</tbody></table>`}</div>
- <div class="summary"><span>${total - missing} of ${total} answers recorded · ${missing} gaps in this selection.</span> <a href="/coverage/">Coverage</a><a href="/comparisons/">4,000 comparisons</a><a href="/scenarios/">4,000 what-if scenarios</a><span>Snapshot · 27 Dec 2026</span></div><div class="print"></div>`;
+ <div class="summary"><span>${total - missing} of ${total} answers recorded · ${missing} gaps in this selection.</span> <a href="/coverage/">Coverage</a><a href="/comparisons/">10,000 comparisons</a><a href="/scenarios/">10,000 what-if scenarios</a><span>Snapshot · 27 Dec 2026</span></div><div class="print"></div>`;
   $("footer").innerHTML =
     '<span>Built by AI agents · No human review yet</span><div class="flex"><a href="/about/">About</a><a href="/engineering/">Engineering</a><a href="/api/">API & MCP</a><a href="/data/">Data</a></div>';
+  const sizing=$("#sourcesizes")
+  fetch("/coverage/audit.json").then(r=>r.json()).then(items=>{
+   sizing.prepend(s.map(n=>n+" · "+items.find(x=>x.museum===n.toLowerCase()).counts.records.toLocaleString("en")+" records").join(" / ")+". ")
+  }).catch(()=>{})
   $("#Topic").onchange = (e) =>
     change({ topic: topics[e.target.value], q: -1 });
   $("#Filter").onchange = (e) => change({ filter: +e.target.value });
@@ -305,7 +310,7 @@ function menu() {
       ["questions", "Questions"],
       ["shared", "Shared practices"],
       ["what-if", "What if?"],
-      ["comparisons","4,000 comparisons"],["scenarios","4,000 what-if scenarios"],["api", "API and MCP"],
+      ["comparisons","10,000 comparisons"],["scenarios","10,000 what-if scenarios"],["api", "API and MCP"],
       ["tours", "Guided comparisons"],
       ["coverage", "Coverage"],
       ["about", "About"],
@@ -663,7 +668,7 @@ document.addEventListener("click", async (e) => {
     case "add":
       modal(
         "Add " + (g === "faiths" ? "a faith" : "a country"),
-        other.map((n) => row("pick:" + n, n + " · " + names[n])).join("") +
+        other.map((n) => row("pick:" + n, n===names[n]?n:n + " · " + names[n])).join("") +
           row("every", "Add all"),
       );
       break;

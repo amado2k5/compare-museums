@@ -12672,10 +12672,10 @@
  {
   "subject": "Ibn al-Manda'i al-Wasiti",
   "topic": "Cities",
-  "country": "",
-  "faith": "",
+  "country": "Iraq",
+  "faith": "Islam",
   "period": "Medieval",
-  "text": "Abu al-Fath Ibn al-Manda'i of Wasit (517–605) — traditionist; the hafiz Abu Bakr al-Hazimi and other notables heard from him.",
+  "text": "Abu al-Fath Ibn al-Manda'i of Wasit (517–605 AH, about 1123–1209 CE, with an alternative birth year of 507 AH) — traditionist; the hafiz Abu Bakr al-Hazimi and other notables heard from him.",
   "url": "https://github.com/amado2k5/islam-museum/blob/dcb5bf8d54a8927c48e52b2eb0127e9aa3a30616/data/person/ibn-al-mandai.yaml",
   "source": "Islam Museum · CC BY-SA 4.0",
   "loc": "person/ibn-al-mandai",

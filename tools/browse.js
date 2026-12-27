@@ -1,13 +1,14 @@
 const el=id=>document.getElementById(id),results=el('results'),kind=results.dataset.kind
 if(/^#[0-6]{8}\.[01]{8}$/.test(location.hash))location.replace('/what-if/journey/'+location.hash)
-const controls=['term','topic','country','faith','period','edition'],params=new URLSearchParams(location.hash.slice(1,650))
+const controls=['term','topic','country','faith','period','edition'],params=new URLSearchParams(location.hash.slice(1,3000))
 for(const key of controls)el(key).value=params.get(key==='term'?'q':key)||''
 el('term').maxLength=120
-let items=[],matches=[],limit=24
+let items=[],matches=[],limit=Math.max(24,Math.min(10000,parseInt(params.get('show'),10)||24))
 const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
 function update(){
  const state=new URLSearchParams()
  for(const key of controls)if(el(key).value)state.set(key==='term'?'q':key,el(key).value)
+ if(limit>24)state.set('show',limit)
  history.replaceState(null,'',location.pathname+(state.size?'#'+state:''))
  const words=fold(el('term').value.trim()).split(/\s+/).slice(0,12)
  matches=items.filter(x=>controls.slice(1).every(k=>!el(k).value||String(x[k]).split(' · ').includes(el(k).value))&&words.every(w=>x.search.includes(w)))
