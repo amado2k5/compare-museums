@@ -13,11 +13,15 @@ Suggested prompt for the next update
 
 ## Stable addresses
 
-Each pair uses the subjects and source IDs, or the question identifier for editorial examples. case-ids.json preserves the published selection when inputs grow. An edited itinerary is identified by its recipe. The scenario generator uses single changes and combinations of up to three distinct controls. Reordering the source itinerary or changing its meaning requires a new version and migration. This is one account with 2,000 conditional exercises.
+Each pair uses the subjects and source IDs, or the question identifier for editorial examples. case-ids.json preserves the published selection when inputs grow. An edited itinerary is identified by its recipe. The scenario generator uses single changes and combinations of up to three distinct controls. Reordering the source itinerary or changing its meaning requires a new version and migration. The 2,000 archived exercises share one account and are excluded from the historical catalogue.
 
 Do not infer an object's origin from the broad from_place relation. It can mean an association with a place. Resolve subjects with confirmed Wikidata IDs and the shared registry. Missing and conflicting identifiers require review.
 After inspecting a flagged contract diff, the exact non-Islam revision may be acknowledged with `npm run sync -- --stage --reviewed=morocco-museum@FULL_COMMIT_ID`. This does not exempt truncated or divergent histories. The selector retains published examples by record ID ahead of new candidates and caps each selection at four.
 
-## Second edition
+## Historical library
 
-Each catalogue has two batches of 1,000. Every batch of comparisons contains every pair of countries and every pair of faiths. After retaining previously selected IDs, the builder draws from each subject pair in turn. The first edition remains at its original URLs. For scenarios the second batch samples unused recipes with up to three independent controls. A new topic or record does not silently replace an earlier case. Change the curated ID lists and accompanying checks deliberately to grow them. A source revision can refresh the text behind a stable ID only through review.
+The build reads history.json without network access. The first two comparison volumes preserve all 2,000 IDs in case-ids.json. The next two pair evidence within a topic. The four scenario volumes use 4,000 distinct sources. Earlier recipe links still open the journey editor and remain outside the active counts.
+
+Treat historical evidence as a separate snapshot. Run tools/history.py from a staging directory with a parent checkout under parent, normalized country files in latest/data/SLUG/data and the matching commit in latest/SLUG-museum.sha. Prepare all.json as a mapping of event, invention, building, work, person, polity and journey to parsed records from sorted parent/data/CLASS/*.yaml. Store the place array separately as places.json. Supply met.ndjson with one public domain Met Open Access CSV row per line as JSON, ending by 1930. The published history.json remains the authoritative selection.
+
+To refresh, update the parent revision in the generator to match the checkout. Compare candidate records by source and locator against the published selection. Update evidence in place, preserve order and check that country line numbers still resolve to the expected ID. Stage new subjects separately. Changing the order or topic can change the pairing. Compare generated IDs before publishing. Each entry needs a distinct subject, source URL, locator, recorded text, imagined question, possible effect and open question. Run npm run build and npm test, then test the Worker with the local release pack. The usual museum sync leaves this snapshot intact.

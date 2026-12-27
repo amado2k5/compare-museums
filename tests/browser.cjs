@@ -113,7 +113,7 @@ const { chromium } = require("playwright"),
     await click("close");
     await go("faiths/#%3Cscript%3E");
     assert.equal(await p.locator("thead th").count(), 4);
-    await go("what-if/");
+    await go("what-if/journey/");
     assert.equal(await p.locator("tbody tr").count(), 8);
     await go("coverage/");
     assert.equal(await p.locator("tbody tr").count(), 15);
