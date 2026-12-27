@@ -1,0 +1,33 @@
+const fs=require('fs'),assert=require('node:assert/strict'),{solve}=require('../what-if/study.js')
+const pack=fs.readFileSync('dist/site.pack'),manifest=require('../dist/manifest.json'),seen=new Set()
+function read(path){let [start,len]=manifest.routes[path];return pack.subarray(start,start+len).toString()}
+for(const kind of ['comparison','scenario']){
+ let rows=JSON.parse(read('/api/v1/'+kind+'/index.json')).items
+ assert.equal(rows.length,1000)
+ let keys=new Set()
+ for(let row of rows){
+ assert(!seen.has(row.id));seen.add(row.id)
+ let r=JSON.parse(read(new URL(row.href).pathname))
+ assert.equal(r.id,row.id)
+ const html=read(new URL(row.url).pathname)
+ if(kind==='comparison'){
+ assert.notEqual(r.left.subject,r.right.subject)
+ for(let a of [r.left,r.right])assert(a.source&&a.loc&&a.url.startsWith('https://')&&a.text)
+ keys.add([r.left,r.right].map(a=>a.subject+'/'+(a.pin?a.loc:r.question)).sort().join('|'))
+ }else{
+ assert(html.includes('Imagined')&&r.type.startsWith('Imagined'))
+ assert.deepEqual(solve(r.recipe).rows,r.rows)
+ assert(r.rows.every(x=>x.section&&x.source.startsWith('https://orias.berkeley.edu/')&&x.type.startsWith('Imagined')))
+ keys.add(r.recipe)
+ }}
+ assert.equal(keys.size,1000)
+}
+for(const [path,[start,len,type]] of Object.entries(manifest.routes)){
+ assert(start+len<=pack.length)
+ if(type!=='text/html')continue
+ for(const m of read(path).matchAll(/(?:href|src)="([^"]+)"/g)){
+ const u=new URL(m[1],'https://compare.islam.museum'+path)
+ if(u.hostname==='compare.islam.museum'&&!['/api/v1/search','/api/v1/compare'].includes(u.pathname))assert(manifest.routes[u.pathname],u.pathname+' from '+path)
+ }
+}
+console.log('Verified 2,000 distinct cases and every internal link in the public HTML')

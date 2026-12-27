@@ -16,7 +16,7 @@ class Check(HTMLParser):
     assert u.scheme in ['data','https'],d[key]
     continue
    if not u.path:continue
-   if u.path in ("/.well-known/api-catalog","/api/v1/search","/api/v1/compare","/robots.txt","/sitemap.xml","/llms.txt","/openapi/v1.json","/api/v1/index.json"):continue
+   if u.path in ("/scenarios/","/comparisons/","/api/v1/comparison/index.json","/api/v1/scenario/index.json","/.well-known/api-catalog","/api/v1/search","/api/v1/compare","/robots.txt","/sitemap.xml","/llms.txt","/openapi/v1.json","/api/v1/index.json"):continue
    p=(base/u.path[1:] if u.path.startswith('/') else f.parent/u.path).resolve()
    if p.is_dir():p=p/'index.html'
    assert p.is_relative_to(base) and p.is_file(),(f,p)

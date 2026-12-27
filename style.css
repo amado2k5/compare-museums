@@ -883,3 +883,6 @@ td button {
     opacity: 0.25;
   }
 }
+[hidden]{display:none!important}
+.doc h3{overflow-wrap:anywhere}
+@media(max-width:600px){.doc .flex{flex-wrap:wrap}.doc select{width:100%}}

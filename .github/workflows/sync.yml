@@ -1,0 +1,30 @@
+name: Check museum updates
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: boolean
+        description: Prepare a tested candidate patch for review
+        default: false
+permissions:
+  contents: read
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 24
+      - run: python3 -m pip install PyYAML==6.0.3
+      - run: python3 tools/sync.py ${{ inputs.stage && '--stage' || '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: compare-review
+          path: .cache/sync/
+          retention-days: 7
