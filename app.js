@@ -25,7 +25,7 @@ const groups = {
   },
   data = {
     faiths: [...(window.faith || []), ...collections, ...window.faithDepth],
-    countries: country,
+    countries: [...country,...(window.countryDepth || [])],
   },
   original = [
     "बौद्ध धर्म",
@@ -73,7 +73,7 @@ const modes = ["All answers", "All recorded", "With gaps", "Gaps only"],
         ? ["Christianity", "Islam", "Judaism"]
         : ["Egypt", "Iraq", "Yemen"],
     topic: "All topics",
-    filter: 0,
+    filter: g === "countries" ? 1 : 0,
     view: 0,
     pivot: false,
     q: -1,
@@ -122,6 +122,7 @@ function read() {
   if (pair.length === 2 && pair.every(Boolean) && pair[0] !== pair[1])
     z.s = pair;
   if (parts[0] === "faiths" && parts[1] === "all") z.s = groups.faiths.slice();
+  if (parts[0] === "countries" && parts[1] === "all") z.s = groups.countries.slice();
   return z;
 }
 function url(x) {
@@ -183,6 +184,13 @@ function render() {
     `<div class="wrap"><a href="/" class="brand">${wheel(true)}Compare <small>islam.museum</small></a><nav>${nav}</nav><div class="flex">${icon("theme", document.documentElement.classList.contains("dark") ? "sun" : "moon", "Switch theme")}${B("export", I("download") + "Export", "action")}${B("explore", I("menu"), "mobile square", "Menu")}</div></div>`;
   let sub = (n, i) => dot(i) + E(n) + (n===names[n]?"":" <bdi>" + E(names[n]) + "</bdi>"),
     question = (a) => `<small>${E(a.topic)}</small>${E(a.question)}`;
+  function chart(a, r) {
+    if (view || !a.indicator || !r || s.length < 2) return "";
+    const values = s.map(n => a.answers[n].value);
+    const max = Math.max(...values);
+    if (max <= 0 || Math.min(...values) < 0) return "";
+    return `<span class="scale" aria-hidden="true"><span style="width:${100*r.value/max}%"></span></span>`;
+  }
   let cell = (a, n, i) => {
     let r = a.answers[n],
       hidden = filter === 3 && r;
@@ -194,7 +202,7 @@ function render() {
         ? ""
         : B(
             "cell:" + a.i + ":" + i,
-            `${!view && !pivot ? '<span class="mobile">' + dot(i) + n + " </span>" : ""}${!r ? "Not recorded yet" : view ? "✓ Recorded" : E(r.text) + (r.more?.length ? ' <span class="text">+' + r.more.length + " more</span>" : "")}${!view ? I("arrow-up-right") : ""}`,
+            `${!view && !pivot ? '<span class="mobile">' + dot(i) + n + " </span>" : ""}${!r ? "Not recorded yet" : view ? "✓ Recorded" : E(r.text) + chart(a,r) + (r.more?.length ? ' <span class="text">+' + r.more.length + " more</span>" : "")}${!view ? I("arrow-up-right") : ""}`,
             r ? "" : "gap",
             "",
           )) +
@@ -207,18 +215,23 @@ function render() {
       : shown.map((a) => [question(a), s.map((n, i) => cell(a, n, i))]);
   $("main").innerHTML =
     `<section class="intro">${wheel()}<div class="eyebrow">Comparison workspace</div><h1>Compare ${B("group", g + I("chevron-down"))}</h1><div class="subjects">${s.map((n, i) => '<span class="chip">' + B("edit:" + i, dot(i) + n, "", "Arrange " + n) + (s.length > 1 ? iconRemove(i, n) : "") + "</span>").join("")}${s.length < groups[g].length ? B("add", I("plus") + "Add " + (g === "faiths" ? "faith" : "country"), "add") : ""}</div></section>
- <div class="flex exampleLinks"><button type="button" class="outline" data-share>Share this comparison</button>${B("examples","Browse examples","outline")}<a href="/comparisons/">10,748 comparisons</a><a href="/what-if/">10,000 what-ifs</a>${shown.length ? B("md", I("download")+"Markdown", "outline") : ""}</div>
- ${g !== "faiths" ? "" : `<div class="flex exampleLinks exploreFaith"><strong>Explore</strong>
+ <div class="flex exampleLinks"><button type="button" class="outline" data-share>Share this comparison</button>${B("examples","Browse examples","outline")}<a href="/comparisons/">15,248 comparisons</a><a href="/what-if/">10,000 what-ifs</a>${shown.length ? B("md", I("download")+"Markdown", "outline") : ""}</div>
+ ${g === "countries" ? `<div class="flex exampleLinks"><a href="/countries/all/">All ten countries · 105 shared questions</a>
+ <a href="${url({...state,topic:"World Heritage",filter:1,view:0,q:-1,pivot:false})}">World Heritage</a>
+ <a href="${url({...state,topic:"Museum histories",filter:1,view:0,q:-1,pivot:false})}">Museum histories</a>
+ <a href="${url({...state,topic:"Population and age",filter:1,view:0,q:-1,pivot:false})}">Population and age</a>
+ <a href="/about/">Sources and methods</a></div>` : `<div class="flex exampleLinks exploreFaith"><strong>Explore</strong>
  <a href="/faiths/all/">All five faiths · 100 questions</a>
  <a href="/faiths/christianity/judaism/">Judaism &amp; Christianity · 132 questions</a>
  <a href="/faiths/buddhism/hinduism/">Buddhism &amp; Hinduism · 116 questions</a></div>`}
  <div class="bar"><div class="flex">${select("Topic", topics, topic, sections, eligible)}${select("Filter", modes, modes[filter])}<span class="count">${total - missing}/${total} recorded</span></div><div class="tools">${B("table", I("table-2") + "Table", view ? "" : "on")}${B("matrix", I("grid-3x3") + "Matrix", view === 1 ? "on" : "")}${g === "faiths" ? B("reading", I("book-open") + "Readings", view === 2 ? "on" : "") : B("map", I("map-pin") + "Map", view === 3 ? "on" : "")}<span class="divider"></span>${B("pivot", I("repeat-2") + "Pivot", pivot ? "on" : "")}<span class="divider"></span>${icon("undo", "undo-2", "Undo")}${icon("redo", "redo-2", "Redo")}${icon("save", "bookmark", "Save or open comparison")}<button id="focusTable" class="outline" type="button">Expand table</button></div></div>
  ${q >= 0 ? B("all", "Show all questions", "outline") : ""}
  ${view === 2 ? '<p class="notice">Editorial comparisons for ' + shown.length + " of " + available + " questions. Select a subject to check its source. These examples do not describe every community.</p>" : view === 1 ? '<p class="notice">The matrix shows which questions have evidence. Select a mark to read the record.</p>' : ""}
+ ${!view && shown.some(a=>a.indicator) ? '<p class="metricNote">Each measure uses one year across all ten countries. Figures may be estimates. Bars compare the selected countries within each question.</p>' : ""}
  <div id="grid" tabindex="0" role="region" aria-label="Comparison table" class="scroller">${!shown.length ? '<div style="padding:30px">No results for this selection. ' + B("all", "Clear filters", "text") + "</div>" : view === 3 ? mapped() : view === 2 ? shown.map(reading).join("") : `<table class="${view ? "matrix" : ""} ${pivot ? "pivot" : ""}" style="min-width:${(head.length + 1) * (view ? 175 : 224)}px"><thead><tr><th><span class="kicker">${pivot ? "Subject" : "Question"} · ${body.length}</span></th>${head.map((h) => '<th scope="col">' + h + "</th>").join("")}</tr></thead><tbody>${body.map(([h, c]) => '<tr><th scope="row">' + h + "</th>" + c.join("") + "</tr>").join("")}</tbody></table>`}</div>
  <p id="sourcesizes"> <a href="/coverage/">Check coverage</a></p>
  ${g==="faiths" ? "<p>Each example describes a particular community or passage. Traditions can share texts, including the Hebrew Bible in Jewish and Christian readings.</p>" : ""}
- <div class="summary"><span>${total - missing} of ${total} answers recorded · ${missing} gaps in this selection.</span> <a href="/coverage/">Coverage</a><a href="/comparisons/">10,748 comparisons</a><a href="/scenarios/">10,000 what-if scenarios</a><span>Snapshot · 27 Dec 2026</span></div><div class="print"></div>`;
+ <div class="summary"><span>${total - missing} of ${total} answers recorded · ${missing} gaps in this selection.</span> <a href="/coverage/">Coverage</a><a href="/comparisons/">15,248 comparisons</a><a href="/scenarios/">10,000 what-if scenarios</a><span>Snapshot · 27 Dec 2026</span></div><div class="print"></div>`;
   $("footer").innerHTML =
     '<span>Built by AI agents · No human review yet</span><div class="flex"><a href="/about/">About</a><a href="/engineering/">Engineering</a><a href="/api/">API & MCP</a><a href="/data/">Data</a></div>';
   const focus = $("#focusTable");
@@ -341,7 +354,7 @@ function menu() {
       ["questions", "Questions"],
       ["shared", "Shared practices"],
       ["what-if", "What if?"],
-      ["comparisons","10,748 comparisons"],["scenarios","10,000 what-if scenarios"],["api", "API and MCP"],
+      ["comparisons","15,248 comparisons"],["scenarios","10,000 what-if scenarios"],["api", "API and MCP"],
       ["tours", "Guided comparisons"],
       ["coverage", "Coverage"],
       ["about", "About"],

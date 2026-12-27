@@ -5,6 +5,7 @@
     "build": "node build.cjs && node tools/pack.cjs",
     "test": "node tests/selection.cjs && node what-if/test.cjs && python3 tests/site.py && node tests/library.cjs",
     "browser": "node tests/browser.cjs",
+    "refresh:countries": "python3 harvest/countries/refresh.py",
     "sync": "python3 tools/sync.py"
   },
   "devDependencies": {
