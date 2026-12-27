@@ -1705,7 +1705,7 @@
           ],
           "text": "Tiaret",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/place/selected-first-00.jsonl#L3",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/place/selected-first-00.jsonl#L3",
           "loc": "place/tiaret",
           "references": [
             "source/wikidata · Q565568",
@@ -1721,7 +1721,7 @@
             1.3167
           ],
           "kind": "city",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": null,
@@ -1739,7 +1739,7 @@
               ],
               "text": "Sétif",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/place/selected-violence-00.jsonl#L1",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/place/selected-violence-00.jsonl#L1",
               "loc": "place/setif",
               "references": [
                 "source/wikidata · Q244004",
@@ -1753,7 +1753,7 @@
                 5.41
               ],
               "kind": "city",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -2263,7 +2263,7 @@
           ],
           "text": "Dongola",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/place/selected-first-00.jsonl#L2",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/place/selected-first-00.jsonl#L2",
           "loc": "place/dongola",
           "references": [
             "source/wikidata · Q821321",
@@ -2278,7 +2278,7 @@
             30.483889
           ],
           "kind": "city",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": null,
@@ -2296,7 +2296,7 @@
               ],
               "text": "Khartoum",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/place/selected-since-2003-and-the-war-since-2023-00.jsonl#L1",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/place/selected-since-2003-and-the-war-since-2023-00.jsonl#L1",
               "loc": "place/khartoum",
               "references": [
                 "source/ahmed-emberling-2025 · the section Sudan National Museum",
@@ -2305,7 +2305,7 @@
               "names": [],
               "geo": null,
               "kind": "city",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         },
@@ -2538,7 +2538,7 @@
           ],
           "text": "Ta'izz",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/place/selected-first-00.jsonl#L2",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/place/selected-first-00.jsonl#L2",
           "loc": "place/taizz",
           "references": [
             "source/wikidata · Q466216",
@@ -2553,7 +2553,7 @@
             44.0219
           ],
           "kind": "city",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": [
             {
               "wikidata": "Q138986",
@@ -2576,7 +2576,7 @@
               ],
               "text": "Zabid",
               "source": "Yemen Museum",
-              "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/place/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/place/selected-first-00.jsonl#L3",
               "loc": "place/zabid",
               "references": [
                 "source/wikidata · Q138986",
@@ -2591,7 +2591,7 @@
                 43.3167
               ],
               "kind": "town",
-              "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1"
+              "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61"
             },
             {
               "wikidata": null,
@@ -2614,7 +2614,7 @@
               ],
               "text": "Sana'a",
               "source": "Yemen Museum",
-              "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/place/selected-the-war-since-2014-00.jsonl#L1",
+              "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/place/selected-the-war-since-2014-00.jsonl#L1",
               "loc": "place/sanaa",
               "references": [
                 "source/wikidata · Q2471",
@@ -2629,7 +2629,7 @@
                 44.2
               ],
               "kind": "city",
-              "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1"
+              "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61"
             }
           ]
         }
@@ -2665,7 +2665,7 @@
           ],
           "text": "Sedrata",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/place/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/place/selected-first-00.jsonl#L1",
           "loc": "place/sedrata",
           "references": [
             "source/wikipedia-fr · the article Sédrata (Ouargla), revision 241160164",
@@ -2682,7 +2682,7 @@
             5.4
           ],
           "kind": "ancient-city",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": "Q3513903",
@@ -2720,7 +2720,7 @@
               ],
               "text": "Tahert",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/place/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/place/selected-first-00.jsonl#L2",
               "loc": "place/tahert",
               "references": [
                 "source/wikipedia-fr · the article Tahert, revision 242451808",
@@ -2738,7 +2738,7 @@
                 1.2272
               ],
               "kind": "ancient-city",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -2993,7 +2993,7 @@
           ],
           "text": "Old Dongola",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/place/selected-first-00.jsonl#L4",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/place/selected-first-00.jsonl#L4",
           "loc": "place/old-dongola",
           "references": [
             "source/wikidata · Q433112",
@@ -3010,7 +3010,7 @@
             30.743889
           ],
           "kind": "ancient-city",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": "Q2121453",
@@ -3038,7 +3038,7 @@
               ],
               "text": "Qasr Ibrim",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/place/selected-first-00.jsonl#L5",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/place/selected-first-00.jsonl#L5",
               "loc": "place/qasr-ibrim",
               "references": [
                 "source/wikidata · Q2121453",
@@ -3054,7 +3054,7 @@
                 31.991528
               ],
               "kind": "ancient-place",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         },
@@ -3190,7 +3190,7 @@
           ],
           "text": "The Aurès and the east",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/area/schema-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/area/schema-00.jsonl#L1",
           "loc": "area/aures-and-east",
           "references": [
             "source/algeria-museum · "
@@ -3198,7 +3198,7 @@
           "names": [],
           "geo": null,
           "kind": "area",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": null,
@@ -3211,7 +3211,7 @@
               ],
               "text": "The coast and the Tell",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/area/schema-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/area/schema-00.jsonl#L2",
               "loc": "area/coast-and-tell",
               "references": [
                 "source/algeria-museum · "
@@ -3219,7 +3219,7 @@
               "names": [],
               "geo": null,
               "kind": "area",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             },
             {
               "wikidata": null,
@@ -3232,7 +3232,7 @@
               ],
               "text": "The deep Sahara",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/area/schema-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/area/schema-00.jsonl#L3",
               "loc": "area/deep-sahara",
               "references": [
                 "source/algeria-museum · "
@@ -3240,7 +3240,7 @@
               "names": [],
               "geo": null,
               "kind": "area",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -3515,7 +3515,7 @@
           ],
           "text": "The land between the Niles",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/area/schema-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/area/schema-00.jsonl#L1",
           "loc": "area/between-the-niles",
           "references": [
             "source/sudan-museum · "
@@ -3523,7 +3523,7 @@
           "names": [],
           "geo": null,
           "kind": "area",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": null,
@@ -3536,7 +3536,7 @@
               ],
               "text": "The east",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/area/schema-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/area/schema-00.jsonl#L2",
               "loc": "area/east",
               "references": [
                 "source/sudan-museum · "
@@ -3544,7 +3544,7 @@
               "names": [],
               "geo": null,
               "kind": "area",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             },
             {
               "wikidata": null,
@@ -3557,7 +3557,7 @@
               ],
               "text": "The north",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/area/schema-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/area/schema-00.jsonl#L3",
               "loc": "area/north",
               "references": [
                 "source/sudan-museum · "
@@ -3565,7 +3565,7 @@
               "names": [],
               "geo": null,
               "kind": "area",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         },
@@ -3710,7 +3710,7 @@
           ],
           "text": "Aden and its coast",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/area/schema-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/area/schema-00.jsonl#L1",
           "loc": "area/aden-and-its-coast",
           "references": [
             "source/yemen-museum · "
@@ -3718,7 +3718,7 @@
           "names": [],
           "geo": null,
           "kind": "area",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": [
             {
               "wikidata": null,
@@ -3731,7 +3731,7 @@
               ],
               "text": "The desert rim",
               "source": "Yemen Museum",
-              "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/area/schema-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/area/schema-00.jsonl#L2",
               "loc": "area/desert-rim",
               "references": [
                 "source/yemen-museum · "
@@ -3739,7 +3739,7 @@
               "names": [],
               "geo": null,
               "kind": "area",
-              "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1"
+              "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61"
             },
             {
               "wikidata": null,
@@ -3752,7 +3752,7 @@
               ],
               "text": "The escarpment",
               "source": "Yemen Museum",
-              "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/area/schema-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/area/schema-00.jsonl#L3",
               "loc": "area/escarpment",
               "references": [
                 "source/yemen-museum · "
@@ -3760,7 +3760,7 @@
               "names": [],
               "geo": null,
               "kind": "area",
-              "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1"
+              "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61"
             }
           ]
         }
@@ -4001,7 +4001,7 @@
           ],
           "text": "Rustamids",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/state/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/state/selected-first-00.jsonl#L1",
           "loc": "state/rustamids",
           "references": [
             "source/wikipedia-en · the article Rustamid dynasty, revision 1389558796",
@@ -4016,7 +4016,7 @@
           ],
           "geo": null,
           "kind": "dynasty",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": []
         },
         "Egypt": {
@@ -4382,7 +4382,7 @@
           ],
           "text": "Alwa",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/state/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/state/selected-first-00.jsonl#L1",
           "loc": "state/alwa",
           "references": [
             "source/wikidata · Q449639",
@@ -4394,7 +4394,7 @@
           ],
           "geo": null,
           "kind": "kingdom",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": "Q829356",
@@ -4422,7 +4422,7 @@
               ],
               "text": "Makuria",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/state/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/state/selected-first-00.jsonl#L2",
               "loc": "state/makuria",
               "references": [
                 "source/wikidata · Q829356",
@@ -4436,7 +4436,7 @@
               ],
               "geo": null,
               "kind": "kingdom",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             },
             {
               "wikidata": "Q568523",
@@ -4464,7 +4464,7 @@
               ],
               "text": "Nobadia",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/state/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/state/selected-first-00.jsonl#L3",
               "loc": "state/nobadia",
               "references": [
                 "source/wikidata · Q568523",
@@ -4478,7 +4478,7 @@
               ],
               "geo": null,
               "kind": "kingdom",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         },
@@ -4608,7 +4608,7 @@
           ],
           "text": "Rasulids",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/state/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/state/selected-first-00.jsonl#L1",
           "loc": "state/rasulids",
           "references": [
             "source/wikidata · Q2132267",
@@ -4620,7 +4620,7 @@
           ],
           "geo": null,
           "kind": "sultanate",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": []
         }
       }
@@ -4650,7 +4650,7 @@
           ],
           "text": "Fatimids, Zirids and Hammadids",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/period/schema-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/period/schema-00.jsonl#L1",
           "loc": "period/fatimids-zirids-and-hammadids",
           "references": [
             "source/algeria-museum · ",
@@ -4660,7 +4660,7 @@
           "names": [],
           "geo": null,
           "kind": "chapter",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": null,
@@ -4678,7 +4678,7 @@
               ],
               "text": "The Rustamids of Tahert and their neighbours",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/period/schema-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/period/schema-00.jsonl#L2",
               "loc": "period/rustamids-of-tahert-and-their-neighbours",
               "references": [
                 "source/algeria-museum · ",
@@ -4687,7 +4687,7 @@
               "names": [],
               "geo": null,
               "kind": "chapter",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -5011,7 +5011,7 @@
           ],
           "text": "The Christian kingdoms: Nobadia, Makuria, Alwa",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/period/schema-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/period/schema-00.jsonl#L1",
           "loc": "period/christian-kingdoms",
           "references": [
             "source/sudan-museum · ",
@@ -5021,7 +5021,7 @@
           "names": [],
           "geo": null,
           "kind": "chapter",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": []
         },
         "Syria": {
@@ -5151,7 +5151,7 @@
           ],
           "text": "The Rasulid sultans",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/period/schema-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/period/schema-00.jsonl#L1",
           "loc": "period/rasulid-sultans",
           "references": [
             "source/yemen-museum · ",
@@ -5160,7 +5160,7 @@
           "names": [],
           "geo": null,
           "kind": "chapter",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": []
         }
       }
@@ -5200,7 +5200,7 @@
           ],
           "text": "Abd al-Rahman ibn Rustam",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/person/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/person/selected-first-00.jsonl#L1",
           "loc": "person/abd-al-rahman-ibn-rustam",
           "references": [
             "source/wikipedia-en · the article Rustamid dynasty, revision 1389558796",
@@ -5214,7 +5214,7 @@
           ],
           "geo": null,
           "kind": "person",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": "Q12224124",
@@ -5247,7 +5247,7 @@
               ],
               "text": "Abd al-Wahhab ibn Abd al-Rahman",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/person/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/person/selected-first-00.jsonl#L2",
               "loc": "person/abd-al-wahhab-ibn-abd-al-rahman",
               "references": [
                 "source/wikipedia-en · the article Rustamid dynasty, revision 1389558796",
@@ -5261,7 +5261,7 @@
               ],
               "geo": null,
               "kind": "person",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             },
             {
               "wikidata": "Q12177889",
@@ -5284,7 +5284,7 @@
               ],
               "text": "Abu Bakr ibn Aflah",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/person/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/person/selected-first-00.jsonl#L3",
               "loc": "person/abu-bakr-ibn-aflah",
               "references": [
                 "source/wikipedia-en · the article Rustamid dynasty, revision 1389558796",
@@ -5296,7 +5296,7 @@
               ],
               "geo": null,
               "kind": "person",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -5834,7 +5834,7 @@
           ],
           "text": "Abdallah Barshanbu",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/person/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/person/selected-first-00.jsonl#L1",
           "loc": "person/abdallah-barshanbu",
           "references": [
             "source/wikipedia-en · the article Makuria, revision 1392667214",
@@ -5844,7 +5844,7 @@
           "names": [],
           "geo": null,
           "kind": "person",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": "Q1525584",
@@ -5872,7 +5872,7 @@
               ],
               "text": "Georgios I",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/person/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/person/selected-first-00.jsonl#L2",
               "loc": "person/georgios-i",
               "references": [
                 "source/wikidata · Q1525584",
@@ -5885,7 +5885,7 @@
               ],
               "geo": null,
               "kind": "person",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             },
             {
               "wikidata": "Q1148493",
@@ -5913,7 +5913,7 @@
               ],
               "text": "Kyriakos",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/person/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/person/selected-first-00.jsonl#L3",
               "loc": "person/kyriakos",
               "references": [
                 "source/wikidata · Q1148493",
@@ -5924,7 +5924,7 @@
               "names": [],
               "geo": null,
               "kind": "person",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         },
@@ -6141,7 +6141,7 @@
           ],
           "text": "al-Afdal al-Abbas",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/person/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/person/selected-first-00.jsonl#L1",
           "loc": "person/al-afdal-al-abbas",
           "references": [
             "source/wikipedia-en · the article Rasulid dynasty, revision 1388466759"
@@ -6149,7 +6149,7 @@
           "names": [],
           "geo": null,
           "kind": "person",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": [
             {
               "wikidata": null,
@@ -6162,7 +6162,7 @@
               ],
               "text": "al-Ashraf Isma'il I",
               "source": "Yemen Museum",
-              "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/person/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/person/selected-first-00.jsonl#L2",
               "loc": "person/al-ashraf-ismail-i",
               "references": [
                 "source/wikipedia-en · the article Rasulid dynasty, revision 1388466759"
@@ -6170,7 +6170,7 @@
               "names": [],
               "geo": null,
               "kind": "person",
-              "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1"
+              "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61"
             },
             {
               "wikidata": null,
@@ -6183,7 +6183,7 @@
               ],
               "text": "al-Ashraf Isma'il II",
               "source": "Yemen Museum",
-              "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/person/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/person/selected-first-00.jsonl#L3",
               "loc": "person/al-ashraf-ismail-ii",
               "references": [
                 "source/wikipedia-en · the article Rasulid dynasty, revision 1388466759"
@@ -6191,7 +6191,7 @@
               "names": [],
               "geo": null,
               "kind": "person",
-              "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1"
+              "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61"
             }
           ]
         }
@@ -6252,7 +6252,7 @@
           ],
           "text": "Rustamids",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/state/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/state/selected-first-00.jsonl#L1",
           "loc": "state/rustamids",
           "references": [
             "source/wikipedia-en · the article Rustamid dynasty, revision 1389558796",
@@ -6267,7 +6267,7 @@
           ],
           "geo": null,
           "kind": "dynasty",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": []
         },
         "Egypt": {
@@ -6668,7 +6668,7 @@
           ],
           "text": "Alwa",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/state/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/state/selected-first-00.jsonl#L1",
           "loc": "state/alwa",
           "references": [
             "source/wikidata · Q449639",
@@ -6680,7 +6680,7 @@
           ],
           "geo": null,
           "kind": "kingdom",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": "Q829356",
@@ -6708,7 +6708,7 @@
               ],
               "text": "Makuria",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/state/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/state/selected-first-00.jsonl#L2",
               "loc": "state/makuria",
               "references": [
                 "source/wikidata · Q829356",
@@ -6722,7 +6722,7 @@
               ],
               "geo": null,
               "kind": "kingdom",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             },
             {
               "wikidata": "Q568523",
@@ -6750,7 +6750,7 @@
               ],
               "text": "Nobadia",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/state/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/state/selected-first-00.jsonl#L3",
               "loc": "state/nobadia",
               "references": [
                 "source/wikidata · Q568523",
@@ -6764,7 +6764,7 @@
               ],
               "geo": null,
               "kind": "kingdom",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         },
@@ -6934,7 +6934,7 @@
           ],
           "text": "Rasulids",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/state/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/state/selected-first-00.jsonl#L1",
           "loc": "state/rasulids",
           "references": [
             "source/wikidata · Q2132267",
@@ -6946,7 +6946,7 @@
           ],
           "geo": null,
           "kind": "sultanate",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": []
         }
       }
@@ -6971,7 +6971,7 @@
           ],
           "text": "Bronze coin struck at Tahert",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/object/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/object/selected-first-00.jsonl#L1",
           "loc": "object/bronze-coin-struck-at-tahert",
           "references": [
             "source/wikipedia-fr · the article Rostémides, revision 242591629",
@@ -6980,7 +6980,7 @@
           "names": [],
           "geo": null,
           "kind": "coin",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": null,
@@ -7003,7 +7003,7 @@
               ],
               "text": "Niche from Sedrata",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/object/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/object/selected-first-00.jsonl#L2",
               "loc": "object/niche-from-sedrata",
               "references": [
                 "source/wikipedia-fr · the article Sédrata (Ouargla), revision 241160164",
@@ -7013,7 +7013,7 @@
               "names": [],
               "geo": null,
               "kind": "architectural-element",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             },
             {
               "wikidata": null,
@@ -7036,7 +7036,7 @@
               ],
               "text": "Wall panel from Sedrata",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/object/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/object/selected-first-00.jsonl#L3",
               "loc": "object/wall-panel-from-sedrata",
               "references": [
                 "source/wikipedia-fr · the article Sédrata (Ouargla), revision 241160164",
@@ -7046,7 +7046,7 @@
               "names": [],
               "geo": null,
               "kind": "architectural-element",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -7373,7 +7373,7 @@
           ],
           "text": "Letter to an eparch about two sons",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/object/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/object/selected-first-00.jsonl#L1",
           "loc": "object/letter-to-an-eparch-about-two-sons",
           "references": [
             "source/khan-arabic-documents-2024 · document 21, printed pages 408 to 415",
@@ -7383,7 +7383,7 @@
           "names": [],
           "geo": null,
           "kind": "document",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": null,
@@ -7401,7 +7401,7 @@
               ],
               "text": "Letter to the eparch Uruwi",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/object/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/object/selected-first-00.jsonl#L2",
               "loc": "object/letter-to-the-eparch-uruwi",
               "references": [
                 "source/khan-arabic-documents-2024 · document 1, printed pages 291 to 294",
@@ -7410,7 +7410,7 @@
               "names": [],
               "geo": null,
               "kind": "document",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             },
             {
               "wikidata": null,
@@ -7428,7 +7428,7 @@
               ],
               "text": "Letter to the king of Dongola",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/object/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/object/selected-first-00.jsonl#L3",
               "loc": "object/letter-to-the-king-of-dongola",
               "references": [
                 "source/khan-arabic-documents-2024 · printed page 19",
@@ -7437,7 +7437,7 @@
               "names": [],
               "geo": null,
               "kind": "document",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         },
@@ -7608,7 +7608,7 @@
           ],
           "text": "Astrolabe of Umar ibn Yusuf",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/object/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/object/selected-first-00.jsonl#L1",
           "loc": "object/astrolabe-of-umar-ibn-yusuf",
           "references": [
             "source/met-open-access · 91.1.535a–h",
@@ -7617,7 +7617,7 @@
           "names": [],
           "geo": null,
           "kind": "astrolabe",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": [
             {
               "wikidata": null,
@@ -7635,7 +7635,7 @@
               ],
               "text": "Basin of al-Mujahid Ali",
               "source": "Yemen Museum",
-              "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/object/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/object/selected-first-00.jsonl#L2",
               "loc": "object/basin-of-al-mujahid-ali",
               "references": [
                 "source/met-open-access · 91.1.589",
@@ -7644,7 +7644,7 @@
               "names": [],
               "geo": null,
               "kind": "vessel",
-              "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1"
+              "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61"
             },
             {
               "wikidata": null,
@@ -7662,7 +7662,7 @@
               ],
               "text": "Brazier of al-Muzaffar Yusuf",
               "source": "Yemen Museum",
-              "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/object/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/object/selected-first-00.jsonl#L3",
               "loc": "object/brazier-of-al-muzaffar-yusuf",
               "references": [
                 "source/met-open-access · 91.1.540",
@@ -7671,7 +7671,7 @@
               "names": [],
               "geo": null,
               "kind": "metalwork",
-              "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1"
+              "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61"
             }
           ]
         }
@@ -7697,7 +7697,7 @@
           ],
           "text": "Bronze coin struck at Tahert",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/object/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/object/selected-first-00.jsonl#L1",
           "loc": "object/bronze-coin-struck-at-tahert",
           "references": [
             "source/wikipedia-fr · the article Rostémides, revision 242591629",
@@ -7706,7 +7706,7 @@
           "names": [],
           "geo": null,
           "kind": "coin",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": []
         },
         "Egypt": {
@@ -8206,7 +8206,7 @@
           ],
           "text": "Niche from Sedrata",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/object/selected-first-00.jsonl#L2",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/object/selected-first-00.jsonl#L2",
           "loc": "object/niche-from-sedrata",
           "references": [
             "source/wikipedia-fr · the article Sédrata (Ouargla), revision 241160164",
@@ -8216,7 +8216,7 @@
           "names": [],
           "geo": null,
           "kind": "architectural-element",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": null,
@@ -8239,7 +8239,7 @@
               ],
               "text": "Wall panel from Sedrata",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/object/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/object/selected-first-00.jsonl#L3",
               "loc": "object/wall-panel-from-sedrata",
               "references": [
                 "source/wikipedia-fr · the article Sédrata (Ouargla), revision 241160164",
@@ -8249,7 +8249,7 @@
               "names": [],
               "geo": null,
               "kind": "architectural-element",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -8547,7 +8547,7 @@
           ],
           "text": "The chronicle of Abu Zakariyya",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/work/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/work/selected-first-00.jsonl#L1",
           "loc": "work/chronicle-of-abu-zakariyya",
           "references": [
             "source/prevost-manu-2012 · paragraph 4",
@@ -8557,7 +8557,7 @@
           "names": [],
           "geo": null,
           "kind": "chronicle",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": null,
@@ -8575,7 +8575,7 @@
               ],
               "text": "The chronicle of Ibn al-Saghir",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/work/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/work/selected-first-00.jsonl#L2",
               "loc": "work/chronicle-of-ibn-al-saghir",
               "references": [
                 "source/ibn-al-saghir-motylinski-1907 · the preface, pages 3 to 8",
@@ -8586,7 +8586,7 @@
               ],
               "geo": null,
               "kind": "chronicle",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -8852,7 +8852,7 @@
           ],
           "text": "History of the Patriarchs of Alexandria",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/work/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/work/selected-first-00.jsonl#L1",
           "loc": "work/history-of-the-patriarchs-of-alexandria",
           "references": [
             "source/wikidata · Q2637685",
@@ -8866,7 +8866,7 @@
           ],
           "geo": null,
           "kind": "chronicle",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": []
         },
         "Yemen": {
@@ -8885,7 +8885,7 @@
           ],
           "text": "The Pearl Strings",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/work/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/work/selected-first-00.jsonl#L1",
           "loc": "work/the-pearl-strings",
           "references": [
             "source/wikipedia-en · the article ʿAlī ibn al-Ḥasan al-Khazrajī, revision 1280383250",
@@ -8896,7 +8896,7 @@
           ],
           "geo": null,
           "kind": "chronicle",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": []
         }
       }
@@ -9052,7 +9052,7 @@
           ],
           "text": "Old Nubian",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/topic/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/topic/selected-first-00.jsonl#L1",
           "loc": "topic/old-nubian",
           "references": [
             "source/wikidata · Q2268",
@@ -9064,7 +9064,7 @@
           ],
           "geo": null,
           "kind": "language",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": []
         }
       }
@@ -9235,7 +9235,7 @@
           ],
           "text": "The chronicle of Abu Zakariyya",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/work/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/work/selected-first-00.jsonl#L1",
           "loc": "work/chronicle-of-abu-zakariyya",
           "references": [
             "source/prevost-manu-2012 · paragraph 4",
@@ -9245,7 +9245,7 @@
           "names": [],
           "geo": null,
           "kind": "chronicle",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": [
             {
               "wikidata": null,
@@ -9263,7 +9263,7 @@
               ],
               "text": "The chronicle of Ibn al-Saghir",
               "source": "Algeria Museum",
-              "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/work/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/work/selected-first-00.jsonl#L2",
               "loc": "work/chronicle-of-ibn-al-saghir",
               "references": [
                 "source/ibn-al-saghir-motylinski-1907 · the preface, pages 3 to 8",
@@ -9274,7 +9274,7 @@
               ],
               "geo": null,
               "kind": "chronicle",
-              "pin": "0524821f381417994f517e64284d0011e3a44103"
+              "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056"
             }
           ]
         },
@@ -9337,7 +9337,7 @@
           ],
           "text": "History of the Patriarchs of Alexandria",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/work/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/work/selected-first-00.jsonl#L1",
           "loc": "work/history-of-the-patriarchs-of-alexandria",
           "references": [
             "source/wikidata · Q2637685",
@@ -9351,7 +9351,7 @@
           ],
           "geo": null,
           "kind": "chronicle",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": []
         },
         "Yemen": {
@@ -9370,7 +9370,7 @@
           ],
           "text": "The Pearl Strings",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/work/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/work/selected-first-00.jsonl#L1",
           "loc": "work/the-pearl-strings",
           "references": [
             "source/wikipedia-en · the article ʿAlī ibn al-Ḥasan al-Khazrajī, revision 1280383250",
@@ -9381,7 +9381,7 @@
           ],
           "geo": null,
           "kind": "chronicle",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": []
         }
       }
@@ -9476,7 +9476,7 @@
           ],
           "text": "Letter to an eparch about two sons",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/object/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/object/selected-first-00.jsonl#L1",
           "loc": "object/letter-to-an-eparch-about-two-sons",
           "references": [
             "source/khan-arabic-documents-2024 · document 21, printed pages 408 to 415",
@@ -9486,7 +9486,7 @@
           "names": [],
           "geo": null,
           "kind": "document",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": null,
@@ -9504,7 +9504,7 @@
               ],
               "text": "Letter to the eparch Uruwi",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/object/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/object/selected-first-00.jsonl#L2",
               "loc": "object/letter-to-the-eparch-uruwi",
               "references": [
                 "source/khan-arabic-documents-2024 · document 1, printed pages 291 to 294",
@@ -9513,7 +9513,7 @@
               "names": [],
               "geo": null,
               "kind": "document",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             },
             {
               "wikidata": null,
@@ -9531,7 +9531,7 @@
               ],
               "text": "Letter to the king of Dongola",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/object/selected-first-00.jsonl#L3",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/object/selected-first-00.jsonl#L3",
               "loc": "object/letter-to-the-king-of-dongola",
               "references": [
                 "source/khan-arabic-documents-2024 · printed page 19",
@@ -9540,7 +9540,7 @@
               "names": [],
               "geo": null,
               "kind": "document",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         }
@@ -9581,7 +9581,7 @@
           ],
           "text": "The mosque of Tahert",
           "source": "Algeria Museum",
-          "url": "https://github.com/amado2k5/algeria-museum/blob/0524821f381417994f517e64284d0011e3a44103/data/monument/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/algeria-museum/blob/6f88d23cc0f0263ee0ba7004d5bdde5df1a27056/data/monument/selected-first-00.jsonl#L1",
           "loc": "monument/mosque-of-tahert",
           "references": [
             "source/al-bakri-de-slane-1913 · pages 139 to 141",
@@ -9593,7 +9593,7 @@
           "names": [],
           "geo": null,
           "kind": "mosque",
-          "pin": "0524821f381417994f517e64284d0011e3a44103",
+          "pin": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
           "more": []
         },
         "Egypt": {
@@ -9988,7 +9988,7 @@
           ],
           "text": "Great Mosque of Sana'a",
           "source": "Yemen Museum",
-          "url": "https://github.com/amado2k5/yemen-museum/blob/f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1/data/monument/selected-the-war-since-2014-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/yemen-museum/blob/d609a5984f206eb4a838023464e40c1ad9f96b61/data/monument/selected-the-war-since-2014-00.jsonl#L1",
           "loc": "monument/great-mosque-of-sanaa",
           "references": [
             "source/wikidata · Q2548705",
@@ -10002,7 +10002,7 @@
             44.214928
           ],
           "kind": "mosque",
-          "pin": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+          "pin": "d609a5984f206eb4a838023464e40c1ad9f96b61",
           "more": []
         }
       }
@@ -10204,7 +10204,7 @@
           ],
           "text": "Church of the Granite Columns",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/monument/selected-first-00.jsonl#L1",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/monument/selected-first-00.jsonl#L1",
           "loc": "monument/church-of-the-granite-columns",
           "references": [
             "source/wikipedia-en · the article Old Dongola, revision 1391552323",
@@ -10213,7 +10213,7 @@
           "names": [],
           "geo": null,
           "kind": "church",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": [
             {
               "wikidata": null,
@@ -10231,7 +10231,7 @@
               ],
               "text": "Cruciform Church of Dongola",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/monument/selected-first-00.jsonl#L2",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/monument/selected-first-00.jsonl#L2",
               "loc": "monument/cruciform-church-of-dongola",
               "references": [
                 "source/wikipedia-en · the article Makuria, revision 1392667214",
@@ -10240,7 +10240,7 @@
               "names": [],
               "geo": null,
               "kind": "church",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             },
             {
               "wikidata": null,
@@ -10263,7 +10263,7 @@
               ],
               "text": "Old Church of Dongola",
               "source": "Sudan Museum",
-              "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/monument/selected-first-00.jsonl#L4",
+              "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/monument/selected-first-00.jsonl#L4",
               "loc": "monument/old-church-of-dongola",
               "references": [
                 "source/wikipedia-en · the article Old Dongola, revision 1391552323",
@@ -10273,7 +10273,7 @@
               "names": [],
               "geo": null,
               "kind": "church",
-              "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15"
+              "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69"
             }
           ]
         }
@@ -10423,7 +10423,7 @@
           ],
           "text": "Monastery of St Anthony",
           "source": "Sudan Museum",
-          "url": "https://github.com/amado2k5/sudan-museum/blob/bcdf0b9bd30199fd56a7c4398b575310ed731a15/data/monument/selected-first-00.jsonl#L3",
+          "url": "https://github.com/amado2k5/sudan-museum/blob/e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69/data/monument/selected-first-00.jsonl#L3",
           "loc": "monument/monastery-of-st-anthony",
           "references": [
             "source/wikipedia-en · the article Old Dongola, revision 1391552323",
@@ -10432,7 +10432,7 @@
           "names": [],
           "geo": null,
           "kind": "monastery",
-          "pin": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+          "pin": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
           "more": []
         }
       }

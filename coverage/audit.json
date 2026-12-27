@@ -1,7 +1,7 @@
 [
   {
     "museum": "algeria",
-    "commit": "0524821f381417994f517e64284d0011e3a44103",
+    "commit": "6f88d23cc0f0263ee0ba7004d5bdde5df1a27056",
     "level": 1,
     "counts": {
       "records": 36,
@@ -530,7 +530,7 @@
   },
   {
     "museum": "sudan",
-    "commit": "bcdf0b9bd30199fd56a7c4398b575310ed731a15",
+    "commit": "e2b2c6130b7cf895f5c2a5f0ada9ebb124dd5e69",
     "level": 1,
     "counts": {
       "records": 38,
@@ -651,7 +651,7 @@
   },
   {
     "museum": "yemen",
-    "commit": "f02f0a81b52c12d4f1a02bfbeaf6f3586cdd9ee1",
+    "commit": "d609a5984f206eb4a838023464e40c1ad9f96b61",
     "level": 1,
     "counts": {
       "records": 37,
