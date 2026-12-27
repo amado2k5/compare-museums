@@ -3,7 +3,7 @@ if(/^#[0-6]{8}\.[01]{8}$/.test(location.hash))location.replace('/what-if/journey
 const controls=['term','topic','country','faith','period','edition'],params=new URLSearchParams(location.hash.slice(1,3000))
 for(const key of controls)el(key).value=params.get(key==='term'?'q':key)||''
 el('term').maxLength=120
-let items=[],matches=[],limit=Math.max(24,Math.min(10000,parseInt(params.get('show'),10)||24))
+let items=[],matches=[],limit=Math.max(24,Math.min(10748,parseInt(params.get('show'),10)||24))
 const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
 function update(){
  const state=new URLSearchParams()
@@ -43,3 +43,10 @@ fetch('/api/v1/'+kind+'/index.json').then(r=>r.json()).then(data=>{
  for(const x of items)x.search=fold([x.title,x.detail,x.topic,x.country,x.faith,x.period].join(' '))
  update()
 }).catch(()=>el('found').textContent='Showing examples only. Reload to retry the catalogue.')
+
+window.addEventListener('hashchange',()=>{
+ const next=new URLSearchParams(location.hash.slice(1,3000))
+ for(const k of controls)el(k).value=next.get(k==='term'?'q':k)||''
+ limit=Math.max(24,Math.min(items.length,parseInt(next.get('show'),10)||24))
+ update()
+})

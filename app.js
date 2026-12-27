@@ -24,7 +24,7 @@ const groups = {
       ),
   },
   data = {
-    faiths: [...(window.faith || []), ...collections],
+    faiths: [...(window.faith || []), ...collections, ...window.faithDepth],
     countries: country,
   },
   original = [
@@ -112,7 +112,7 @@ function read() {
     Number.isInteger(x.q) &&
     x.q >= -1 &&
     x.q < data[x.g].length &&
-    ["All topics", ...data[x.g].map((q) => q.topic)].includes(x.topic)
+    ["All topics", ...data[x.g].flatMap((q) => [q.topic,q.section]).filter(Boolean)].includes(x.topic)
   )
     return Object.fromEntries(Object.keys(defaults(x.g)).map((k) => [k, x[k]]));
   let z = defaults(g),
@@ -121,6 +121,7 @@ function read() {
       .map((s) => groups[g].find((n) => n.toLowerCase() === s));
   if (pair.length === 2 && pair.every(Boolean) && pair[0] !== pair[1])
     z.s = pair;
+  if (parts[0] === "faiths" && parts[1] === "all") z.s = groups.faiths.slice();
   return z;
 }
 function url(x) {
@@ -137,6 +138,8 @@ function change(p, track = true) {
     forward = [];
   }
   state = { ...state, ...p };
+  if (p.s && !data[state.g].some(a => (!a.section || state.s.every(n => a.answers[n])) && (state.topic === "All topics" || state.topic === a.topic || state.topic === a.section) && (state.q < 0 || data[state.g][state.q] === a)))
+    state = {...state, q:-1, topic:"All topics"};
   history.replaceState(null, "", url(state));
   render();
   note(shown.length + (shown.length===1?" question · ":" questions · ") + state.s.join(", "));
@@ -151,7 +154,11 @@ function wheel(logo = false) {
     return `<svg width="40" height="40" viewBox="-23 -23 46 46" fill="none" stroke="var(--teal)" stroke-width="1.55" aria-hidden="true">${repeat(8, () => '<ellipse cy="-8" ry="12.5" rx="6.1"/>')}</svg>`;
   return `<svg class="art" aria-hidden="true" viewBox="-290 -124 560 248" fill="none" stroke="currentColor" stroke-width=".65"><g transform="translate(37 3)"><g opacity=".5">${[25, 76, 79, 99, 112, 119, 137, 165, 205].map((r) => '<circle r="' + r + '"/>').join("")}${repeat(120, (i) => '<path d="M0 -112V-' + (i % 5 ? 116 : 124) + '"/>')}${repeat(24, (i) => '<path d="M0 -25V-230" opacity=".38"/><ellipse cy="-47" ry="52" rx="23"/>')}</g>${repeat(8, () => '<circle cy="-51" r="61" opacity=".72"/><circle cy="-112" r="2.5" fill="var(--teal)"/>')}<path d="M-345 0H255M-237 87L231 -85" stroke="var(--gold)"/><g fill="var(--gold)" stroke="none"><circle r="5"/><circle cx="-155" cy="57" r="4"/><circle cx="105" cy="-39" r="4"/></g></g></svg>`;
 }
-function select(id, arr, val) {
+function select(id, arr, val, sections = [], eligible = []) {
+  if (sections.length) {
+    const option = (t, label=t) => `<option value="${arr.indexOf(t)}" ${t===val ? "selected" : ""}>${E(label)}</option>`;
+    return `<select aria-label="Topic" id="Topic">${option(arr[0])}<optgroup label="Themes">${sections.map(t=>option(t,t+" · "+eligible.filter(a=>a.section===t).length)).join("")}</optgroup><optgroup label="Individual topics">${arr.slice(1+sections.length).sort().map(t=>option(t)).join("")}</optgroup></select>`;
+  }
   return `<select aria-label="${id}" id="${id}">${arr.map((a, i) => `<option value="${i}" ${a === val ? "selected" : ""}>${E(a)}</option>`).join("")}</select>`;
 }
 function records(a) {
@@ -160,7 +167,9 @@ function records(a) {
 function render() {
   let { g, s, topic, filter, view, pivot, q } = state;
   rows = data[g];
-  let topics = ["All topics", ...new Set(rows.map((x) => x.topic))];
+  const eligible = rows.filter(a => !a.section || s.every(n => a.answers[n]));
+  const sections = [...new Set(eligible.map(a => a.section).filter(Boolean))];
+  let topics = ["All topics", ...sections, ...new Set(eligible.map((x) => x.topic))];
   shown = comparison.select(rows, state);
   let available = shown.length;
   if (view === 2) shown = shown.filter(reading);
@@ -198,18 +207,26 @@ function render() {
       : shown.map((a) => [question(a), s.map((n, i) => cell(a, n, i))]);
   $("main").innerHTML =
     `<section class="intro">${wheel()}<div class="eyebrow">Comparison workspace</div><h1>Compare ${B("group", g + I("chevron-down"))}</h1><div class="subjects">${s.map((n, i) => '<span class="chip">' + B("edit:" + i, dot(i) + n, "", "Arrange " + n) + (s.length > 1 ? iconRemove(i, n) : "") + "</span>").join("")}${s.length < groups[g].length ? B("add", I("plus") + "Add " + (g === "faiths" ? "faith" : "country"), "add") : ""}</div></section>
- <div class="flex exampleLinks"><button type="button" class="outline" data-share>Share this comparison</button>${B("examples","Browse examples","outline")}<a href="/comparisons/">10,000 comparisons</a><a href="/what-if/">10,000 what-ifs</a>${shown.length ? B("md", I("download")+"Markdown", "outline") : ""}</div>
- <p id="sourcesizes">Collection sizes vary. <a href="/coverage/">Check coverage</a></p>
- <div class="bar"><div class="flex">${select("Topic", topics, topic)}${select("Filter", modes, modes[filter])}<span class="count">${total - missing}/${total} recorded</span></div><div class="tools">${B("table", I("table-2") + "Table", view ? "" : "on")}${B("matrix", I("grid-3x3") + "Matrix", view === 1 ? "on" : "")}${g === "faiths" ? B("reading", I("book-open") + "Readings", view === 2 ? "on" : "") : B("map", I("map-pin") + "Map", view === 3 ? "on" : "")}<span class="divider"></span>${B("pivot", I("repeat-2") + "Pivot", pivot ? "on" : "")}<span class="divider"></span>${icon("undo", "undo-2", "Undo")}${icon("redo", "redo-2", "Redo")}${icon("save", "bookmark", "Save or open comparison")}</div></div>
+ <div class="flex exampleLinks"><button type="button" class="outline" data-share>Share this comparison</button>${B("examples","Browse examples","outline")}<a href="/comparisons/">10,748 comparisons</a><a href="/what-if/">10,000 what-ifs</a>${shown.length ? B("md", I("download")+"Markdown", "outline") : ""}</div>
+ ${g !== "faiths" ? "" : `<div class="flex exampleLinks exploreFaith"><strong>Explore</strong>
+ <a href="/faiths/all/">All five faiths · 100 questions</a>
+ <a href="/faiths/christianity/judaism/">Judaism &amp; Christianity · 132 questions</a>
+ <a href="/faiths/buddhism/hinduism/">Buddhism &amp; Hinduism · 116 questions</a></div>`}
+ <div class="bar"><div class="flex">${select("Topic", topics, topic, sections, eligible)}${select("Filter", modes, modes[filter])}<span class="count">${total - missing}/${total} recorded</span></div><div class="tools">${B("table", I("table-2") + "Table", view ? "" : "on")}${B("matrix", I("grid-3x3") + "Matrix", view === 1 ? "on" : "")}${g === "faiths" ? B("reading", I("book-open") + "Readings", view === 2 ? "on" : "") : B("map", I("map-pin") + "Map", view === 3 ? "on" : "")}<span class="divider"></span>${B("pivot", I("repeat-2") + "Pivot", pivot ? "on" : "")}<span class="divider"></span>${icon("undo", "undo-2", "Undo")}${icon("redo", "redo-2", "Redo")}${icon("save", "bookmark", "Save or open comparison")}<button id="focusTable" class="outline" type="button">Expand table</button></div></div>
  ${q >= 0 ? B("all", "Show all questions", "outline") : ""}
  ${view === 2 ? '<p class="notice">Editorial comparisons for ' + shown.length + " of " + available + " questions. Select a subject to check its source. These examples do not describe every community.</p>" : view === 1 ? '<p class="notice">The matrix shows which questions have evidence. Select a mark to read the record.</p>' : ""}
  <div id="grid" tabindex="0" role="region" aria-label="Comparison table" class="scroller">${!shown.length ? '<div style="padding:30px">No results for this selection. ' + B("all", "Clear filters", "text") + "</div>" : view === 3 ? mapped() : view === 2 ? shown.map(reading).join("") : `<table class="${view ? "matrix" : ""} ${pivot ? "pivot" : ""}" style="min-width:${(head.length + 1) * (view ? 175 : 224)}px"><thead><tr><th><span class="kicker">${pivot ? "Subject" : "Question"} · ${body.length}</span></th>${head.map((h) => '<th scope="col">' + h + "</th>").join("")}</tr></thead><tbody>${body.map(([h, c]) => '<tr><th scope="row">' + h + "</th>" + c.join("") + "</tr>").join("")}</tbody></table>`}</div>
- <div class="summary"><span>${total - missing} of ${total} answers recorded · ${missing} gaps in this selection.</span> <a href="/coverage/">Coverage</a><a href="/comparisons/">10,000 comparisons</a><a href="/scenarios/">10,000 what-if scenarios</a><span>Snapshot · 27 Dec 2026</span></div><div class="print"></div>`;
+ <p id="sourcesizes"> <a href="/coverage/">Check coverage</a></p>
+ ${g==="faiths" ? "<p>Each example describes a particular community or passage. Traditions can share texts, including the Hebrew Bible in Jewish and Christian readings.</p>" : ""}
+ <div class="summary"><span>${total - missing} of ${total} answers recorded · ${missing} gaps in this selection.</span> <a href="/coverage/">Coverage</a><a href="/comparisons/">10,748 comparisons</a><a href="/scenarios/">10,000 what-if scenarios</a><span>Snapshot · 27 Dec 2026</span></div><div class="print"></div>`;
   $("footer").innerHTML =
     '<span>Built by AI agents · No human review yet</span><div class="flex"><a href="/about/">About</a><a href="/engineering/">Engineering</a><a href="/api/">API & MCP</a><a href="/data/">Data</a></div>';
+  const focus = $("#focusTable");
+  focus.onclick = () => setFocusMode(!document.body.classList.contains("tableFocus"));
+  setFocusMode(document.body.classList.contains("tableFocus"));
   const sizing=$("#sourcesizes")
   fetch("/coverage/audit.json").then(r=>r.json()).then(items=>{
-   sizing.prepend(s.map(n=>n+" · "+items.find(x=>x.museum===n.toLowerCase()).counts.records.toLocaleString("en")+" records").join(" / ")+". ")
+   sizing.prepend(s.map(n=>n+" · "+eligible.filter(a=>a.answers[n]).length+" answers · "+items.find(x=>x.museum===n.toLowerCase()).counts.records.toLocaleString("en")+" museum records").join(" / ")+". ")
   }).catch(()=>{})
   $("#Topic").onchange = (e) =>
     change({ topic: topics[e.target.value], q: -1 });
@@ -217,6 +234,20 @@ function render() {
   $("[data-act=undo]").disabled = !historyBack.length;
   $("[data-act=redo]").disabled = !forward.length;
 }
+const desktop = matchMedia("(min-width: 1001px)");
+function setFocusMode(enabled) {
+  const active = enabled && desktop.matches;
+  document.body.classList.toggle("tableFocus", active);
+  $("header").inert = $("footer").inert = active;
+  $("#focusTable").textContent = active ? "Exit expanded view" : "Expand table";
+}
+desktop.addEventListener("change", () => setFocusMode(false));
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && !d.open && document.body.classList.contains("tableFocus")) {
+    setFocusMode(false);
+    $("#focusTable").focus();
+  }
+});
 function iconRemove(i, n) {
   return B("remove:" + i, I("x"), "", "Remove " + n);
 }
@@ -310,7 +341,7 @@ function menu() {
       ["questions", "Questions"],
       ["shared", "Shared practices"],
       ["what-if", "What if?"],
-      ["comparisons","10,000 comparisons"],["scenarios","10,000 what-if scenarios"],["api", "API and MCP"],
+      ["comparisons","10,748 comparisons"],["scenarios","10,000 what-if scenarios"],["api", "API and MCP"],
       ["tours", "Guided comparisons"],
       ["coverage", "Coverage"],
       ["about", "About"],

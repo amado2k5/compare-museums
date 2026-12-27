@@ -71,7 +71,8 @@ const { chromium } = require("playwright"),
     assert.equal(await p.locator(".finding").count(), 12);
     await click("matrix");
     await p.selectOption("#Filter", "2");
-    assert((await p.locator("tbody tr").count()) > 0);
+    assert.equal(await p.locator("tbody tr").count(), 0);
+    await p.selectOption("#Filter", "0");
     await click("table");
     await click("save");
     await p.fill("#name", "Test");

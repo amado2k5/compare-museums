@@ -31,3 +31,9 @@ for g,rows in q.items():
     assert t['text'] and t['source'] and t['loc'] and t['url'].startswith('https://')
     if t.get('pin'):assert t['pin']==pins[n.lower()] and t['pin'] in t['url']
 print(len(pages),'HTML pages with local href/src targets,',pairs,'pairs,',sum(map(len,q.values())),'questions,',len(pins),'matching pins')
+shared=[row for row in q['faiths'] if len(row['answers'])==5]
+assert len(shared)>=100
+assert len(set(row['question'] for row in shared))==len(shared)
+for row in shared:
+ assert set(row['answers'])=={'Buddhism','Christianity','Hinduism','Islam','Judaism'}
+print(len(shared),'shared questions with five sourced answers each')

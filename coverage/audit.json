@@ -48,20 +48,20 @@
   },
   {
     "museum": "buddhism",
-    "commit": "d86f921b5674ce6f6959a1ac5f6bc10a48cc7141",
+    "commit": "b04bf7fe5f16d01bc7a4fa73c62d53c3a3e22785",
     "level": 0,
     "counts": {
-      "records": 9,
+      "records": 212,
       "wikidata": 0,
       "im": 0,
-      "sourced": 9,
+      "sourced": 212,
       "named": 0,
       "dates": 1,
       "explicit": 0,
-      "geo": 3,
+      "geo": 104,
       "geoPrecision": 0,
       "event": 0,
-      "place": 3,
+      "place": 104,
       "person": 0,
       "route": 0,
       "caused": 0,
@@ -71,12 +71,20 @@
     },
     "examples": [
       {
-        "id": "place/anuradhapura",
+        "id": "place/kathmandu",
         "needs": [
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 0
+        "links": 3
+      },
+      {
+        "id": "place/bangkok",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 2
       },
       {
         "id": "place/bodh-gaya",
@@ -84,34 +92,26 @@
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 0
-      },
-      {
-        "id": "place/taxila",
-        "needs": [
-          "crosswalk ID",
-          "position and precision"
-        ],
-        "links": 0
+        "links": 2
       }
     ]
   },
   {
     "museum": "christianity",
-    "commit": "c63554a0a8163547b89e935e81fe73b13d6496df",
+    "commit": "392cde78593a2f617049753ed1b14facfa084469",
     "level": 0,
     "counts": {
-      "records": 9,
+      "records": 104,
       "wikidata": 0,
       "im": 0,
-      "sourced": 9,
+      "sourced": 104,
       "named": 0,
       "dates": 1,
       "explicit": 0,
-      "geo": 3,
+      "geo": 97,
       "geoPrecision": 0,
       "event": 0,
-      "place": 3,
+      "place": 98,
       "person": 0,
       "route": 0,
       "caused": 0,
@@ -121,7 +121,7 @@
     },
     "examples": [
       {
-        "id": "place/antioch",
+        "id": "place/abeokuta",
         "needs": [
           "crosswalk ID",
           "position and precision"
@@ -129,7 +129,7 @@
         "links": 0
       },
       {
-        "id": "place/edessa",
+        "id": "place/akropong",
         "needs": [
           "crosswalk ID",
           "position and precision"
@@ -137,7 +137,7 @@
         "links": 0
       },
       {
-        "id": "place/lalibela",
+        "id": "place/aksum",
         "needs": [
           "crosswalk ID",
           "position and precision"
@@ -195,21 +195,21 @@
   },
   {
     "museum": "hinduism",
-    "commit": "8070173b99b0b83c74b9fbbacee37199f8e35af8",
+    "commit": "9463f5b385b1839a74a871564f6c7fe9a14cbed2",
     "level": 0,
     "counts": {
-      "records": 10,
+      "records": 197,
       "wikidata": 0,
       "im": 0,
-      "sourced": 10,
+      "sourced": 197,
       "named": 0,
-      "dates": 1,
+      "dates": 13,
       "explicit": 0,
-      "geo": 3,
+      "geo": 74,
       "geoPrecision": 0,
-      "event": 0,
-      "place": 3,
-      "person": 0,
+      "event": 1,
+      "place": 90,
+      "person": 36,
       "route": 0,
       "caused": 0,
       "causedSourced": 0,
@@ -218,28 +218,28 @@
     },
     "examples": [
       {
-        "id": "place/kanchipuram",
+        "id": "place/india",
         "needs": [
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 0
+        "links": 70
       },
       {
-        "id": "place/madurai",
+        "id": "place/indonesia",
         "needs": [
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 0
+        "links": 8
       },
       {
-        "id": "place/ujjain",
+        "id": "place/varanasi",
         "needs": [
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 0
+        "links": 6
       }
     ]
   },
@@ -386,21 +386,21 @@
   },
   {
     "museum": "judaism",
-    "commit": "00b7feec14cd63ebe16c04f94dd0528a5ffffa11",
+    "commit": "d3abe526db619e57e037bbcd500a68f28b8d3859",
     "level": 0,
     "counts": {
-      "records": 10,
+      "records": 271,
       "wikidata": 0,
       "im": 0,
-      "sourced": 10,
+      "sourced": 271,
       "named": 0,
-      "dates": 1,
+      "dates": 106,
       "explicit": 0,
-      "geo": 3,
-      "geoPrecision": 0,
+      "geo": 91,
+      "geoPrecision": 88,
       "event": 0,
-      "place": 3,
-      "person": 0,
+      "place": 91,
+      "person": 12,
       "route": 0,
       "caused": 0,
       "causedSourced": 0,
@@ -409,20 +409,18 @@
     },
     "examples": [
       {
-        "id": "place/babylon",
+        "id": "place/amsterdam",
         "needs": [
-          "crosswalk ID",
-          "position and precision"
+          "crosswalk ID"
         ],
-        "links": 0
+        "links": 12
       },
       {
-        "id": "place/elephantine",
+        "id": "place/algiers",
         "needs": [
-          "crosswalk ID",
-          "position and precision"
+          "crosswalk ID"
         ],
-        "links": 0
+        "links": 5
       },
       {
         "id": "place/jerusalem",
@@ -430,7 +428,7 @@
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 0
+        "links": 4
       }
     ]
   },
