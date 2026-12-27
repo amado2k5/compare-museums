@@ -58,7 +58,10 @@ function comparisons(records){
  }
  }
  if(saved.length!==chosen.length)require('node:fs').writeFileSync('case-ids.json',JSON.stringify(chosen.map(x=>x.id),null,2)+'\n')
- return chosen.concat(rows.filter(r=>records[r.question].section))
+ // Keep the 748 faith pairs in volume 11 and append the ten-country series.
+ const supplemental=rows.filter(r=>records[r.question].section)
+ return chosen.concat(supplemental.filter(r=>records[r.question].group==='faiths'),
+                      supplemental.filter(r=>records[r.question].group==='countries'))
 }
 const fs=require('fs'),wheel=require('./wheel.cjs')
 const linked=require('../connections.json'),model=require('./branches.cjs')
@@ -136,7 +139,7 @@ module.exports=({host,add,route,param,records,index})=>{
  }
  const pairs=comparisons(records)
  for(let [kind,entries] of [['comparison',pairs.slice(0,2000).concat(history,pairs.slice(2000))],['scenario',data]]){
- if(entries.length!==(kind==='comparison'?10748:10000)||new Set(entries.map(x=>x.id)).size!==entries.length)throw Error('Library failed uniqueness or size check')
+ if(entries.length!==(kind==='comparison'?15248:10000)||new Set(entries.map(x=>x.id)).size!==entries.length)throw Error('Library failed uniqueness or size check')
  const imagined=kind==='scenario',path='/'+kind+'s/',api='/api/v1/'+kind+'/',name=imagined?'What if?':'Comparisons'
  const listings=[]
  for(let [idx,r] of entries.entries()){
@@ -152,7 +155,7 @@ module.exports=({host,add,route,param,records,index})=>{
   const next=data.find(y=>y.topic===r.topic&&y!==r)
   if(next)r.continueWith=[{id:next.id,subject:next.subject,period:next.period,via:'Shared topic · '+r.topic}]
  }
- r.edition=1+Math.floor(idx/1000)
+ r.edition=idx>=10748 ? 12+Math.floor((idx-10748)/1000) : 1+Math.floor(idx/1000)
  const url=host+path+r.id+'/',href=host+api+r.id+'.json'
  const md=path+r.id+'/notes.md'
  let body='<p class="eyebrow"><a href="'+path+'">'+name+'</a> &nbsp; / &nbsp; '+esc(r.topic)+'</p><h1>'+(imagined?'<small>Imagined</small> ':'')+esc(r.title)+'</h1><div class="flex"><button type="button" class="outline" data-share>Share this '+(imagined?'what-if':'comparison')+'</button><a class="save" download="'+kind+'-'+r.id+'.md" href="'+md+'">↓ Download Markdown</a><a href="'+api+r.id+'.json">JSON</a></div>'
@@ -194,7 +197,7 @@ module.exports=({host,add,route,param,records,index})=>{
  route(api+'{id}.json','Get one '+kind+' with its sources',[param('id')])
  const select=(key,label)=>'<select aria-label="'+label+'" id="'+key+'"><option value="">'+label+'</option>'+[...new Set(listings.flatMap(x=>x[key].split(' · ')).filter(Boolean))].sort().map(t=>'<option>'+esc(t)+'</option>').join('')+'</select>'
  const intro=imagined?'Explore 10,000 what-ifs built from '+patterns.size+' opening outcomes. Many records share a prompt pattern. Follow a path, then check the source.':'See two sources side by side. Follow a question across countries, faiths, people and objects.'
- let content='<section class="intro">'+wheel()+'<p class="eyebrow">Explore · '+entries.length.toLocaleString('en')+' '+(imagined?'historical records':'sourced pairs')+'</p><h1>'+name+'</h1><p>'+intro+'</p><a href="'+(imagined?'/what-if/journey/':'/')+'">'+(imagined?'Edit Ibn Battuta’s journey':'Build your own comparison')+' →</a>'+(imagined?'':'<p><a href="/comparisons/#edition=11">Explore 748 new faith comparisons →</a></p>')+'</section><details class="scope"><summary>How to read these examples</summary>Places and faiths are search tags for the evidence. They can refer to a setting or object and do not assign personal beliefs. Coverage varies by collection. A tag is not a population count. Ancient covers years before 500 CE, Medieval 500–1499, Early modern 1500–1799 and Modern 1800 onward. Dates may reflect the earliest attested period of a site. AI-generated questions use recurring patterns. Read the source before drawing conclusions.</details><div class="filters"><input type="search" id="term" aria-label="Search cases" placeholder="Search people, places or questions">'+select('topic','All topics')+select('country','All places')+select('faith','All faiths')+select('period','All periods')+'<select id="edition" aria-label="Case edition"><option value="">All editions</option>'+Array.from({length:Math.ceil(entries.length/1000)},(_,i)=>i+1).map(i=>'<option value="'+i+'">Volume '+i+'</option>').join('')+'</select></div><div class="flex"><p id="found" aria-live="polite">24 examples</p><button class="text" id="clear">Clear filters</button><button class="outline" data-share>Share this page</button><button class="outline" id="random">Surprise me ↗</button><button id="subset" class="text">Export list · JSON</button><button id="notes" class="text">List · Markdown</button></div><section class="cards" id="results" data-kind="'+kind+'">'+listings.slice(0,24).map(x=>'<a href="'+path+x.id+'/"><small>'+esc(x.topic)+'</small>'+esc(x.title)+'</a>').join('')+'</section><button class="outline" id="more">Show more</button>'
+ let content='<section class="intro">'+wheel()+'<p class="eyebrow">Explore · '+entries.length.toLocaleString('en')+' '+(imagined?'historical records':'sourced pairs')+'</p><h1>'+name+'</h1><p>'+intro+'</p><a href="'+(imagined?'/what-if/journey/':'/')+'">'+(imagined?'Edit Ibn Battuta’s journey':'Build your own comparison')+' →</a>'+(imagined?'':'<p><a href="/comparisons/#edition=11">748 faith comparisons →</a> · <a href="/countries/all/">Compare all ten countries →</a></p>')+'</section><details class="scope"><summary>How to read these examples</summary>Places and faiths are search tags for the evidence. They can refer to a setting or object and do not assign personal beliefs. Coverage varies by collection. A tag is not a population count. Ancient covers years before 500 CE, Medieval 500–1499, Early modern 1500–1799 and Modern 1800 onward. Dates may reflect the earliest attested period of a site. AI-generated questions use recurring patterns. Read the source before drawing conclusions.</details><div class="filters"><input type="search" id="term" aria-label="Search cases" placeholder="Search people, places or questions">'+select('topic','All topics')+select('country','All places')+select('faith','All faiths')+select('period','All periods')+'<select id="edition" aria-label="Case edition"><option value="">All editions</option>'+Array.from({length:listings.at(-1) && Math.max(...listings.map(r=>r.edition))},(_,i)=>i+1).map(i=>'<option value="'+i+'">Volume '+i+'</option>').join('')+'</select></div><div class="flex"><p id="found" aria-live="polite">24 examples</p><button class="text" id="clear">Clear filters</button><button class="outline" data-share>Share this page</button><button class="outline" id="random">Surprise me ↗</button><button id="subset" class="text">Export list · JSON</button><button id="notes" class="text">List · Markdown</button></div><section class="cards" id="results" data-kind="'+kind+'">'+listings.slice(0,24).map(x=>'<a href="'+path+x.id+'/"><small>'+esc(x.topic)+'</small>'+esc(x.title)+'</a>').join('')+'</section><button class="outline" id="more">Show more</button>'
  examples[kind]=listings.slice(0,12).map(({id,title})=>({id,title}))
  const page=wrap(name,content,'<script defer src="/library.js"></script>')
  add(path,page,'text/html')

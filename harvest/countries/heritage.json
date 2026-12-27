@@ -1,0 +1,4452 @@
+[
+  {
+    "section": "World Heritage",
+    "topic": "Historic centres",
+    "question": "Which World Heritage site preserves evidence of urban life?",
+    "answers": {
+      "Algeria": {
+        "text": "Kasbah of Algiers · Hillside streets and courtyard houses",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 565",
+        "url": "https://whc.unesco.org/en/list/565/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Egypt": {
+        "text": "Historic Cairo · Mosques and markets of the medieval city",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 89",
+        "url": "https://whc.unesco.org/en/list/89/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Indonesia": {
+        "text": "The Cosmological Axis of Yogyakarta and its Historic Landmarks · A royal axis connecting monuments and public spaces",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1671",
+        "url": "https://whc.unesco.org/en/list/1671/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Iraq": {
+        "text": "Erbil Citadel · An inhabited mound crowned by a fortified settlement",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1437",
+        "url": "https://whc.unesco.org/en/list/1437/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Morocco": {
+        "text": "Medina of Fez · A medieval centre of crafts and learning",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 170",
+        "url": "https://whc.unesco.org/en/list/170/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Pakistan": {
+        "text": "Archaeological Ruins at Moenjodaro · Planned streets and baked-brick buildings",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 138",
+        "url": "https://whc.unesco.org/en/list/138/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Sudan": {
+        "text": "Archaeological Sites of the Island of Meroe · Royal settlements of the Kushite state",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1336",
+        "url": "https://whc.unesco.org/en/list/1336/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Syria": {
+        "text": "Ancient City of Damascus · The old city around the Umayyad Mosque",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 20",
+        "url": "https://whc.unesco.org/en/list/20/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Turkey": {
+        "text": "Historic Areas of Istanbul · Byzantine and Ottoman monuments on the historic peninsula",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 356",
+        "url": "https://whc.unesco.org/en/list/356/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Yemen": {
+        "text": "Old City of Sana'a · Multi-storey houses decorated with geometric patterns",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 385",
+        "url": "https://whc.unesco.org/en/list/385/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "section": "World Heritage",
+    "topic": "Archaeology",
+    "question": "Where can visitors study an earlier society through archaeological remains?",
+    "answers": {
+      "Algeria": {
+        "text": "Djémila · A Roman town adapted to mountainous ground",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 191",
+        "url": "https://whc.unesco.org/en/list/191/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Egypt": {
+        "text": "Nubian Monuments from Abu Simbel to Philae · Temples rescued from flooding after construction of the Aswan High Dam",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 88",
+        "url": "https://whc.unesco.org/en/list/88/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Indonesia": {
+        "text": "Borobudur Temple Compounds · Reliefs and terraces of a Buddhist monument in Java",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 592",
+        "url": "https://whc.unesco.org/en/list/592/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Iraq": {
+        "text": "Babylon · Remains of the ancient Mesopotamian capital",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 278",
+        "url": "https://whc.unesco.org/en/list/278/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Morocco": {
+        "text": "Archaeological Site of Volubilis · A North African city with Roman mosaics",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 836",
+        "url": "https://whc.unesco.org/en/list/836/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Pakistan": {
+        "text": "Taxila · Successive settlements and Buddhist monuments",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 139",
+        "url": "https://whc.unesco.org/en/list/139/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Sudan": {
+        "text": "Gebel Barkal and the Sites of the Napatan Region · Sanctuaries and royal burials in the Nile valley",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1073",
+        "url": "https://whc.unesco.org/en/list/1073/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Syria": {
+        "text": "Site of Palmyra · Colonnades of a trading city in the Syrian desert",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 23",
+        "url": "https://whc.unesco.org/en/list/23/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Turkey": {
+        "text": "Göbekli Tepe · Monumental stone enclosures from the Neolithic",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1572",
+        "url": "https://whc.unesco.org/en/list/1572/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Yemen": {
+        "text": "Landmarks of the Ancient Kingdom of Saba, Marib · Temples and waterworks of the Sabaean kingdom",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1700",
+        "url": "https://whc.unesco.org/en/list/1700/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "section": "World Heritage",
+    "topic": "Heritage landscapes",
+    "question": "How do landscape and heritage meet at another protected site?",
+    "answers": {
+      "Algeria": {
+        "text": "Tassili n'Ajjer · Saharan rock art records changes in wildlife and human life",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 179",
+        "url": "https://whc.unesco.org/en/list/179/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Egypt": {
+        "text": "Wadi Al-Hitan (Whale Valley) · Desert fossils document the evolution of whales",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1186",
+        "url": "https://whc.unesco.org/en/list/1186/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Indonesia": {
+        "text": "Komodo National Park · Island habitats of the Komodo dragon",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 609",
+        "url": "https://whc.unesco.org/en/list/609/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Iraq": {
+        "text": "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities · Wetlands and ancient settlements in southern Iraq",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1481",
+        "url": "https://whc.unesco.org/en/list/1481/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Morocco": {
+        "text": "Ksar of Ait-Ben-Haddou · Earthen buildings along a former caravan route",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 444",
+        "url": "https://whc.unesco.org/en/list/444/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Pakistan": {
+        "text": "Rohtas Fort · A fortified site guarding a historic route",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 586",
+        "url": "https://whc.unesco.org/en/list/586/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Sudan": {
+        "text": "Sanganeb Marine National Park and Dungonab Bay – Mukkawar Island Marine National Park · Reefs and coastal habitats of the Red Sea",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 262",
+        "url": "https://whc.unesco.org/en/list/262/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Syria": {
+        "text": "Crac des Chevaliers and Qal’at Salah El-Din · Two castles illustrate the use of terrain for defence",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1229",
+        "url": "https://whc.unesco.org/en/list/1229/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Turkey": {
+        "text": "Göreme National Park and the Rock Sites of Cappadocia · Rock-cut sanctuaries in a volcanic landscape",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 357",
+        "url": "https://whc.unesco.org/en/list/357/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      },
+      "Yemen": {
+        "text": "Socotra Archipelago · Island isolation helped distinctive plants and animals evolve",
+        "source": "UNESCO World Heritage Centre",
+        "loc": "World Heritage List 1263",
+        "url": "https://whc.unesco.org/en/list/1263/",
+        "credits": [
+          {
+            "credit": "UNESCO World Heritage Centre",
+            "terms": "See source for terms"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "section": "Museum histories",
+    "topic": "Leadership",
+    "question": "Whose story illustrates political authority in these collections?",
+    "answers": {
+      "Algeria": {
+        "text": "Abd al-Rahman ibn Rustam · First imam of Tahert",
+        "source": "Algeria Museum",
+        "loc": "person/abd-al-rahman-ibn-rustam",
+        "url": "https://github.com/amado2k5/algeria-museum/blob/4e5425ef553426de17b2ea60333b6a694fc36b1e/data/person/selected-first-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Algeria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikipedia-en",
+          "source/wikidata",
+          "source/abu-zakariyya-masqueray-1879",
+          "source/wikipedia-en"
+        ]
+      },
+      "Egypt": {
+        "text": "Hatshepsut · Pharaoh of Egypt’s Eighteenth Dynasty",
+        "source": "Egypt Museum",
+        "loc": "person/hatshepsut",
+        "url": "https://github.com/amado2k5/egypt-museum/blob/1339f0f571b035e9f907f385a41ea7a1fe0cf3b2/data/person/wikidata-00.jsonl#L1636",
+        "credits": [
+          {
+            "credit": "Egypt Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata"
+        ]
+      },
+      "Indonesia": {
+        "text": "Iskandar Muda · Sultan of Aceh from 1607 to 1636",
+        "source": "Indonesia Museum",
+        "loc": "person/iskandar-muda",
+        "url": "https://github.com/amado2k5/indonesia-museum/blob/ecddfb315358f2033d5025583abd3f496756171f/data/person/selected-first-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Indonesia Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/indonesia-museum"
+        ]
+      },
+      "Iraq": {
+        "text": "Al-Muhtadi · Abbasid caliph in Samarra in 869–870",
+        "source": "Iraq Museum",
+        "loc": "person/al-muhtadi",
+        "url": "https://github.com/amado2k5/iraq-museum/blob/25e518d45d572eade1ddbc0d1a060f0b73529755/data/person/selected-samarra-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Iraq Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/wikidata"
+        ]
+      },
+      "Morocco": {
+        "text": "Abd el-Krim · Political and military leader born in 1882",
+        "source": "Morocco Museum",
+        "loc": "person/abd-el-krim",
+        "url": "https://github.com/amado2k5/morocco-museum/blob/0e3e7ca5e314457ae111b7763f7328856ecaa1be/data/person/im-00.jsonl#L4",
+        "credits": [
+          {
+            "credit": "Morocco Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/islam-museum",
+          "source/wikipedia-abd-el-krim-en",
+          "source/wikipedia-abd-el-krim-ar",
+          "source/wikipedia-abd-el-krim-fr"
+        ]
+      },
+      "Pakistan": {
+        "text": "Akbar · Mughal emperor associated with Lahore Fort",
+        "source": "Pakistan Museum",
+        "loc": "person/akbar",
+        "url": "https://github.com/amado2k5/pakistan-museum/blob/d87de0b7cb66df713f4b19da113b1e8450bfb83d/data/person/selected-first-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Pakistan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata"
+        ]
+      },
+      "Sudan": {
+        "text": "Georgios I · Ninth-century king of Makuria",
+        "source": "Sudan Museum",
+        "loc": "person/georgios-i",
+        "url": "https://github.com/amado2k5/sudan-museum/blob/62667f04e38b5bd3ab8f71114f2021cc4801f75c/data/person/selected-first-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Sudan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/wikipedia-en",
+          "source/burckhardt-nubia-1819",
+          "source/sudan-museum"
+        ]
+      },
+      "Syria": {
+        "text": "Zenobia · Queen of Palmyra named in an inscription of 271",
+        "source": "Syria Museum",
+        "loc": "person/zenobia",
+        "url": "https://github.com/amado2k5/syria-museum/blob/65e6e17ae3cdac05cf838b68051015a913b9094e/data/person/selected-palmyra-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Syria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/palmyra-public-inscriptions"
+        ]
+      },
+      "Turkey": {
+        "text": "Kayqubad I · Sultan of Rum who fortified Konya and Sivas",
+        "source": "Turkey Museum",
+        "loc": "person/kayqubad-i",
+        "url": "https://github.com/amado2k5/turkey-museum/blob/294646e0f13b06770e767765077db4370e749096/data/person/selected-first-00.jsonl#L4",
+        "credits": [
+          {
+            "credit": "Turkey Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/loytved-konia",
+          "source/wikidata",
+          "source/turkey-museum"
+        ]
+      },
+      "Yemen": {
+        "text": "al-Afdal al-Abbas · Rasulid sultan from 1363 to 1377",
+        "source": "Yemen Museum",
+        "loc": "person/al-afdal-al-abbas",
+        "url": "https://github.com/amado2k5/yemen-museum/blob/cc200268e546b23dab966e469b9e1efff53b0890/data/person/selected-first-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Yemen Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikipedia-en"
+        ]
+      }
+    }
+  },
+  {
+    "section": "Museum histories",
+    "topic": "Biographical records",
+    "question": "What other life can we trace through the museum’s biographies?",
+    "answers": {
+      "Algeria": {
+        "text": "Abu Zakariyya al-Warjalani · Ibadi chronicler from Ouargla",
+        "source": "Algeria Museum",
+        "loc": "person/abu-zakariyya-al-warjalani",
+        "url": "https://github.com/amado2k5/algeria-museum/blob/4e5425ef553426de17b2ea60333b6a694fc36b1e/data/person/selected-first-00.jsonl#L4",
+        "credits": [
+          {
+            "credit": "Algeria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/prevost-manu-2012",
+          "source/abu-zakariyya-masqueray-1879",
+          "source/algeria-museum"
+        ]
+      },
+      "Egypt": {
+        "text": "Khufu · Pharaoh of the Fourth Dynasty",
+        "source": "Egypt Museum",
+        "loc": "person/khufu",
+        "url": "https://github.com/amado2k5/egypt-museum/blob/1339f0f571b035e9f907f385a41ea7a1fe0cf3b2/data/person/wikidata-01.jsonl#L2241",
+        "credits": [
+          {
+            "credit": "Egypt Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/met-open-access"
+        ]
+      },
+      "Indonesia": {
+        "text": "Imam Rijali · Leader from Hitu on Ambon who resisted the Dutch",
+        "source": "Indonesia Museum",
+        "loc": "person/imam-rijali",
+        "url": "https://github.com/amado2k5/indonesia-museum/blob/ecddfb315358f2033d5025583abd3f496756171f/data/person/selected-first-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Indonesia Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/globalise-portal",
+          "source/indonesia-museum"
+        ]
+      },
+      "Iraq": {
+        "text": "Al-Muntasir · Abbasid caliph in 861–862",
+        "source": "Iraq Museum",
+        "loc": "person/al-muntasir",
+        "url": "https://github.com/amado2k5/iraq-museum/blob/25e518d45d572eade1ddbc0d1a060f0b73529755/data/person/selected-samarra-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Iraq Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/wikidata"
+        ]
+      },
+      "Morocco": {
+        "text": "Ibn Battuta · Traveller and writer whose biography links him to Fez",
+        "source": "Morocco Museum",
+        "loc": "person/ibn-battuta",
+        "url": "https://github.com/amado2k5/morocco-museum/blob/0e3e7ca5e314457ae111b7763f7328856ecaa1be/data/person/wikidata-00.jsonl#L2233",
+        "credits": [
+          {
+            "credit": "Morocco Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata"
+        ]
+      },
+      "Pakistan": {
+        "text": "Jahangir · Mughal emperor buried at Lahore",
+        "source": "Pakistan Museum",
+        "loc": "person/jahangir",
+        "url": "https://github.com/amado2k5/pakistan-museum/blob/d87de0b7cb66df713f4b19da113b1e8450bfb83d/data/person/selected-first-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Pakistan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata"
+        ]
+      },
+      "Sudan": {
+        "text": "Kyriakos · Eighth-century ruler of Makuria",
+        "source": "Sudan Museum",
+        "loc": "person/kyriakos",
+        "url": "https://github.com/amado2k5/sudan-museum/blob/62667f04e38b5bd3ab8f71114f2021cc4801f75c/data/person/selected-first-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Sudan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/wikipedia-en",
+          "source/history-of-the-patriarchs-evetts",
+          "source/sudan-museum"
+        ]
+      },
+      "Syria": {
+        "text": "Odaenathus · Palmyrene named as consul in an inscription of 258",
+        "source": "Syria Museum",
+        "loc": "person/odaenathus",
+        "url": "https://github.com/amado2k5/syria-museum/blob/65e6e17ae3cdac05cf838b68051015a913b9094e/data/person/selected-palmyra-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Syria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/palmyra-public-inscriptions",
+          "source/syria-museum"
+        ]
+      },
+      "Turkey": {
+        "text": "Kaykhusraw I · Sultan of Rum who ruled in two separate terms",
+        "source": "Turkey Museum",
+        "loc": "person/kaykhusraw-i",
+        "url": "https://github.com/amado2k5/turkey-museum/blob/294646e0f13b06770e767765077db4370e749096/data/person/selected-first-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Turkey Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/loytved-konia",
+          "source/wikidata",
+          "source/turkey-museum"
+        ]
+      },
+      "Yemen": {
+        "text": "al-Ashraf Isma'il I · Rasulid ruler who succeeded his father al-Afdal",
+        "source": "Yemen Museum",
+        "loc": "person/al-ashraf-ismail-i",
+        "url": "https://github.com/amado2k5/yemen-museum/blob/cc200268e546b23dab966e469b9e1efff53b0890/data/person/selected-first-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Yemen Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikipedia-en"
+        ]
+      }
+    }
+  },
+  {
+    "section": "Museum histories",
+    "topic": "Settlement geography",
+    "question": "What does one local record tell us about a settlement or island’s location?",
+    "answers": {
+      "Algeria": {
+        "text": "Tiaret · On the High Plateaux",
+        "source": "Algeria Museum",
+        "loc": "place/tiaret",
+        "url": "https://github.com/amado2k5/algeria-museum/blob/4e5425ef553426de17b2ea60333b6a694fc36b1e/data/place/selected-first-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Algeria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/al-bakri-de-slane-1913",
+          "source/algeria-museum",
+          "source/wikidata"
+        ],
+        "geo": [
+          35.3667,
+          1.3167
+        ]
+      },
+      "Egypt": {
+        "text": "Alexandria · A port on the Mediterranean",
+        "source": "Egypt Museum",
+        "loc": "place/alexandria",
+        "url": "https://github.com/amado2k5/egypt-museum/blob/1339f0f571b035e9f907f385a41ea7a1fe0cf3b2/data/place/gazetteer-00.jsonl#L366",
+        "credits": [
+          {
+            "credit": "Egypt Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/geonames",
+          "source/pleiades"
+        ],
+        "geo": [
+          31.1975,
+          29.8925
+        ]
+      },
+      "Indonesia": {
+        "text": "Banda Besar · The largest of the Banda Islands",
+        "source": "Indonesia Museum",
+        "loc": "place/banda-besar",
+        "url": "https://github.com/amado2k5/indonesia-museum/blob/ecddfb315358f2033d5025583abd3f496756171f/data/place/selected-first-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Indonesia Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/indonesia-museum"
+        ],
+        "geo": [
+          -4.555831,
+          129.909719
+        ]
+      },
+      "Iraq": {
+        "text": "Shuruppak · A city on the Euphrates at the mounds of Fara",
+        "source": "Iraq Museum",
+        "loc": "place/shuruppak",
+        "url": "https://github.com/amado2k5/iraq-museum/blob/25e518d45d572eade1ddbc0d1a060f0b73529755/data/place/selected-flood-garden-abraham-tower-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Iraq Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/babylonian-story-of-the-deluge-1920"
+        ],
+        "geo": [
+          31.777364,
+          45.509761
+        ]
+      },
+      "Morocco": {
+        "text": "Ad Novas · An ancient road station near Gueznaia",
+        "source": "Morocco Museum",
+        "loc": "place/ad-novas",
+        "url": "https://github.com/amado2k5/morocco-museum/blob/0e3e7ca5e314457ae111b7763f7328856ecaa1be/data/place/ancient-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Morocco Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/pleiades"
+        ],
+        "geo": [
+          35.69404,
+          -5.93182
+        ]
+      },
+      "Pakistan": {
+        "text": "Lahore · A Mughal capital in Punjab",
+        "source": "Pakistan Museum",
+        "loc": "place/lahore",
+        "url": "https://github.com/amado2k5/pakistan-museum/blob/d87de0b7cb66df713f4b19da113b1e8450bfb83d/data/place/selected-first-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Pakistan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/wikipedia-en",
+          "source/wikipedia-en",
+          "source/wikipedia-en"
+        ],
+        "geo": [
+          31.549722,
+          74.343611
+        ]
+      },
+      "Sudan": {
+        "text": "Dongola · On the west bank of the Nile",
+        "source": "Sudan Museum",
+        "loc": "place/dongola",
+        "url": "https://github.com/amado2k5/sudan-museum/blob/62667f04e38b5bd3ab8f71114f2021cc4801f75c/data/place/selected-first-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Sudan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/wikipedia-en",
+          "source/sudan-museum"
+        ],
+        "geo": [
+          19.176944,
+          30.483889
+        ]
+      },
+      "Syria": {
+        "text": "Dura-Europos · An ancient town west of the Euphrates",
+        "source": "Syria Museum",
+        "loc": "place/dura-europos",
+        "url": "https://github.com/amado2k5/syria-museum/blob/65e6e17ae3cdac05cf838b68051015a913b9094e/data/place/selected-palmyra-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Syria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/idea-dura-europos",
+          "source/syria-museum"
+        ],
+        "geo": [
+          34.747,
+          40.73
+        ]
+      },
+      "Turkey": {
+        "text": "Sivas · On the eastern side of the central plain",
+        "source": "Turkey Museum",
+        "loc": "place/sivas",
+        "url": "https://github.com/amado2k5/turkey-museum/blob/294646e0f13b06770e767765077db4370e749096/data/place/selected-first-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Turkey Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/loytved-konia",
+          "source/turkey-museum"
+        ],
+        "geo": [
+          39.75,
+          37.016667
+        ]
+      },
+      "Yemen": {
+        "text": "Sana'a · In a mountain valley at roughly 2,200 metres",
+        "source": "Yemen Museum",
+        "loc": "place/sanaa",
+        "url": "https://github.com/amado2k5/yemen-museum/blob/cc200268e546b23dab966e469b9e1efff53b0890/data/place/selected-the-war-since-2014-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Yemen Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata",
+          "source/whc-sanaa-385",
+          "source/yemen-museum"
+        ],
+        "geo": [
+          15.35,
+          44.2
+        ]
+      }
+    }
+  },
+  {
+    "section": "Museum histories",
+    "topic": "Historical chapters",
+    "question": "How does the museum date one chapter in its local history?",
+    "answers": {
+      "Algeria": {
+        "text": "The Rustamids of Tahert and their neighbours · Museum period boundaries, 777 CE to 909 CE",
+        "source": "Algeria Museum",
+        "loc": "period/rustamids-of-tahert-and-their-neighbours",
+        "url": "https://github.com/amado2k5/algeria-museum/blob/4e5425ef553426de17b2ea60333b6a694fc36b1e/data/period/schema-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Algeria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/algeria-museum",
+          "source/wikidata"
+        ]
+      },
+      "Egypt": {
+        "text": "The Ayyubids · Museum period boundaries, 1171 CE to 1250 CE",
+        "source": "Egypt Museum",
+        "loc": "period/ayyubid",
+        "url": "https://github.com/amado2k5/egypt-museum/blob/1339f0f571b035e9f907f385a41ea7a1fe0cf3b2/data/period/schema-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Egypt Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikidata"
+        ]
+      },
+      "Indonesia": {
+        "text": "The harbour sultanates · Museum period boundaries, 1267 CE to 1700 CE",
+        "source": "Indonesia Museum",
+        "loc": "period/harbour-sultanates",
+        "url": "https://github.com/amado2k5/indonesia-museum/blob/ecddfb315358f2033d5025583abd3f496756171f/data/period/schema-00.jsonl#L4",
+        "credits": [
+          {
+            "credit": "Indonesia Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/indonesia-museum",
+          "source/wikidata"
+        ]
+      },
+      "Iraq": {
+        "text": "Samarra, 836 to 892 · Museum period boundaries, 836 CE to 892 CE",
+        "source": "Iraq Museum",
+        "loc": "period/samarra",
+        "url": "https://github.com/amado2k5/iraq-museum/blob/25e518d45d572eade1ddbc0d1a060f0b73529755/data/period/schema-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Iraq Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/iraq-museum",
+          "source/wikidata"
+        ]
+      },
+      "Morocco": {
+        "text": "Herders, farmers and rock art · Museum period boundaries, 7000 BCE to 1000 BCE",
+        "source": "Morocco Museum",
+        "loc": "period/herders-farmers-rock-art",
+        "url": "https://github.com/amado2k5/morocco-museum/blob/0e3e7ca5e314457ae111b7763f7328856ecaa1be/data/period/schema-00.jsonl#L6",
+        "credits": [
+          {
+            "credit": "Morocco Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/morocco-museum",
+          "source/periodo"
+        ]
+      },
+      "Pakistan": {
+        "text": "Arab Sindh and Multan · Museum period boundaries, 711 CE to 1026 CE",
+        "source": "Pakistan Museum",
+        "loc": "period/arab-sindh-and-multan",
+        "url": "https://github.com/amado2k5/pakistan-museum/blob/d87de0b7cb66df713f4b19da113b1e8450bfb83d/data/period/schema-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Pakistan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/pakistan-museum",
+          "source/wikidata",
+          "source/wikidata"
+        ]
+      },
+      "Sudan": {
+        "text": "After Meroe · Museum period boundaries, 350 CE to 543 CE",
+        "source": "Sudan Museum",
+        "loc": "period/after-meroe",
+        "url": "https://github.com/amado2k5/sudan-museum/blob/62667f04e38b5bd3ab8f71114f2021cc4801f75c/data/period/schema-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Sudan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/sudan-museum",
+          "source/wikidata",
+          "source/wikidata"
+        ]
+      },
+      "Syria": {
+        "text": "Aramaean and Neo-Hittite kingdoms · Museum period boundaries, 1200 BCE to 732 BCE",
+        "source": "Syria Museum",
+        "loc": "period/aramaean-and-neo-hittite-kingdoms",
+        "url": "https://github.com/amado2k5/syria-museum/blob/65e6e17ae3cdac05cf838b68051015a913b9094e/data/period/schema-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Syria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/syria-museum",
+          "source/periodo",
+          "source/wikidata"
+        ]
+      },
+      "Turkey": {
+        "text": "East Roman · Museum period boundaries, 330 CE to 1453 CE",
+        "source": "Turkey Museum",
+        "loc": "period/east-roman",
+        "url": "https://github.com/amado2k5/turkey-museum/blob/294646e0f13b06770e767765077db4370e749096/data/period/schema-00.jsonl#L4",
+        "credits": [
+          {
+            "credit": "Turkey Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/turkey-museum",
+          "source/wikidata"
+        ]
+      },
+      "Yemen": {
+        "text": "Ayyubids and Rasulids · Museum period boundaries, 1174 CE to 1454 CE",
+        "source": "Yemen Museum",
+        "loc": "period/ayyubids-and-rasulids",
+        "url": "https://github.com/amado2k5/yemen-museum/blob/cc200268e546b23dab966e469b9e1efff53b0890/data/period/schema-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Yemen Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/yemen-museum",
+          "source/wikidata",
+          "source/wikidata"
+        ]
+      }
+    }
+  },
+  {
+    "section": "Museum histories",
+    "topic": "Material culture",
+    "question": "Which object gives a clue to a local craft or use of writing?",
+    "answers": {
+      "Algeria": {
+        "text": "Niche from Sedrata · Carved stucco from Sedrata",
+        "source": "Algeria Museum",
+        "loc": "object/niche-from-sedrata",
+        "url": "https://github.com/amado2k5/algeria-museum/blob/4e5425ef553426de17b2ea60333b6a694fc36b1e/data/object/selected-first-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Algeria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/wikipedia-fr",
+          "source/algeria-museum",
+          "source/algeria-museum"
+        ]
+      },
+      "Egypt": {
+        "text": "Fragment, Mamluk period (1250–1517), 14th/ 15th century · A textile dated to the 14th or 15th century",
+        "source": "Egypt Museum",
+        "loc": "object/aic-100739",
+        "url": "https://github.com/amado2k5/egypt-museum/blob/1339f0f571b035e9f907f385a41ea7a1fe0cf3b2/data/object/aic-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Egypt Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/aic-open-access"
+        ]
+      },
+      "Indonesia": {
+        "text": "Gold mas of Sultana Taj ul-Alam · A coin minted in Aceh",
+        "source": "Indonesia Museum",
+        "loc": "object/mas-of-taj-ul-alam-kog-mp-1-4359",
+        "url": "https://github.com/amado2k5/indonesia-museum/blob/ecddfb315358f2033d5025583abd3f496756171f/data/object/selected-first-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Indonesia Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/rijksmuseum",
+          "source/indonesia-museum"
+        ]
+      },
+      "Iraq": {
+        "text": "Polychrome luster tile fragment · A wall tile decorated with lustre in several colours",
+        "source": "Iraq Museum",
+        "loc": "object/polychrome-luster-tile-fragment",
+        "url": "https://github.com/amado2k5/iraq-museum/blob/25e518d45d572eade1ddbc0d1a060f0b73529755/data/object/selected-samarra-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Iraq Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/met-open-access"
+        ]
+      },
+      "Morocco": {
+        "text": "Arid (Curtain or Wall Hanging) · A textile in the Art Institute of Chicago",
+        "source": "Morocco Museum",
+        "loc": "object/arid-curtain-or-wall-hanging",
+        "url": "https://github.com/amado2k5/morocco-museum/blob/0e3e7ca5e314457ae111b7763f7328856ecaa1be/data/object/aic-00.jsonl#L2",
+        "credits": [
+          {
+            "credit": "Morocco Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/art-institute-of-chicago-data"
+        ]
+      },
+      "Pakistan": {
+        "text": "Portrait of Raja Jagat Singh of Nurpur · A court portrait on paper, possibly made at Lahore",
+        "source": "Pakistan Museum",
+        "loc": "object/portrait-of-raja-jagat-singh-of-nurpur",
+        "url": "https://github.com/amado2k5/pakistan-museum/blob/d87de0b7cb66df713f4b19da113b1e8450bfb83d/data/object/selected-first-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Pakistan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/cleveland"
+        ]
+      },
+      "Sudan": {
+        "text": "Letter to an eparch about two sons · A written message to a provincial official",
+        "source": "Sudan Museum",
+        "loc": "object/letter-to-an-eparch-about-two-sons",
+        "url": "https://github.com/amado2k5/sudan-museum/blob/62667f04e38b5bd3ab8f71114f2021cc4801f75c/data/object/selected-first-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Sudan Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/khan-arabic-documents-2024",
+          "source/khan-arabic-documents-2024",
+          "source/sudan-museum"
+        ]
+      },
+      "Syria": {
+        "text": "Column inscription for Zenobia · A column carrying both Greek and Palmyrene writing",
+        "source": "Syria Museum",
+        "loc": "object/column-inscription-for-zenobia-pat-293",
+        "url": "https://github.com/amado2k5/syria-museum/blob/65e6e17ae3cdac05cf838b68051015a913b9094e/data/object/selected-palmyra-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Syria Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/palmyra-public-inscriptions"
+        ]
+      },
+      "Turkey": {
+        "text": "Hexagonal tiles with a sphinx · Painted and gilded architectural decoration from Konya",
+        "source": "Turkey Museum",
+        "loc": "object/hexagonal-tiles-with-sphinx-met-1976-245",
+        "url": "https://github.com/amado2k5/turkey-museum/blob/294646e0f13b06770e767765077db4370e749096/data/object/selected-first-00.jsonl#L3",
+        "credits": [
+          {
+            "credit": "Turkey Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/met",
+          "source/turkey-museum"
+        ]
+      },
+      "Yemen": {
+        "text": "Astrolabe of Umar ibn Yusuf · A brass instrument with silver inlay",
+        "source": "Yemen Museum",
+        "loc": "object/astrolabe-of-umar-ibn-yusuf",
+        "url": "https://github.com/amado2k5/yemen-museum/blob/cc200268e546b23dab966e469b9e1efff53b0890/data/object/selected-first-00.jsonl#L1",
+        "credits": [
+          {
+            "credit": "Yemen Museum",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "source/met",
+          "source/wikipedia-en"
+        ]
+      }
+    }
+  },
+  {
+    "section": "Names and origins",
+    "topic": "State names",
+    "question": "What formal English name appears in the archived country profile?",
+    "answers": {
+      "Algeria": {
+        "text": "People's Democratic Republic of Algeria",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "Arab Republic of Egypt",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "Republic of Indonesia",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "Republic of Iraq",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "Kingdom of Morocco",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "Islamic Republic of Pakistan",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "Republic of the Sudan",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "Syrian Arab Republic",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "Republic of Turkey",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "Republic of Yemen",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · conventional long form",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Names and origins",
+    "topic": "Name origins",
+    "question": "What origin does the profile suggest for the country’s name?",
+    "answers": {
+      "Algeria": {
+        "text": "Named after the city of Algiers.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "The English form came through Greek and Latin names for Egypt.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "The name combines Greek roots for India and islands.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "The profile suggests a possible link to ancient Uruk. The origin is disputed.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "The English name traces back through Iberian forms to Marrakesh.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "Students at Cambridge proposed a name built from regional names in the 1930s.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "The Arabic expression Bilad al-Sudan referred to lands of Black peoples.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "The origin remains uncertain. The profile discusses a possible ancient written form.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "The name refers to the land of the Turks.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "One uncertain explanation links it to an Arabic word for the right-hand side.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Country name · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Names and origins",
+    "topic": "Capital cities",
+    "question": "Which city does the archived profile identify as the capital?",
+    "answers": {
+      "Algeria": {
+        "text": "Algiers",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          36.75,
+          3.05
+        ]
+      },
+      "Egypt": {
+        "text": "Cairo",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          30.05,
+          31.25
+        ]
+      },
+      "Indonesia": {
+        "text": "Jakarta",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          -6.1667,
+          106.8167
+        ]
+      },
+      "Iraq": {
+        "text": "Baghdad",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          33.3333,
+          44.4
+        ]
+      },
+      "Morocco": {
+        "text": "Rabat",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          34.0167,
+          -6.8167
+        ]
+      },
+      "Pakistan": {
+        "text": "Islamabad",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          33.6833,
+          73.05
+        ]
+      },
+      "Sudan": {
+        "text": "Khartoum",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          15.6,
+          32.5333
+        ]
+      },
+      "Syria": {
+        "text": "Damascus",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          33.5,
+          36.3
+        ]
+      },
+      "Turkey": {
+        "text": "Ankara",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          39.9333,
+          32.8667
+        ]
+      },
+      "Yemen": {
+        "text": "Sanaa",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · name",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ],
+        "geo": [
+          15.35,
+          44.2
+        ]
+      }
+    }
+  },
+  {
+    "section": "Names and origins",
+    "topic": "Capital names",
+    "question": "What might the capital’s name mean?",
+    "answers": {
+      "Algeria": {
+        "text": "Algiers recalls islands once off the coast.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "Cairo’s Arabic name may refer to conquest or victory.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "Jakarta traces to Jayakarta, associated with victory and prosperity.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "Baghdad may mean a gift from God. Its origin is uncertain.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "Rabat recalls a fortified religious settlement linked with conquest.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "Islamabad combines Islam with a Persian term for a settled place.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "Khartoum evokes an elephant’s trunk, a reference to land between rivers.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "The ancient name of Damascus has no secure explanation in this account.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "The profile tentatively links Ankara with a bend in the landscape.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "One proposed meaning for Sana’a is a fortified place.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Capital · etymology",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "State formation",
+    "topic": "Earlier rule",
+    "question": "Which political order preceded the modern state in the historical overview?",
+    "answers": {
+      "Algeria": {
+        "text": "Numidian kingdoms preceded later Roman and Ottoman rule.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "A unified kingdom emerged in antiquity along the Nile.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "Buddhist and Hindu kingdoms once held power across the archipelago.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "Iraq was part of the Ottoman Empire before British occupation.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "The Saadi dynasty ruled in the sixteenth century.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "The Indus civilisation occupied much of the region long before Pakistan’s formation.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "The kingdoms of Kerma and Kush were centres of power in Nubia.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "The region belonged to the Ottoman Empire before the French mandate.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "The Ottoman Empire preceded the republic.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "An independent kingdom emerged in the north after Ottoman rule.",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Introduction · Background",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "State formation",
+    "topic": "State milestones",
+    "question": "Which date marks independence, a republic or unification in the profile?",
+    "answers": {
+      "Algeria": {
+        "text": "5 July 1962 · Independence from France",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "28 February 1922 · End of the British protectorate",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "17 August 1945 · Declaration of independence",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "3 October 1932 · End of the British mandate",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "2 March 1956 · Independence from France",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "14 August 1947 · Independence at the partition of British India",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "1 January 1956 · Independence from Anglo-Egyptian rule",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "17 April 1946 · End of French rule",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "29 October 1923 · Proclamation of the republic",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "22 May 1990 · Unification of North and South Yemen",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · Independence",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "State formation",
+    "topic": "Commemorations",
+    "question": "Which national observance is listed in the historical profile?",
+    "answers": {
+      "Algeria": {
+        "text": "Revolution Day · 1 November",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "Revolution Day · 23 July",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "Independence Day · 17 August",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "Republic Day · 14 July",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "Throne Day · 30 July",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "Pakistan Day · 23 March",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "Independence Day · 1 January",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "Evacuation Day · 17 April",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "Republic Day · 29 October",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "Unification Day · 22 May",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National holiday",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "State formation",
+    "topic": "National symbols",
+    "question": "Which emblem or motif appears among the national symbols?",
+    "answers": {
+      "Algeria": {
+        "text": "Crescent and star",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "White lotus",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "Garuda, a mythical bird",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "Golden eagle",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "Lion",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "Star and crescent",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "Secretary bird",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "Northern bald ibis",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "Crescent and star",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "Golden eagle",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National symbol(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "State formation",
+    "topic": "National colours",
+    "question": "What national colours does the profile record?",
+    "answers": {
+      "Algeria": {
+        "text": "green, white, red",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "red, white, black",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "red, white",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "red, white, black",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "red, green",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "green, white",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "red, white, black, green",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "red, white, black, green",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "red, white",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "red, white, black",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National color(s)",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "State formation",
+    "topic": "Anthem titles",
+    "question": "What anthem title appears in the archived profile?",
+    "answers": {
+      "Algeria": {
+        "text": "Kassaman",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "Bilady, Bilady, Bilady",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "Indonesia Raya",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "Mawtini",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "Hymne Cherifien",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "Qaumi Tarana",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "Nahnu Djundulla Djundulwatan",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "Ħumāt ad-Diyār",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "Istiklal Marsi",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "Al-qumhuriyatu l-muttahida",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Government · National anthem(s) · title",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Physical geography",
+    "topic": "Summits",
+    "question": "Which high point does the profile list and at what elevation?",
+    "answers": {
+      "Algeria": {
+        "text": "Tahat 2,908 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "Mount Catherine 2,629 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "Puncak Jaya 4,884 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "Cheekha Dar (Kurdish for \"Black Tent\") 3,611 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "Jebel Toubkal 4,165 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "K2 (Mt. Godwin-Austen) 8,611 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "Jabal Marrah 3,042 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "Mount Hermon (Jabal a-Shayk) 2,814 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "Mount Ararat 5,137 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "Jabal an Nabi Shu'ayb 3,666 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · highest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Physical geography",
+    "topic": "Lowest elevation",
+    "question": "Where does the profile locate the lowest elevation?",
+    "answers": {
+      "Algeria": {
+        "text": "Chott Melrhir -40 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "Qattara Depression -133 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "Indian/Pacific Oceans 0 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "Persian Gulf 0 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "Sebkha Tah -59 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "Arabian Sea 0 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "Red Sea 0 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "Yarmuk River -66 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "Mediterranean Sea 0 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "Arabian Sea 0 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · lowest point",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Physical geography",
+    "topic": "Average elevation",
+    "question": "What mean elevation does the profile give?",
+    "answers": {
+      "Algeria": {
+        "text": "800 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "321 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "367 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "312 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "909 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "900 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "568 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "514 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "1,132 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "999 m",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Elevation · mean elevation",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Physical geography",
+    "topic": "Coastlines",
+    "question": "How long is the coastline in this geographical survey?",
+    "answers": {
+      "Algeria": {
+        "text": "998 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "2,450 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "54,716 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "58 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "2,945 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "1,046 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "853 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "193 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "7,200 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "1,906 km",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Coastline",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Physical geography",
+    "topic": "Natural endowments",
+    "question": "What are three examples of resources identified in the profile?",
+    "answers": {
+      "Algeria": {
+        "text": "petroleum, natural gas, iron ore",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "petroleum, natural gas, iron ore",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "petroleum, tin, natural gas",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "petroleum, natural gas, phosphates",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "phosphates, iron ore, manganese",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "arable land, extensive natural gas reserves, limited petroleum",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "petroleum; small reserves of iron ore, copper, chromium ore",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "petroleum, phosphates, chrome and manganese ores",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "coal, iron ore, copper",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "petroleum, fish, rock salt",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Geography · Natural resources",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Trade and connections",
+    "topic": "Farm products",
+    "question": "Which farm products feature in the 2023 profile?",
+    "answers": {
+      "Algeria": {
+        "text": "potatoes, watermelons, wheat · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "sugarcane, sugar beets, wheat · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "oil palm fruit, rice, sugarcane · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "wheat, dates, maize · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "wheat, milk, potatoes · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "sugarcane, bison milk, wheat · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "sugarcane, sorghum, milk · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "wheat, barley, milk · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "sugar beets, wheat, milk · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "mangoes/guavas, potatoes, milk · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Agricultural products",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Trade and connections",
+    "topic": "Exports",
+    "question": "Which exports feature in the 2023 commodity list?",
+    "answers": {
+      "Algeria": {
+        "text": "natural gas, crude petroleum, refined petroleum · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "refined petroleum, natural gas, fertilizers · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "coal, palm oil, iron alloys · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "crude petroleum, refined petroleum, petroleum coke · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "fertilizers, cars, garments · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "garments, fabric, refined petroleum · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "crude petroleum, gold, oil seeds · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "olive oil, phosphates, spice seeds · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "garments, cars, gold · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "gold, fish, scrap iron · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Trade and connections",
+    "topic": "Imports",
+    "question": "Which imports feature in the 2023 commodity list?",
+    "answers": {
+      "Algeria": {
+        "text": "wheat, plastics, cars · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "refined petroleum, wheat, plastics · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "refined petroleum, crude petroleum, plastics · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "refined petroleum, cars, broadcasting equipment · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "refined petroleum, cars, vehicle parts/accessories · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "natural gas, refined petroleum, crude petroleum · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "raw sugar, wheat flours, refined petroleum · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "tobacco, plastics, wheat flours · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "gold, refined petroleum, cars · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "wheat, raw sugar, rice · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Imports - commodities",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Trade and connections",
+    "topic": "Export markets",
+    "question": "Which trading partners received exports in 2023?",
+    "answers": {
+      "Algeria": {
+        "text": "Italy 29%, France 14%, Spain 13% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": "Saudi Arabia 10%, Turkey 9%, Italy 6% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": "China 24%, USA 9%, India 8% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": "China 33%, India 28%, USA 8% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": "Spain 20%, France 17%, Germany 6% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": "USA 14%, UAE 10%, China 9% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": "UAE 21%, China 17%, Saudi Arabia 16% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": "Turkey 29%, Saudi Arabia 16%, Lebanon 10% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": "Germany 9%, USA 6%, UK 6% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": "UAE 28%, India 21%, Saudi Arabia 17% · 2023",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Economy · Exports - partners",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  },
+  {
+    "section": "Trade and connections",
+    "topic": "Online identity",
+    "question": "Which internet country code is listed in the archive?",
+    "answers": {
+      "Algeria": {
+        "text": ".dz",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Egypt": {
+        "text": ".eg",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Indonesia": {
+        "text": ".id",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Iraq": {
+        "text": ".iq",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Morocco": {
+        "text": ".ma",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Pakistan": {
+        "text": ".pk",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Sudan": {
+        "text": ".sd",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Syria": {
+        "text": ".sy",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Turkey": {
+        "text": ".tr",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      },
+      "Yemen": {
+        "text": ".ye",
+        "source": "The World Factbook · archived country profile",
+        "loc": "Communications · Internet country code",
+        "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json",
+        "credits": [
+          {
+            "credit": "The World Factbook · archived country profile",
+            "terms": "See source for terms"
+          }
+        ],
+        "references": [
+          "factbook.json archive, revision 144d6977b. Historical profile, not a live government directory."
+        ]
+      }
+    }
+  }
+]

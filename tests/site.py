@@ -37,3 +37,14 @@ assert len(set(row['question'] for row in shared))==len(shared)
 for row in shared:
  assert set(row['answers'])=={'Buddhism','Christianity','Hinduism','Islam','Judaism'}
 print(len(shared),'shared questions with five sourced answers each')
+countries=set('Algeria Egypt Indonesia Iraq Morocco Pakistan Sudan Syria Turkey Yemen'.split())
+complete=[row for row in q['countries'] if set(row['answers'])==countries]
+assert len(complete)>=100
+assert len(set(row['question'] for row in complete))==len(complete)
+indicators=[row for row in complete if row.get('indicator')]
+assert len(set(row['indicator'] for row in indicators))==len(indicators)==72
+for row in indicators:
+ assert len({(x['year'],x['unit']) for x in row['answers'].values()})==1
+ for x in row['answers'].values():
+  assert str(x['year']) in x['text'] and row['indicator'] in x['url'] and isinstance(x['value'],(int,float))
+print(len(complete),'shared country questions and',len(indicators),'matched indicator years and units')

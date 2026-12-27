@@ -1,0 +1,72 @@
+SP.POP.TOTL	Population and age	Population	How many people lived in the country?
+SP.POP.GROW	Population and age	Population growth	How quickly was the population growing each year?
+EN.POP.DNST	Population and age	Population density	How many people lived per square kilometre of land?
+SP.DYN.CBRT.IN	Population and age	Births	How many live births occurred per 1,000 residents?
+SP.DYN.CDRT.IN	Population and age	Deaths	How many deaths occurred per 1,000 residents?
+SM.POP.NETM	Population and age	Migration	What was net migration, with negative values indicating net departures?
+SM.POP.TOTL.ZS	Population and age	International migrants	What share of residents were international migrants?
+SP.POP.0014.TO.ZS	Population and age	Children	What percentage of people were under 15?
+SP.POP.65UP.TO.ZS	Population and age	Older residents	What share of residents were at least 65?
+SP.POP.DPND	Population and age	Age structure	How many people of dependent age were there per 100 working-age people?
+SP.URB.TOTL.IN.ZS	Cities and settlements	Urbanisation	What percentage of residents lived in urban areas?
+SP.URB.GROW	Cities and settlements	City growth	How fast was the urban population growing?
+SP.RUR.TOTL	Cities and settlements	Rural communities	How many people lived in rural areas?
+SP.RUR.TOTL.ZG	Cities and settlements	Rural change	How fast was the rural population changing?
+EN.URB.LCTY.UR.ZS	Cities and settlements	Largest city	How concentrated was the urban population in the largest city?
+EN.URB.MCTY.TL.ZS	Cities and settlements	Metropolitan areas	What share of residents lived in urban areas of over one million people?
+AG.LND.TOTL.K2	Land and water	Land area	How much land lay within the country excluding inland waters?
+AG.LND.FRST.ZS	Land and water	Forests	How much of the land was forested?
+AG.LND.AGRI.ZS	Land and water	Agricultural land	What percentage of land was devoted to agriculture?
+AG.LND.ARBL.HA.PC	Land and water	Arable land	How many hectares of arable land were available per resident?
+AG.LND.CROP.ZS	Land and water	Permanent crops	What share of land supported long-term crops such as fruit trees?
+AG.LND.PRCP.MM	Land and water	Rainfall	What was the long-term average annual precipitation?
+ER.H2O.INTR.PC	Land and water	Fresh water	How much internally renewable fresh water was available per person?
+ER.H2O.FWAG.ZS	Land and water	Water for agriculture	What share of fresh water withdrawals went to agriculture?
+ER.H2O.FWST.ZS	Land and water	Water stress	How large were withdrawals relative to available freshwater resources?
+ER.LND.PTLD.ZS	Land and water	Protected land	What percentage of land was protected?
+EN.BIR.THRD.NO	Land and water	Bird conservation	How many bird species were classified as threatened?
+EN.MAM.THRD.NO	Land and water	Mammal conservation	How many mammal species were classified as threatened?
+AG.PRD.CREL.MT	Food and farming	Cereal harvest	How many metric tons of cereal were produced?
+AG.YLD.CREL.KG	Food and farming	Crop yields	What was the cereal yield per hectare?
+AG.CON.FERT.ZS	Food and farming	Farm inputs	How much fertiliser was used per hectare of arable land?
+ER.FSH.AQUA.MT	Food and farming	Aquaculture	How much fish and other aquatic produce came from farming?
+ER.FSH.CAPT.MT	Food and farming	Wild fisheries	How large was the catch from capture fisheries?
+SP.DYN.LE00.IN	Health and daily life	Life expectancy	What was life expectancy at birth?
+SP.DYN.TFRT.IN	Health and daily life	Fertility	How many births per woman did the period fertility rate imply?
+SP.DYN.IMRT.IN	Health and daily life	Infant mortality	How many infants died before age one per 1,000 live births?
+SH.DYN.MORT	Health and daily life	Child survival	How many children died before age five per 1,000 live births?
+SH.STA.MMRT	Health and daily life	Maternal mortality	How many maternal deaths were estimated per 100,000 live births?
+SH.IMM.MEAS	Health and daily life	Measles vaccination	What percentage of children aged 12 to 23 months were immunised against measles?
+SH.TBS.INCD	Health and daily life	Tuberculosis	How many new and relapsed tuberculosis cases were estimated per 100,000 residents?
+SH.H2O.BASW.ZS	Health and daily life	Drinking water	What share of people used at least basic drinking water services?
+SH.STA.BASS.ZS	Health and daily life	Sanitation	What share of people used at least basic sanitation services?
+EN.ATM.PM25.MC.M3	Health and daily life	Air quality	What average concentration of fine particles were people exposed to?
+EG.ELC.ACCS.ZS	Energy and communication	Electricity	What share of residents had access to electricity?
+EG.FEC.RNEW.ZS	Energy and communication	Renewables	How much final energy consumption came from renewable sources?
+EG.USE.ELEC.KH.PC	Energy and communication	Electric power use	How much electricity was consumed per resident?
+EG.USE.PCAP.KG.OE	Energy and communication	Energy use	How much energy was used per person in oil equivalents?
+EG.ELC.RNEW.ZS	Energy and communication	Power generation	How much electricity was generated from renewable sources?
+IT.NET.USER.ZS	Energy and communication	Internet	What percentage of people used the internet?
+IT.CEL.SETS.P2	Energy and communication	Mobile networks	How many mobile subscriptions were there per 100 people?
+IT.MLT.MAIN.P2	Energy and communication	Landlines	How many fixed telephone subscriptions were there per 100 people?
+IT.NET.BBND.P2	Energy and communication	Broadband	How many fixed broadband subscriptions were there per 100 people?
+IS.AIR.PSGR	Energy and communication	Air travel	How many passengers did registered air carriers transport?
+SL.TLF.TOTL.IN	Work and education	Labour force	How many people were in the labour force?
+SL.TLF.CACT.ZS	Work and education	Participation	What share of people aged 15 and over were in the labour force?
+SL.TLF.CACT.FE.ZS	Work and education	Women at work	What share of women aged 15 and over were in the labour force?
+SL.AGR.EMPL.ZS	Work and education	Farm employment	What share of employment was in agriculture?
+SL.IND.EMPL.ZS	Work and education	Industrial jobs	What share of employment was in industry?
+SL.SRV.EMPL.ZS	Work and education	Service jobs	What share of employment was in services?
+SL.UEM.TOTL.ZS	Work and education	Unemployment	What share of the labour force was unemployed?
+SL.UEM.1524.ZS	Work and education	Youth unemployment	What share of the labour force aged 15 to 24 was unemployed?
+SL.EMP.SELF.ZS	Work and education	Self-employment	What share of workers were self-employed?
+SE.PRM.DURS	Work and education	School years	How long was the official cycle of primary education?
+SE.SEC.DURS	Work and education	Secondary cycle	How long was the official cycle of secondary education?
+NY.GDP.MKTP.CD	Economic history	Economic output	What was gross domestic product in current US dollars?
+NY.GDP.PCAP.CD	Economic history	Output per person	What was GDP per person in current US dollars?
+NY.GDP.MKTP.KD.ZG	Economic history	Economic growth	How fast did inflation-adjusted GDP change?
+NV.AGR.TOTL.ZS	Economic history	Farming and output	What share of GDP came from agriculture, forestry and fishing?
+NV.IND.TOTL.ZS	Economic history	Industry and output	What share of GDP came from industry including construction?
+NV.SRV.TOTL.ZS	Economic history	Services and output	What share of GDP came from services?
+NE.TRD.GNFS.ZS	Economic history	Trade	How large were exports plus imports relative to GDP?
+NY.GDP.TOTL.RT.ZS	Economic history	Natural resources	How large were natural resource rents relative to GDP?

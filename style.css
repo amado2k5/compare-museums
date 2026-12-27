@@ -933,3 +933,6 @@ header .wrap .flex{flex-wrap:wrap}
   main:has(#grid) .exploreFaith {margin-bottom: 14px}
   main:has(#grid) .bar {margin-bottom: 10px}
 }
+.scale {display:block;background:var(--soft);margin-top:12px;height:6px;border-radius:4px}
+.scale span {display:block;background:var(--teal);height:100%;border-radius:inherit}
+.metricNote {font-size:15px;line-height:1.4;color:var(--mut);margin:8px 0 14px}
