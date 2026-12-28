@@ -13,4 +13,5 @@ jobs:
         with:
           node-version: 24
       - run: npm run build && npm test
+      - run: node tools/pack.cjs --neo4j && python3 tools/neo4j_sync.py --offline
       - run: git diff --exit-code
