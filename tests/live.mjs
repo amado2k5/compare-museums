@@ -3,7 +3,18 @@ const base=process.argv[2]||'http://127.0.0.1:8793'
 async function get(path){let r=await fetch(base+path);assert.equal(r.status,200,path);return r.text()}
 for(let path of ['/','/countries/','/what-if/','/api/','/coverage/','/about/'])assert.doesNotMatch(await get(path),/noindex/)
 for(let path of ['/data/index.json','/.well-known/api-catalog','/openapi/v1.json','/api/v1/index.json','/api/v1/question/faiths-when-do-people-fast.json','/api/v1/search?q=fasting'])JSON.parse(await get(path))
-assert.match(await get('/robots.txt'),/Allow: \//)
+const robots = await get('/robots.txt')
+assert.match(robots,/Allow: \//)
+assert.match(robots,/Content-Signal: ai-train=yes, search=yes, ai-input=yes/)
+assert.ok(robots.includes('Sitemap: https://compare.islam.museum/sitemap.xml'))
+const catalogue = JSON.parse(await get('/api/v1/index.json'))
+for (const [group, count] of [['countries',10],['faiths',5]]) {
+ const full = catalogue.questions.filter(row => row.group === group && row.subjects.length === count)
+ assert.ok(new Set(full.map(row => row.id)).size >= 1000, group)
+ const detail = JSON.parse(await get(new URL(full.at(-1).href).pathname))
+ assert.equal(Object.keys(detail.answers).length, count)
+}
+assert.equal(catalogue.mcp, 'https://compare.islam.museum/v1/graph/mcp')
 assert.match(await get('/llms.txt'),/MCP/)
 assert.match(await get('/sitemap.xml'),/questions/)
 const args={id:'faiths-when-do-people-fast',left:'Islam',right:'Judaism'}
