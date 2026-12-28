@@ -28,6 +28,17 @@ route('/api/v1/compare','Compare two subjects for a question',['id','left','righ
 route('/coverage/audit.json','Collection coverage observations')
 if(fs.existsSync('tools/library.cjs'))require('./library.cjs')({host,add,route,param,records,index})
 paths['/api/v1/compare'].get.responses[200].content['application/json'].schema={type:'object',required:['meta','answers'],properties:{meta:{type:'object',required:['ai_built','human_reviewed','snapshot_date','editorial_license']},answers:{type:'object',additionalProperties:{type:'object',required:['credit','terms','text']}}}}
+if (process.argv[2] === '--neo4j') {
+ const output = fs.openSync('dist/graph.jsonl','w')
+ for (const [path,[body]] of files) {
+  if (/^\/api\/v1\/(question|comparison|scenario)\/[^/]+\.json$/.test(path) && !path.endsWith('/index.json')) {
+   fs.writeSync(output,body)
+   fs.writeSync(output,'\n')
+  }
+ }
+ fs.closeSync(output)
+ process.exit(0)
+}
 add('/api/v1/index.json',index);add('/api/v1/',index)
 add('/openapi/v1.json',{openapi:'3.1.0',info:{title:'Compare API',version:'1.0.0',description:index.scope},servers:[{url:host}],paths})
 add('/.well-known/api-catalog',{linkset:[{anchor:host+'/api/v1/','service-desc':[{href:index.openapi,type:'application/vnd.oai.openapi+json'}],'service-doc':[{href:host+'/api/',type:'text/html'}],related:[{href:index.mcp,type:'application/json'}]}]},'application/linkset+json')
