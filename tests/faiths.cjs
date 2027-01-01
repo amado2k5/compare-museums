@@ -27,7 +27,7 @@ const {chromium}=require('playwright'), assert=require('node:assert/strict')
  await p.reload()
  await p.waitForSelector('#grid table')
  assert.equal(await p.locator('tbody tr').count(),6)
- for(const [path,count] of [['christianity/judaism',1032],['buddhism/hinduism',1016]]){
+ for(const [path,count] of [['christianity/judaism',1057],['buddhism/hinduism',1041]]){
   await p.goto(base+'faiths/'+path+'/')
   await p.waitForSelector('#grid table')
   assert.equal(await p.locator('tbody tr').count(),25)
@@ -37,6 +37,6 @@ const {chromium}=require('playwright'), assert=require('node:assert/strict')
  await p.goto(base+'comparisons/#edition=11')
  await p.waitForFunction(()=>document.querySelector('#found')?.textContent.includes('748 matches'))
  assert.deepEqual(errors,[])
- console.log('All five faiths, 5,000 entries, pair extras, saved theme, desktop expansion and new volume verified')
+ console.log('All five faiths, 5,125 entries, pair extras, saved theme, desktop expansion and new volume verified')
  }finally{await b.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

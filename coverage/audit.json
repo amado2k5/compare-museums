@@ -1,21 +1,21 @@
 [
   {
     "museum": "algeria",
-    "commit": "4e5425ef553426de17b2ea60333b6a694fc36b1e",
+    "commit": "fbb3300e2a6a59808246af8858118523353bce8f",
     "level": 1,
     "counts": {
-      "records": 36,
-      "wikidata": 13,
-      "im": 0,
-      "sourced": 36,
-      "named": 13,
-      "dates": 8,
-      "explicit": 0,
-      "geo": 6,
-      "geoPrecision": 0,
+      "records": 2693,
+      "wikidata": 2317,
+      "im": 64,
+      "sourced": 2693,
+      "named": 2346,
+      "dates": 167,
+      "explicit": 48,
+      "geo": 2466,
+      "geoPrecision": 2460,
       "event": 4,
-      "place": 6,
-      "person": 10,
+      "place": 2592,
+      "person": 60,
       "route": 0,
       "caused": 0,
       "causedSourced": 0,
@@ -24,39 +24,39 @@
     },
     "examples": [
       {
+        "id": "place/tiaret-province",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 15
+      },
+      {
+        "id": "place/sahara",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 11
+      },
+      {
         "id": "place/tahert",
         "needs": [
           "position and precision"
         ],
         "links": 8
-      },
-      {
-        "id": "place/sedrata",
-        "needs": [
-          "position and precision"
-        ],
-        "links": 2
-      },
-      {
-        "id": "place/tiaret-province",
-        "needs": [
-          "position and precision"
-        ],
-        "links": 2
       }
     ]
   },
   {
     "museum": "buddhism",
-    "commit": "b04bf7fe5f16d01bc7a4fa73c62d53c3a3e22785",
+    "commit": "24053201d0d5881570a97cc7d82aa6b18d2b45dc",
     "level": 0,
     "counts": {
-      "records": 212,
+      "records": 351,
       "wikidata": 0,
       "im": 0,
-      "sourced": 212,
+      "sourced": 351,
       "named": 0,
-      "dates": 1,
+      "dates": 82,
       "explicit": 0,
       "geo": 104,
       "geoPrecision": 0,
@@ -70,6 +70,14 @@
       "prevented": 0
     },
     "examples": [
+      {
+        "id": "place/bodh-gaya",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 3
+      },
       {
         "id": "place/kathmandu",
         "needs": [
@@ -85,9 +93,51 @@
           "position and precision"
         ],
         "links": 2
+      }
+    ]
+  },
+  {
+    "museum": "christianity",
+    "commit": "a7f1ed782453700b420bef04ec49b8205becf0fe",
+    "level": 1,
+    "counts": {
+      "records": 1187,
+      "wikidata": 799,
+      "im": 0,
+      "sourced": 1187,
+      "named": 799,
+      "dates": 834,
+      "explicit": 11,
+      "geo": 292,
+      "geoPrecision": 195,
+      "event": 100,
+      "place": 98,
+      "person": 500,
+      "route": 0,
+      "caused": 0,
+      "causedSourced": 0,
+      "enabled": 0,
+      "prevented": 0
+    },
+    "examples": [
+      {
+        "id": "place/antioch",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 3
       },
       {
-        "id": "place/bodh-gaya",
+        "id": "place/constantinople",
+        "needs": [
+          "crosswalk ID",
+          "position and precision"
+        ],
+        "links": 3
+      },
+      {
+        "id": "place/alexandria",
         "needs": [
           "crosswalk ID",
           "position and precision"
@@ -97,58 +147,8 @@
     ]
   },
   {
-    "museum": "christianity",
-    "commit": "392cde78593a2f617049753ed1b14facfa084469",
-    "level": 0,
-    "counts": {
-      "records": 104,
-      "wikidata": 0,
-      "im": 0,
-      "sourced": 104,
-      "named": 0,
-      "dates": 1,
-      "explicit": 0,
-      "geo": 97,
-      "geoPrecision": 0,
-      "event": 0,
-      "place": 98,
-      "person": 0,
-      "route": 0,
-      "caused": 0,
-      "causedSourced": 0,
-      "enabled": 0,
-      "prevented": 0
-    },
-    "examples": [
-      {
-        "id": "place/abeokuta",
-        "needs": [
-          "crosswalk ID",
-          "position and precision"
-        ],
-        "links": 0
-      },
-      {
-        "id": "place/akropong",
-        "needs": [
-          "crosswalk ID",
-          "position and precision"
-        ],
-        "links": 0
-      },
-      {
-        "id": "place/aksum",
-        "needs": [
-          "crosswalk ID",
-          "position and precision"
-        ],
-        "links": 0
-      }
-    ]
-  },
-  {
     "museum": "egypt",
-    "commit": "1339f0f571b035e9f907f385a41ea7a1fe0cf3b2",
+    "commit": "32e9ded205565a91ff370420af7758c3b0eddf93",
     "level": 1,
     "counts": {
       "records": 124055,
@@ -195,15 +195,15 @@
   },
   {
     "museum": "hinduism",
-    "commit": "9463f5b385b1839a74a871564f6c7fe9a14cbed2",
+    "commit": "7d689fea009ef49b8ad5e6f938a3d184309e9e5f",
     "level": 0,
     "counts": {
-      "records": 197,
+      "records": 355,
       "wikidata": 0,
       "im": 0,
-      "sourced": 197,
+      "sourced": 355,
       "named": 0,
-      "dates": 13,
+      "dates": 93,
       "explicit": 0,
       "geo": 74,
       "geoPrecision": 0,
@@ -223,7 +223,7 @@
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 70
+        "links": 76
       },
       {
         "id": "place/indonesia",
@@ -239,27 +239,27 @@
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 6
+        "links": 7
       }
     ]
   },
   {
     "museum": "indonesia",
-    "commit": "ecddfb315358f2033d5025583abd3f496756171f",
+    "commit": "a87554d5738eedb7c78ae8fda1a897233a0d1180",
     "level": 1,
     "counts": {
-      "records": 42,
-      "wikidata": 14,
-      "im": 0,
-      "sourced": 42,
-      "named": 14,
-      "dates": 24,
-      "explicit": 0,
-      "geo": 10,
-      "geoPrecision": 5,
+      "records": 9942,
+      "wikidata": 9877,
+      "im": 97,
+      "sourced": 9942,
+      "named": 9907,
+      "dates": 726,
+      "explicit": 92,
+      "geo": 9429,
+      "geoPrecision": 9424,
       "event": 1,
-      "place": 7,
-      "person": 5,
+      "place": 9814,
+      "person": 97,
       "route": 0,
       "caused": 0,
       "causedSourced": 0,
@@ -268,45 +268,45 @@
     },
     "examples": [
       {
-        "id": "place/banda-aceh",
+        "id": "place/north-sumatra",
         "needs": [
           "position and precision"
         ],
-        "links": 5
+        "links": 102
       },
       {
-        "id": "place/banda-besar",
+        "id": "place/greater-sunda-islands",
         "needs": [
           "position and precision"
         ],
-        "links": 0
+        "links": 30
       },
       {
-        "id": "place/banda-neira",
+        "id": "place/maluku-islands",
         "needs": [
           "position and precision"
         ],
-        "links": 0
+        "links": 27
       }
     ]
   },
   {
     "museum": "iraq",
-    "commit": "25e518d45d572eade1ddbc0d1a060f0b73529755",
+    "commit": "b445b916f8cc91306255a25f006fac427afba96f",
     "level": 1,
     "counts": {
-      "records": 30,
-      "wikidata": 18,
-      "im": 0,
-      "sourced": 30,
-      "named": 18,
-      "dates": 16,
-      "explicit": 0,
-      "geo": 7,
-      "geoPrecision": 0,
-      "event": 2,
-      "place": 6,
-      "person": 8,
+      "records": 2916,
+      "wikidata": 1934,
+      "im": 1056,
+      "sourced": 2916,
+      "named": 2644,
+      "dates": 925,
+      "explicit": 751,
+      "geo": 1249,
+      "geoPrecision": 1242,
+      "event": 140,
+      "place": 1820,
+      "person": 906,
       "route": 0,
       "caused": 0,
       "causedSourced": 0,
@@ -315,38 +315,38 @@
     },
     "examples": [
       {
+        "id": "place/baghdad",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 495
+      },
+      {
         "id": "place/samarra",
         "needs": [
           "position and precision"
         ],
-        "links": 12
+        "links": 32
       },
       {
-        "id": "place/halabja",
+        "id": "place/khalifan-subdistrict",
         "needs": [
           "position and precision"
         ],
-        "links": 1
-      },
-      {
-        "id": "place/kirkuk",
-        "needs": [
-          "position and precision"
-        ],
-        "links": 1
+        "links": 9
       }
     ]
   },
   {
     "museum": "islam",
-    "commit": "976078f81c17710a81ee31a2325fcf66800bd802",
+    "commit": "48df95247ee263816eef426ce568621acb2be5b2",
     "level": 1,
     "counts": {
-      "records": 81830,
+      "records": 81831,
       "wikidata": 18964,
-      "im": 81830,
-      "sourced": 81811,
-      "named": 81811,
+      "im": 81831,
+      "sourced": 81812,
+      "named": 81812,
       "dates": 16300,
       "explicit": 13083,
       "geo": 3974,
@@ -386,15 +386,15 @@
   },
   {
     "museum": "judaism",
-    "commit": "d3abe526db619e57e037bbcd500a68f28b8d3859",
+    "commit": "a8ddaddc9385033e5b12de9440d3fcbe7c3bfdc8",
     "level": 0,
     "counts": {
-      "records": 271,
+      "records": 340,
       "wikidata": 0,
       "im": 0,
-      "sourced": 271,
+      "sourced": 340,
       "named": 0,
-      "dates": 106,
+      "dates": 102,
       "explicit": 0,
       "geo": 91,
       "geoPrecision": 88,
@@ -428,7 +428,7 @@
           "crosswalk ID",
           "position and precision"
         ],
-        "links": 4
+        "links": 5
       }
     ]
   },
@@ -481,21 +481,21 @@
   },
   {
     "museum": "pakistan",
-    "commit": "d87de0b7cb66df713f4b19da113b1e8450bfb83d",
+    "commit": "731b9c0c52d976ab829bfa8474b765fe29eef99e",
     "level": 1,
     "counts": {
-      "records": 44,
-      "wikidata": 11,
-      "im": 0,
-      "sourced": 44,
-      "named": 11,
-      "dates": 26,
-      "explicit": 0,
-      "geo": 10,
-      "geoPrecision": 10,
-      "event": 3,
-      "place": 5,
-      "person": 3,
+      "records": 2871,
+      "wikidata": 2738,
+      "im": 255,
+      "sourced": 2871,
+      "named": 2817,
+      "dates": 497,
+      "explicit": 220,
+      "geo": 2083,
+      "geoPrecision": 2083,
+      "event": 32,
+      "place": 2584,
+      "person": 218,
       "route": 0,
       "caused": 0,
       "causedSourced": 0,
@@ -504,45 +504,45 @@
     },
     "examples": [
       {
-        "id": "place/mohenjo-daro",
+        "id": "place/chagai-district",
         "needs": [
-          "crosswalk ID"
+          "position and precision"
         ],
-        "links": 1
+        "links": 6
       },
       {
-        "id": "place/nankana-sahib",
+        "id": "place/hub-district",
         "needs": [
-          "crosswalk ID"
+          "position and precision"
         ],
-        "links": 1
+        "links": 6
       },
       {
-        "id": "place/peshawar",
+        "id": "place/depalpur-tehsil",
         "needs": [
-          "crosswalk ID"
+          "position and precision"
         ],
-        "links": 1
+        "links": 5
       }
     ]
   },
   {
     "museum": "sudan",
-    "commit": "62667f04e38b5bd3ab8f71114f2021cc4801f75c",
+    "commit": "246b3fc890df3b219bf7f9a7075ecfdb35e08770",
     "level": 1,
     "counts": {
-      "records": 51,
-      "wikidata": 18,
-      "im": 0,
-      "sourced": 51,
-      "named": 18,
-      "dates": 29,
-      "explicit": 0,
-      "geo": 6,
-      "geoPrecision": 1,
+      "records": 583,
+      "wikidata": 492,
+      "im": 6,
+      "sourced": 583,
+      "named": 493,
+      "dates": 92,
+      "explicit": 6,
+      "geo": 475,
+      "geoPrecision": 470,
       "event": 5,
-      "place": 7,
-      "person": 7,
+      "place": 534,
+      "person": 11,
       "route": 0,
       "caused": 0,
       "causedSourced": 0,
@@ -576,28 +576,50 @@
   },
   {
     "museum": "syria",
-    "commit": "65e6e17ae3cdac05cf838b68051015a913b9094e",
+    "commit": "693bb26b87a417f363a66cf9e2444cc01f1a2a95",
     "level": 1,
     "counts": {
-      "records": 39,
-      "wikidata": 8,
-      "im": 0,
-      "sourced": 39,
-      "named": 8,
-      "dates": 28,
-      "explicit": 0,
-      "geo": 5,
-      "geoPrecision": 5,
-      "event": 2,
-      "place": 4,
-      "person": 3,
+      "records": 2720,
+      "wikidata": 1940,
+      "im": 669,
+      "sourced": 2720,
+      "named": 2404,
+      "dates": 700,
+      "explicit": 577,
+      "geo": 1916,
+      "geoPrecision": 1916,
+      "event": 153,
+      "place": 2023,
+      "person": 511,
       "route": 0,
       "caused": 0,
       "causedSourced": 0,
       "enabled": 0,
       "prevented": 0
     },
-    "examples": []
+    "examples": [
+      {
+        "id": "place/deir-ez-zor-district",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 8
+      },
+      {
+        "id": "place/siffin",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 8
+      },
+      {
+        "id": "place/tartus-district",
+        "needs": [
+          "position and precision"
+        ],
+        "links": 8
+      }
+    ]
   },
   {
     "museum": "turkey",

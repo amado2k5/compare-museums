@@ -10,7 +10,7 @@ assert.ok(robots.includes('Sitemap: https://compare.islam.museum/sitemap.xml'))
 const catalogue = JSON.parse(await get('/api/v1/index.json'))
 for (const [group, count] of [['countries',10],['faiths',5]]) {
  const full = catalogue.questions.filter(row => row.group === group && row.subjects.length === count)
- assert.ok(new Set(full.map(row => row.id)).size >= 1000, group)
+ assert.ok(new Set(full.map(row => row.id)).size >= 1025, group)
  const detail = JSON.parse(await get(new URL(full.at(-1).href).pathname))
  assert.equal(Object.keys(detail.answers).length, count)
 }

@@ -11,6 +11,8 @@ Suggested prompt for the next update
 
 > Sync Compare against all pinned museums. Report changes, stage a candidate, review source credits and missing answers, and test every case. Open a PR with the diff. Leave deployment separate.
 
+To stage independent updates while a source is under review, add `--hold=morocco-museum` after `--stage`. Repeat the option for other repositories. The report retains each held repository’s pending status, and the patch preserves its original pin, selected examples and audit. A missing example in a refreshed collection stops staging. Check the new record for redirects, changed rights or restrictions before replacing the example.
+
 ## Stable addresses
 
 Each pair uses the subjects and source IDs, or the question identifier for editorial examples. case-ids.json preserves the published selection when inputs grow. An edited itinerary is identified by its recipe. The scenario generator uses single changes and combinations of up to three distinct controls. Reordering the source itinerary or changing its meaning requires a new version and migration. The 2,000 archived exercises share one account and are excluded from the historical catalogue.
