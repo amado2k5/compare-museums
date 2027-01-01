@@ -421,7 +421,7 @@ function pairs(rs, ns, gaps = false) {
         : (r ? records(r) : [{}]).map((t) => ({
             Subject: n,
             Comparison:
-              state.g === "faiths" && readings[a.topic] && ns.length > 1
+              state.g === "faiths" && !a.study && readings[a.topic] && ns.length > 1
                 ? readings[a.topic][0] +
                   " · " +
                   readings[a.topic][1] +
@@ -877,6 +877,7 @@ function reading(a) {
   const { s, g } = state;
   if (
     g !== "faiths" ||
+    a.study ||
     !Object.hasOwn(readings, a.topic) ||
     s.length < 2 ||
     !s.every((n) => a.answers[n])
