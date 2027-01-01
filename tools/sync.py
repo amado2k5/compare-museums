@@ -16,6 +16,8 @@ def sync(apply):
     folder=root/'.cache/sync'
     folder.mkdir(exist_ok=True,parents=True)
     (folder/'candidate.patch').unlink(missing_ok=True)
+    held={arg.split('=',1)[1] for arg in sys.argv if arg.startswith('--hold=')}
+    if held - saved.keys():raise ValueError('Unknown repository in --hold')
     report={}
     for name,pin in sorted(saved.items()):
         assert re.fullmatch('[a-z-]+',name) and re.fullmatch('[0-9a-f]{40}',pin)
@@ -32,6 +34,9 @@ def sync(apply):
                 row['status']='requires adapter review'
         if row['status']=='requires adapter review' and name!='islam-museum' and len(files)<300 and diff['status']=='ahead' and '--reviewed='+name+'@'+latest in sys.argv:
             row['status']='data' if any(p.startswith('data/') for p in paths) else 'metadata'
+        if name in held:
+            row['pending']=row['status']
+            row['status']='held'
         report[name]=row
         print(name,row['status'],latest[:12],len(row['changed']),flush=True)
     write(folder/'report.json',report)
@@ -46,7 +51,7 @@ def sync(apply):
         old=json.load(open('api/questions.json'))
         changed=set()
         for repo,r in report.items():
-            if r['status']=='unchanged':continue
+            if r['status'] in ('unchanged','held'):continue
             saved[repo]=sha=r['after']
             if repo.endswith('-engine'):continue
             name=repo.removesuffix('-museum');pins[name]=sha
@@ -57,7 +62,7 @@ def sync(apply):
             write(raw/(name+'.tree'),tree)
             for entry in tree['tree']:
                 p=entry['path']
-                if not p.startswith('data/') or not p.endswith('.jsonl') or p.split('/')[1] in ('media','holder','_atlas','_imports'):continue
+                if not p.startswith('data/') or not p.endswith('.jsonl') or p.split('/')[1] in ('media','holder') or p.split('/')[1].startswith('_'):continue
                 if not re.fullmatch(r'data/[a-z0-9_-]+/[a-zA-Z0-9_.-]+\.jsonl',p):raise ValueError('New shard layout')
                 f=raw/'data'/name/p;f.parent.mkdir(exist_ok=True,parents=True)
                 sp.run(['curl','--fail','--silent','--show-error','--retry','2','--max-time','120',f'https://raw.githubusercontent.com/amado2k5/{repo}/{sha}/{p}','-o',f],check=True)
@@ -78,6 +83,11 @@ def sync(apply):
                     if not x.get('pin'):continue  # Editorial fallbacks load separately.
                     if subject not in changed:b['answers'][subject]=x
                     elif subject not in b['answers']:raise ValueError('Lost answer for '+subject)
+                    else:
+                        prior={t['loc'] for t in [x,*x.get('more',[])]}
+                        answer=b['answers'][subject]
+                        current={t['loc'] for t in [answer,*answer.get('more',[])]}
+                        if prior-current:raise ValueError('Lost selected examples for '+subject+' in '+a['question'])
                 for sub,x in b['answers'].items():
                     for t in [x,*x.get('more',[])]:
                         pin=pins[sub.lower()]

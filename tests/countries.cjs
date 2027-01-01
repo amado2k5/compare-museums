@@ -35,6 +35,6 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=r
   await p.goto(base+'comparisons/#edition=16')
   await p.waitForFunction(()=>document.querySelector('#found')?.textContent.includes('500 matches'))
   assert.deepEqual(errors,[])
-  console.log('1,000 questions, ten countries, charts, sharing, Markdown and volume 16 verified')
+  console.log('1,025 questions, ten countries, charts, sharing, Markdown and volume 16 verified')
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})
